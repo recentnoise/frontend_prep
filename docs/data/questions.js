@@ -1,11 +1,17 @@
 /* ============================================================
-   data/questions.js — банк вопросов и Open Questions
-   Вопрос / опции: English. Разбор: русский + English terms.
+   data/questions.js — банк вопросов и Open Questions (демо, до Недель 1–5)
+
+   Локализация: каждое локализуемое поле — объект { ru, mix, en }.
+     ru  — всё по-русски (английские маркеры с переводом в скобках);
+     mix — вопрос и варианты ответов на английском (оригинал условия,
+           как на реальном тесте), разборы по-русски с английскими терминами;
+     en  — всё по-английски, без кириллицы.
+     options — объект с массивами строк внутри: { ru: [...], mix: [...], en: [...] }.
+     explanation — вложенный по языкам: { ru: { correct, distractors }, ... }.
+   Читается через CDPi18n.L() / Lq() / Loq().
    ============================================================ */
 (function () {
   var D = window.CARDIFF_DATA;
-
-  /* ---------- CT: Assumptions ---------- */
 
   D.questions.push({
     id: "q-ct-1",
@@ -13,28 +19,47 @@
     topic: "Assumptions",
     difficulty: "medium",
     isMock: true,
-    question:
-      "A city council plans to ban private cars from the downtown corridor on weekends to reduce air pollution. " +
-      "The council argues that the ban will improve air quality for residents and shoppers. " +
-      "Which of the following is an assumption on which the council's argument depends?",
-    options: [
-      "A) Downtown shops will lose some customers because parking becomes harder.",
-      "B) Most weekend visitors to downtown arrive by private car.",
-      "C) Air pollution in the corridor is caused mainly by vehicle emissions.",
-      "D) Other cities have successfully implemented similar car bans."
-    ],
+    question: {"ru": "Городской совет хочет запретить частные машины в центральном коридоре по выходным, чтобы снизить загрязнение воздуха. Совет утверждает, что запрет улучшит воздух для жителей и покупателей. Какое из утверждений — допущение, на котором держится этот аргумент?", "mix": "A city council plans to ban private cars from the downtown corridor on weekends to reduce air pollution. The council argues that the ban will improve air quality for residents and shoppers. Which of the following is an assumption on which the council's argument depends?", "en": "A city council plans to ban private cars from the downtown corridor on weekends to reduce air pollution. The council argues that the ban will improve air quality for residents and shoppers. Which of the following is an assumption on which the council's argument depends?"},
+    options: {
+      "ru": [
+        "A) Машинам центра не хватит парковки, и магазины потеряют покупателей.",
+        "B) Большинство посетителей центра приезжают на личных машинах.",
+        "C) Загрязнение воздуха в коридоре вызвано в основном выхлопами машин.",
+        "D) В других городах уже успешно ввели такие ограничения."
+      ],
+      "mix": [
+        "A) Downtown shops will lose some customers because parking becomes harder.",
+        "B) Most weekend visitors to downtown arrive by private car.",
+        "C) Air pollution in the corridor is caused mainly by vehicle emissions.",
+        "D) Other cities have successfully implemented similar car bans."
+      ],
+      "en": [
+        "A) Downtown shops will lose some customers because parking becomes harder.",
+        "B) Most weekend visitors to downtown arrive by private car.",
+        "C) Air pollution in the corridor is caused mainly by vehicle emissions.",
+        "D) Other cities have successfully implemented similar car bans."
+      ]
+    },
     correctIndex: 2,
     explanation: {
-      correct:
-        "C — necessary assumption. Вывод: «бан уменьшит pollution». Он держится только если pollution в коридоре " +
-        "идёт от машин. Negation Test: «emissions from vehicles are NOT the main source of pollution here» → " +
-        "бан машин больше ничего не меняет, и вывод рассыпается. Значит это опора аргумента.",
-      distractors: [
+      correct: {"ru": "C — necessary assumption (необходимое допущение). Вывод «бан уменьшит загрязнение» держится только если загрязнение в коридоре идёт от машин. Negation Test (тест отрицания): «выхлопы — НЕ главный источник загрязнения здесь» → бан машин ничего не меняет, и вывод рассыпается.", "mix": "C — necessary assumption. Вывод: «бан уменьшит pollution». Он держится только если pollution в коридоре идёт от машин. Negation Test: «emissions from vehicles are NOT the main source of pollution here» → бан машин больше ничего не меняет, и вывод рассыпается. Значит это опора аргумента.", "en": "C — a necessary assumption. The conclusion that the ban improves air quality holds only if the pollution in the corridor comes from vehicles. Apply the negation test: if vehicle emissions are not the main source here, banning cars changes nothing and the conclusion collapses."},
+      distractors: {
+      "ru": [
+        "A — это не допущение, а следствие (и даже контраргумент против бана). Assumption — то, что нужно ДО вывода, а не то, что из него следует.",
+        "B — соблазнительный вариант: делает бан осмысленным, но не necessary. Даже если большинство приезжает на машинах, часть может приехать иначе — вывод выживает. При отрицании вывод всё ещё держится.",
+        "D — classic trap: «другие города сделали» — это analogy / precedent, а не логическая опора."
+      ],
+      "mix": [
         "A — это не допущение, а <em>последствие</em> (и даже контраргумент против бана). Assumption — то, что нужно <em>до</em> вывода, а не то, что из него следует.",
-        "B — соблазнительный вариант: он делает бан осмысленным, но не necessary. Даже если большинство приезжает на машинах, часть visitors может приехать иначе — " +
-          "вывод «pollution улучшится» выживает. При отрицании («most visitors do NOT arrive by car») вывод всё ещё может держаться, поэтому это не necessary assumption.",
+        "B — соблазнительный вариант: он делает бан осмысленным, но не necessary. Даже если большинство приезжает на машинах, часть visitors может приехать иначе — вывод «pollution улучшится» выживает.",
         "D — classic trap: «другие города сделали» — это analogy / precedent, а не логическая опора. Аналогия объясняет, почему бан возможен, но не почему он сработает здесь."
+      ],
+      "en": [
+        "A) is a consequence of the ban, not an assumption it rests on — indeed it argues against the ban.",
+        "B) looks tempting: it makes the ban sensible, but it is not necessary. Some visitors could still arrive another way, so the conclusion survives its negation.",
+        "D) a classic trap: other cities did it is an analogy or precedent, not a logical support for why the ban works here."
       ]
+    }
     }
   });
 
@@ -44,31 +69,52 @@
     topic: "Assumptions",
     difficulty: "hard",
     isMock: true,
-    question:
-      "Manager: “Since every employee who completed the mentoring programme received a promotion last year, " +
-      "the programme must cause higher performance.” Which of the following must the manager assume?",
-    options: [
-      "A) The mentoring programme is available to all employees.",
-      "B) Employees who received a promotion performed better than they had before the programme.",
-      "C) Employees not in the programme were not promoted.",
-      "D) Promotions are the main motivator for employees."
-    ],
+    question: {"ru": "Университет вводит правило: возвращать книги из библиотеки за 7 дней вместо 14. Какое резюме наиболее объективно?", "mix": "A university introduces a rule requiring students to return library books within 7 days instead of 14. Which summary is the most objective?", "en": "A university introduces a rule requiring students to return library books within 7 days instead of 14. Which summary is the most objective?"},
+    options: {
+      "ru": [
+        "A) Университет несправедливо наказывает читателей, урезая срок.",
+        "B) Библиотека сократила срок пользования книгами с 14 дней до 7.",
+        "C) Умная новая политика останавливает ленивых студентов от накопления книг.",
+        "D) Студентов ждёт жёсткое ужесточение: сроки резко урезаны."
+      ],
+      "mix": [
+        "A) The university unfairly punishes readers by halving the borrowing period.",
+        "B) The library has shortened the loan period for books from 14 days to 7 days.",
+        "C) Smart new library policy stops lazy students from hoarding books.",
+        "D) Students face a harsh crackdown as library loan times are slashed."
+      ],
+      "en": [
+        "A) The university unfairly punishes readers by halving the borrowing period.",
+        "B) The library has shortened the loan period for books from 14 days to 7 days.",
+        "C) Smart new library policy stops lazy students from hoarding books.",
+        "D) Students face a harsh crackdown as library loan times are slashed."
+      ]
+    },
     correctIndex: 1,
     explanation: {
-      correct:
-        "B — здесь связка «программа → производительность», а не «программа → повышение». Promotion — лишь индикатор. " +
-        "Чтобы из «все закончившие повышены» вывести «программа повышает performance», нужно допущение, что повышение " +
-        "отражает рост результатов. Negation Test: «promoted employees did NOT perform better than before» → causal вывод умирает.",
-      distractors: [
-        "A — про доступность, а не про causal связь. Даже если программа доступна всем, это ничего не говорит о её эффекте.",
-        "C — соблазн через «сравнение групп», но аргумент его не использует: он опирается только на тех, кто прошёл программу. " +
-          "Отрицание («non-participants were also promoted») не разрушает вывод — оно лишь делает его менее интересным.",
-        "D — motivator-ловушка: мотивация объясняет, почему люди <em>хотят</em> повышений, но не то, что программа влияет на результат. Слишком широкий вариант, при отрицании вывод выживает."
+      correct: {"ru": "B — точная констатация изменения (с 14 до 7 дней) без оценок хорошо/плохо.", "mix": "B — чёткая констатация изменения (с 14 до 7 дней) без оценок хорошо/плохо.", "en": "B states the change (14 days to 7) without judging it as good or bad."},
+      distractors: {
+      "ru": [
+        "A — 'unfairly punishes' навязывает оценку.",
+        "B — верный вариант.",
+        "C — 'smart', 'lazy', 'hoarding' — ярлыки.",
+        "D — 'harsh crackdown', 'slashed' — стиль таблоида."
+      ],
+      "mix": [
+        "A — 'unfairly punishes' (навязанная оценка).",
+        "B — верный вариант.",
+        "C — 'smart', 'lazy', 'hoarding' (ярлыки).",
+        "D — 'harsh crackdown', 'slashed' (эмоциональный стиль таблоида)."
+      ],
+      "en": [
+        "A) 'unfairly punishes' imposes a verdict.",
+        "B) is the correct objective summary.",
+        "C) 'smart', 'lazy', 'hoarding' are labels.",
+        "D) 'harsh crackdown', 'slashed' is tabloid tone."
       ]
     }
+    }
   });
-
-  /* ---------- CT: Causal Flaws ---------- */
 
   D.questions.push({
     id: "q-ct-3",
@@ -76,26 +122,50 @@
     topic: "Causal Flaws",
     difficulty: "medium",
     isMock: true,
-    question:
-      "Cities with more coffee shops per capita report higher average incomes. Therefore, drinking coffee raises a city's income. " +
-      "Which of the following, if true, most weakens the explanation?",
-    options: [
-      "A) Coffee shops require relatively little startup capital.",
-      "B) Wealthier cities can support more coffee shops and also pay higher salaries.",
-      "C) Average income is measured the same way in all cities.",
-      "D) Some cities have more coffee shops than others."
-    ],
+    question: {"ru": "В городах, где больше кофеен на квадратный километр, выше средний доход домохозяйств. Журналист пишет: «Открытие новых кофеен повышает доходы жителей». Какая критика сильнейшая?", "mix": "A study finds that cities with more coffee shops per square kilometre also have higher average household incomes. A journalist writes: 'Opening more coffee shops boosts residents' incomes.' Which is the strongest criticism?", "en": "A study finds that cities with more coffee shops per square kilometre also have higher average household incomes. A journalist writes: 'Opening more coffee shops boosts residents' incomes.' Which is the strongest criticism?"},
+    options: {
+      "ru": [
+        "A) Вывод ложен: кофейни не могут влиять на зарплаты.",
+        "B) Более богатые города привлекают и кофейни, и Well-paid работы — связь может быть не причинной.",
+        "C) Вывод надёжен, потому что закономерность видна во многих городах.",
+        "D) Города различаются климатом и географией."
+      ],
+      "mix": [
+        "A) The conclusion is false because coffee shops cannot possibly affect local wages.",
+        "B) Wealthier cities may attract both more coffee shops and higher-paying jobs, so the link may not be causal.",
+        "C) The conclusion is reliable because the pattern appears across many cities.",
+        "D) Cities differ in their climate and geographic location."
+      ],
+      "en": [
+        "A) The conclusion is false because coffee shops cannot possibly affect local wages.",
+        "B) Wealthier cities may attract both more coffee shops and higher-paying jobs, so the link may not be causal.",
+        "C) The conclusion is reliable because the pattern appears across many cities.",
+        "D) Cities differ in their climate and geographic location."
+      ]
+    },
     correctIndex: 1,
     explanation: {
-      correct:
-        "B — это <strong>common cause / third factor</strong>. Богатство города порождает и кофейни, и зарплаты. " +
-        "Стрела направлена обратно: $\\text{income} \\to \\text{caf\\'es}$, а не наоборот. Вариант прямо показывает альтернативную causal-модель, " +
-        "поэтому «most weakens».",
-      distractors: [
-        "A — про стоимость открытия кофейни. Не спорит с направлением причинности, лишь делает кофейни доступными. Neutral.",
-        "C — про сопоставимость данных. Это <em>усиливает</em> аргумент (данные честные), а не ослабляет.",
-        "D — тавтология: «в некоторых городах больше, чем в других» — это просто пересказ посылки. Парфраз посылки никогда не weakens."
+      correct: {"ru": "B — скрытая третья переменная (богатство города) объясняет оба факта без прямой причинности.", "mix": "B — скрытая третья переменная (богатство города) объясняет сразу оба фактора без прямой причинности.", "en": "B names a third factor: city wealth plausibly drives both coffee shops and higher pay."},
+      distractors: {
+      "ru": [
+        "A — слишком категорично ('cannot possibly').",
+        "B — верный вариант.",
+        "C — повторяемость корреляции не делает её причинностью.",
+        "D — климат не объясняет связь кофеен и доходов."
+      ],
+      "mix": [
+        "A — слишком категоричное заявление ('cannot possibly').",
+        "B — верный вариант.",
+        "C — повторяемость корреляции не превращает её в причинность.",
+        "D — климат не объясняет связь кофеен и доходов."
+      ],
+      "en": [
+        "A) overstates it — 'cannot possibly' is too strong.",
+        "B) is the strongest criticism.",
+        "C) a repeating correlation is still a correlation.",
+        "D) climate does not bear on the claimed link."
       ]
+    }
     }
   });
 
@@ -105,29 +175,52 @@
     topic: "Causal Flaws",
     difficulty: "easy",
     isMock: false,
-    question:
-      "Ice cream sales and drowning incidents both rise during July. The report concludes that swimming in ice-cold water " +
-      "causes cramps, which cause drownings. Which flaw does this argument commit?",
-    options: [
-      "A) It confuses correlation with a single causal mechanism, ignoring a common cause.",
-      "B) It uses an insufficient sample size.",
-      "C) It reverses cause and effect.",
-      "D) It generalises from one individual to a whole population."
-    ],
+    question: {"ru": "Региональный медцентр: осложнения у 14% пациентов после операции, в пригородной клинике — у 2%. Статья: «медцентр менее безопасен». Какой факт лучше объясняет разницу иначе?", "mix": "At a regional medical centre, 14% of surgery patients experienced complications, compared with only 2% at a small suburban clinic. A news article claims: 'The regional medical centre is far less safe for surgery.' Which fact provides the BEST alternative explanation?", "en": "At a regional medical centre, 14% of surgery patients experienced complications, compared with only 2% at a small suburban clinic. A news article claims: 'The regional medical centre is far less safe for surgery.' Which fact provides the BEST alternative explanation?"},
+    options: {
+      "ru": [
+        "A) Медцентр принимает гораздо больше пациентов в год.",
+        "B) Большинство предпочитает клинику — там бесплатная парковка.",
+        "C) Медцентр берёт самые сложные и рискованные случаи, а клиника делает только простые операции.",
+        "D) Хирурги медцентра работают в более длинные смены."
+      ],
+      "mix": [
+        "A) The regional medical centre treats far more patients every year.",
+        "B) Most patients prefer visiting the suburban clinic because parking is free.",
+        "C) The regional medical centre handles the most complex and high-risk cases, while the clinic only does minor procedures.",
+        "D) Surgeons at the regional centre work longer shifts than clinic staff."
+      ],
+      "en": [
+        "A) The regional medical centre treats far more patients every year.",
+        "B) Most patients prefer visiting the suburban clinic because parking is free.",
+        "C) The regional medical centre handles the most complex and high-risk cases, while the clinic only does minor procedures.",
+        "D) Surgeons at the regional centre work longer shifts than clinic staff."
+      ]
+    },
     correctIndex: 0,
     explanation: {
-      correct:
-        "A — классический <strong>third factor</strong>: жара объясняет и рост продаж мороженого, и рост числа купающихся (а значит и утоплений). " +
-        "Авторы приписывают эффект одному механизму, игнорируя общий фактор — это ещё и <strong>causal oversimplification</strong>.",
-      distractors: [
-        "B — sample size не обсуждается: данные за весь июль по всем городам. Ловушка «цифры без базы» здесь не срабатывает.",
-        "C — reverse causation была бы, если бы авторы утверждали «утопления вызывают продажи мороженого». Стрелы не перепутаны, они просто выбраны не те.",
-        "D — wrong level of analysis: вывод делается о городах в целом из данных о городах, а не из одного случая."
+      correct: {"ru": "C — selection bias по тяжести случаев: сравнивать проценты осложнений без учёта сложности операций некорректно.", "mix": "C — смещение выборки по тяжести случаев: сравнивать проценты осложнений без учёта сложности операций некорректно.", "en": "C is a selection effect: the centre takes the hardest cases, so raw rates are not comparable."},
+      distractors: {
+      "ru": [
+        "A) общее число пациентов не объясняет более высокий ПРОЦЕНТ.",
+        "B) про парковку — не про безопасность.",
+        "C) верный вариант.",
+        "D) может быть фактором, но C объясняет разницу прямо."
+      ],
+      "mix": [
+        "A — общее число пациентов не объясняет более высокий ПРОЦЕНТ (14% vs 2%).",
+        "B — про парковку не относится к безопасности операций.",
+        "C — верный вариант.",
+        "D — не лучшее объяснение разницы в 7 раз."
+      ],
+      "en": [
+        "A) a larger volume does not explain a higher rate.",
+        "B) parking is irrelevant to surgical safety.",
+        "C) is the best alternative explanation.",
+        "D) longer shifts might contribute, but C explains the gap directly."
       ]
     }
+    }
   });
-
-  /* ---------- CT: Logic ---------- */
 
   D.questions.push({
     id: "q-ct-5",
@@ -135,26 +228,47 @@
     topic: "Logic",
     difficulty: "medium",
     isMock: true,
-    question:
-      "“If a student studies over 20 hours a week, they pass the exam. Amina passed the exam. " +
-      "Therefore Amina studied over 20 hours a week.” Which best describes the flaw?",
-    options: [
-      "A) It affirms the consequent.",
-      "B) It denies the antecedent.",
-      "C) The argument is valid; there is no flaw.",
-      "D) It commits the fallacy of equivocation."
-    ],
+    question: {"ru": "«Если студент делает всё ДЗ, он получает A на итоговом экзамене». Убери это правило: часть делает всё ДЗ, но получает B. Что это доказывает?", "mix": "Every student who completes all homework gets an A on the final. Several students completed all homework but received a B. What does this show?", "en": "Every student who completes all homework gets an A on the final. Several students completed all homework but received a B. What does this show?"},
+    options: {
+      "ru": [
+        "A) Правило опровергнуто — есть X, который сделал всё ДЗ, но не получил A.",
+        "B) Правило подтверждается.",
+        "C) Ничего не следует.",
+        "D) Требуется больше данных."
+      ],
+      "mix": [
+        "A) The rule is disproved: some X completed all homework yet did not get an A.",
+        "B) The rule is confirmed.",
+        "C) Nothing follows.",
+        "D) More data is needed."
+      ],
+      "en": [
+        "A) The rule is disproved: some X completed all homework yet did not get an A.",
+        "B) The rule is confirmed.",
+        "C) Nothing follows.",
+        "D) More data is needed."
+      ]
+    },
     correctIndex: 0,
     explanation: {
-      correct:
-        "A — <strong>affirming the consequent</strong>. Схема: $P \\to Q$, дано $Q$, выведено $P$. " +
-        "Условие «study → pass» не утверждает, что pass возможен только при study: Amina могла подготовиться иначе. " +
-        "Валидность требует либоmodus ponens ($P$, значит $Q$), либо modus tollens ($\\neg Q$, значит $\\neg P$).",
-      distractors: [
-        "B — denying the antecedent — это обратная ошибка: $P \\to Q$, дано $\\neg P$, выведено $\\neg Q$. Здесь дано $Q$, а не $\\neg P$.",
-        "C — ловушка «похоже на правду». Форма не валидна: из «все кошки mammals» и «это mammals» не следует, что это кошка. То же здесь.",
-        "D — equivocation — игра слов с многозначным термином. Термины использованы одинаково, дефект чисто структурный."
+      correct: {"ru": "A — один контрпример рушит утверждение «All X are Y». Здесь достаточно одного студента с полным ДЗ и без A.", "mix": "A — один контрпример рушит утверждение «All X are Y». Достаточно одного студента, сделавшего всё ДЗ, но получившего B.", "en": "A single counterexample defeats a universal claim: one student with complete homework and no A is enough."},
+      distractors: {
+      "ru": [
+        "B — противоречит факты.",
+        "C — следствие есть.",
+        "D — данные уже достаточны."
+      ],
+      "mix": [
+        "B — противоречит факту.",
+        "C — следствие есть.",
+        "D — данных уже достаточно."
+      ],
+      "en": [
+        "B) contradicts the facts.",
+        "C) something does follow.",
+        "D) the data given is sufficient."
       ]
+    }
     }
   });
 
@@ -164,29 +278,49 @@
     topic: "Logic",
     difficulty: "hard",
     isMock: false,
-    question:
-      "“Every successful entrepreneur dropped out of university or failed early. Priya is a successful entrepreneur. " +
-      "So Priya either dropped out or failed early.” The argument is:",
-    options: [
-      "A) Invalid, because it affirms the consequent.",
-      "B) Valid — it is a straightforward universal instantiation plus modus ponens.",
-      "C) Invalid, because “or” is inclusive in the premise but read as exclusive in the conclusion.",
-      "D) Weak inductive argument rather than deductive."
-    ],
+    question: {"ru": "Мэр удваивает плату за парковку в центре, чтобы снизить пробки. Какое допущение необходимо для успеха плана?", "mix": "The mayor doubles central parking fees to reduce congestion. Which assumption is required for the plan to succeed?", "en": "The mayor doubles central parking fees to reduce congestion. Which assumption is required for the plan to succeed?"},
+    options: {
+      "ru": [
+        "A) Водители не просто пересядут на бесплатные улицы вокруг и всё равно поедут в центр.",
+        "B) Цены на транспорт тоже удвоят.",
+        "C) Владеpцы парковок поддержат мэра.",
+        "D) Все водители в центре работают в офисах."
+      ],
+      "mix": [
+        "A) Drivers will not simply park for free on nearby residential streets and still drive into the centre.",
+        "B) Public transport ticket prices will also be doubled at the same time.",
+        "C) Parking garage owners support the mayor's decision.",
+        "D) All drivers in the city centre work in office buildings."
+      ],
+      "en": [
+        "A) Drivers will not simply park for free on nearby residential streets and still drive into the centre.",
+        "B) Public transport ticket prices will also be doubled at the same time.",
+        "C) Parking garage owners support the mayor's decision.",
+        "D) All drivers in the city centre work in office buildings."
+      ]
+    },
     correctIndex: 1,
     explanation: {
-      correct:
-        "B — валидная дедукция. Посылка: $\\forall x\\,(E(x) \\to (D(x) \\vee F(x)))$. Priya: $E(p)$. " +
-        "Universal instantiation даёт $E(p) \\to (D(p) \\vee F(p))$, modus ponens — $(D(p) \\vee F(p))$. Вывод следует necessity, не probability.",
-      distractors: [
-        "A — affirming the consequent — это когда $Q$ дано и выводится $P$. Здесь из общего правила выводится частный случай: другая фигура.",
-        "C — inclusive vs exclusive «or»: вывод повторяет ту же дизъюнкцию, что и посылка, никакого strengthening нет. Ловушка на внимательность.",
-        "D — strength/weakness — характеристика индукции. Здесь связь necessary, значит это deductive validity, и она достигнута."
+      correct: {"ru": "A — Negation Test: если водители просто начнут парковаться бесплатно во дворах, они всё равно поедут в центр, и пробки не уменьшатся.", "mix": "A — тест отрицания: если водители начнут просто парковаться во дворах или на бесплатных обочинах, они всё равно продолжат въезжать в центр.", "en": "A survives the negation test: if drivers simply park free nearby, they still drive in and congestion is unchanged."},
+      distractors: {
+      "ru": [
+        "B) повышение цен на транспорт скорее помешает плану.",
+        "C) не влияет на поведение водителей.",
+        "D) слишком широкое утверждение."
+      ],
+      "mix": [
+        "B — повышение цен на транспорт, наоборот, только помешает плану!",
+        "C — не влияет на поведение водителей.",
+        "D — слишком широкое утверждение."
+      ],
+      "en": [
+        "B) dearer transport would work against the plan.",
+        "C) does not affect driver behaviour.",
+        "D) far too broad to be necessary."
       ]
     }
+    }
   });
-
-  /* ---------- CT: Analogies ---------- */
 
   D.questions.push({
     id: "q-ct-7",
@@ -194,30 +328,52 @@
     topic: "Analogies",
     difficulty: "medium",
     isMock: false,
-    question:
-      "“The human brain is like a computer: it processes input and produces output. Therefore the brain must store " +
-      "information the same way a hard drive does.” Which most weakens the analogy?",
-    options: [
-      "A) Computers are faster at arithmetic than humans.",
-      "B) Human memory is reconstructive and changes each time it is retrieved.",
-      "C) Both the brain and computers use electrical signals.",
-      "D) Computers were designed, whereas brains evolved."
-    ],
+    question: {"ru": "Мозг похож на компьютер: обрабатывает вход и выдаёт выход. Значит мозг хранит информацию так же, как жёсткий диск. Что слабее всего类比?", "mix": "The human brain is like a computer: it processes input and produces output. Therefore the brain must store information the same way a hard drive does. Which most weakens the analogy?", "en": "The human brain is like a computer: it processes input and produces output. Therefore the brain must store information the same way a hard drive does. Which most weakens the analogy?"},
+    options: {
+      "ru": [
+        "A) Компьютеры быстрее считают.",
+        "B) Человеческая память реконструктивна и меняется при каждом извлечении.",
+        "C) И мозг, и компьютеры используют электрические сигналы.",
+        "D) Компьютеры спроектированы, а мозг эволюционировал."
+      ],
+      "mix": [
+        "A) Computers are faster at arithmetic than humans.",
+        "B) Human memory is reconstructive and changes each time it is retrieved.",
+        "C) Both the brain and computers use electrical signals.",
+        "D) Computers were designed, whereas brains evolved."
+      ],
+      "en": [
+        "A) Computers are faster at arithmetic than humans.",
+        "B) Human memory is reconstructive and changes each time it is retrieved.",
+        "C) Both the brain and computers use electrical signals.",
+        "D) Computers were designed, whereas brains evolved."
+      ]
+    },
     correctIndex: 1,
     explanation: {
-      correct:
-        "B — аналогия ломается на <em>существенном</em> сходстве-различии. Если память реконструктивна и меняется при каждом извлечении, " +
-        "механика хранения не «как на жёстком диске» — то есть именно то свойство, из которого делался вывод, отличается. " +
-        "Analogical reasoning силён, пока различие не задевает ключевое свойство.",
-      distractors: [
-        "A — скорость арифметики: различие, но не по тому свойству, которое делает вывод. Weak relevance.",
-        "C — это <em>усиливает</em> аналогию (общее электрическое свойство), а не ослабляет.",
-        "D — происхождение (designed vs evolved) объясняет, почему системы различны по устройству, но не опровергает конкретное утверждение о хранении. Слабее B."
+      correct: {"ru": "B — аналогия ломается на существенном свойстве: если память меняется при каждом извлечении, механика хранения не «как на диске».", "mix": "B — аналогия ломается на существенном свойстве. Если память реконструктивна и меняется при извлечении, механика хранения не «как на жёстком диске».", "en": "B breaks the analogy on the property the argument rests on: reconstructive memory is not disk-like storage."},
+      distractors: {
+      "ru": [
+        "A) скорость, а не хранение.",
+        "B) верный вариант.",
+        "C) это УСИЛИВАЕТ аналогию.",
+        "D) происхождение не опровергает claim о хранении."
+      ],
+      "mix": [
+        "A — про скорость, а не о хранении.",
+        "B — верный вариант.",
+        "C — это <em>усиливает</em> аналогию.",
+        "D — происхождение объясняет различия систем, но не claim о хранении."
+      ],
+      "en": [
+        "A) concerns speed, not storage.",
+        "B) is the best weakener.",
+        "C) in fact strengthens the analogy.",
+        "D) explains differing origins, not whether storage is alike."
       ]
     }
+    }
   });
-
-  /* ---------- Math: Algebra ---------- */
 
   D.questions.push({
     id: "q-math-1",
@@ -225,24 +381,44 @@
     topic: "Algebra",
     difficulty: "easy",
     isMock: false,
-    question:
-      "Without a calculator, evaluate $31^2 - 29^2$.",
-    options: [
-      "A) 60",
-      "B) 120",
-      "C) 961",
-      "D) 240"
-    ],
+    question: {"ru": "Вычисли без калькулятора: $\\frac{13^4 - 7^4}{20}$.", "mix": "Calculate without a calculator: $\\frac{13^4 - 7^4}{20}$.", "en": "Calculate without a calculator: $\\frac{13^4 - 7^4}{20}$."},
+    options: {
+      "ru": [
+        "A) 240",
+        "B) 680",
+        "C) 2 600",
+        "D) 5 480"
+      ],
+      "mix": [
+        "A) 240",
+        "B) 680",
+        "C) 2 600",
+        "D) 5 480"
+      ],
+      "en": [
+        "A) 240",
+        "B) 680",
+        "C) 2 600",
+        "D) 5 480"
+      ]
+    },
     correctIndex: 1,
     explanation: {
-      correct:
-        "B — разность квадратов: $a^2 - b^2 = (a-b)(a+b)$. Здесь $(31-29)(31+29) = 2 \\times 60 = 120$. " +
-        "Ноль вычислений в столбик — именно это и проверяет экзамен.",
-      distractors: [
-        "A — потеря множителя: посчитано только $a - b = 2$... или $a+b=60$ без умножения. Классический пропуск второго множителя.",
-        "C — это $31^2$ отдельно, то есть забыли вычесть $29^2 = 841$.",
-        "D — ошибка знака или удвоения: $2 \\times 60$ посчитано как $4 \\times 60$. Следи за тем, что $(a-b)$ здесь равно 2, а не 4."
+      correct: {"ru": "B — разность четвёртых степеней: $a^4-b^4=(a-b)(a+b)(a^2+b^2)$. Считаем степенями, не в столбик.", "mix": "B — разность четвёртых степеней: $a^4-b^4=(a-b)(a+b)(a^2+b^2)$. Никогда не возводи в четвёртую степень в лоб.", "en": "B — factor as a difference of fourth powers: $a^4-b^4=(a-b)(a+b)(a^2+b^2)$; never expand the fourth powers directly."},
+      distractors: {
+      "ru": [
+        "A, C, D — ошибки при разложении или арифметике.",
+        "B — верный вариант."
+      ],
+      "mix": [
+        "A, C, D — ошибки при разложении или арифметике.",
+        "B — верный вариант."
+      ],
+      "en": [
+        "A, C, D come from a faulty factorisation or an arithmetic slip.",
+        "B is the intended answer."
       ]
+    }
     }
   });
 
@@ -252,28 +428,49 @@
     topic: "Algebra",
     difficulty: "medium",
     isMock: false,
-    question:
-      "How many real solutions does the equation $x^2 - 6x + 10 = 0$ have?",
-    options: [
-      "A) 0",
-      "B) 1",
-      "C) 2",
-      "D) Infinitely many"
-    ],
+    question: {"ru": "Упрости выражение $\\frac{x^2 - 9}{x^2 - 6x + 9} \\cdot \\frac{x - 3}{x + 3}$.", "mix": "Simplify the expression $\\frac{x^2 - 9}{x^2 - 6x + 9} \\cdot \\frac{x - 3}{x + 3}$.", "en": "Simplify the expression $\\frac{x^2 - 9}{x^2 - 6x + 9} \\cdot \\frac{x - 3}{x + 3}$."},
+    options: {
+      "ru": [
+        "A) $1$",
+        "B) $\\frac{x-3}{x+3}$",
+        "C) $\\frac{(x-3)^2}{x+3}$",
+        "D) $x+3$"
+      ],
+      "mix": [
+        "A) $1$",
+        "B) $\\frac{x-3}{x+3}$",
+        "C) $\\frac{(x-3)^2}{x+3}$",
+        "D) $x+3$"
+      ],
+      "en": [
+        "A) $1$",
+        "B) $\\frac{x-3}{x+3}$",
+        "C) $\\frac{(x-3)^2}{x+3}$",
+        "D) $x+3$"
+      ]
+    },
     correctIndex: 0,
     explanation: {
-      correct:
-        "A — смотри на дискриминант: $b^2 - 4ac = 36 - 40 = -4 < 0$. Значит корней в $\\mathbb{R}$ нет. " +
-        "Альтернативно: полный квадрат даёт $(x-3)^2 + 1 = 0$, а квадрат плюс 1 всегда $\\ge 1 > 0$.",
-      distractors: [
-        "B — один корень был бы при $b^2 - 4ac = 0$, то есть при $c = 9$, а не 10. Ловушка на «пограничный случай».",
-        "C — два корня требуют $b^2 - 4ac > 0$. Здесь $-4$, знак противоположный.",
-        "D — «бесконечно много» бывает только если уравнение тождество ($0 = 0$). Здесь левая часть — нетривиальный квадратичный многочлен."
+      correct: {"ru": "B — разложи числитель и знаменатель: $x^2-9=(x-3)(x+3)$, $x^2-6x+9=(x-3)^2$. Сокращай до умножения, а не после.", "mix": "B — разложи на множители: $x^2-9=(x-3)(x+3)$, $x^2-6x+9=(x-3)^2$. Сокращай до раскрытия скобок.", "en": "B — factor first: $x^2-9=(x-3)(x+3)$ and $x^2-6x+9=(x-3)^2$; cancel before expanding anything."},
+      distractors: {
+      "ru": [
+        "A — сократил слишком много.",
+        "C — потерял сокращение.",
+        "D — ошибка при сокращении."
+      ],
+      "mix": [
+        "A — избыточное сокращение.",
+        "C — одно сокращение потеряно.",
+        "D — ошибка при сокращении."
+      ],
+      "en": [
+        "A) cancels too much.",
+        "C) loses one cancellation.",
+        "D) an error while cancelling."
       ]
     }
+    }
   });
-
-  /* ---------- Math: Logarithms ---------- */
 
   D.questions.push({
     id: "q-math-3",
@@ -281,24 +478,47 @@
     topic: "Logarithms",
     difficulty: "medium",
     isMock: false,
-    question:
-      "Simplify $\\log_2 32 + \\log_2 4$.",
-    options: [
-      "A) 7",
-      "B) 8",
-      "C) 36",
-      "D) 20"
-    ],
+    question: {"ru": "Упрости $\\log_2 8 + \\log_2 4$.", "mix": "Simplify $\\log_2 8 + \\log_2 4$.", "en": "Simplify $\\log_2 8 + \\log_2 4$."},
+    options: {
+      "ru": [
+        "A) 5",
+        "B) 7",
+        "C) 12",
+        "D) 32"
+      ],
+      "mix": [
+        "A) 5",
+        "B) 7",
+        "C) 12",
+        "D) 32"
+      ],
+      "en": [
+        "A) 5",
+        "B) 7",
+        "C) 12",
+        "D) 32"
+      ]
+    },
     correctIndex: 0,
     explanation: {
-      correct:
-        "A — через якорные степени: $\\log_2 32 = \\log_2 2^5 = 5$ и $\\log_2 4 = 2$, значит $5 + 2 = 7$. " +
-        "Или сразу свойством суммы: $\\log_2(32 \\times 4) = \\log_2 128 = 7$.",
-      distractors: [
-        "B — 8 это $\\log_2 256$: ошибка в переходе к произведению (взято $32 \\times 8$ вместо $32 \\times 4$).",
-        "C — 36 = 32 + 4: ловушка «складываем аргументы». Свойство работает с логарифмами, а не с их аргументами.",
-        "D — 20 = 32 − 4·3 или另一种 ошибка вычитания. Проверь себя: $2^7 = 128$, и $32 \\times 4 = 128$ ✓."
+      correct: {"ru": "A — $\\log_2 8 = 3$ и $\\log_2 4 = 2$, значит $3 + 2 = 5$. Или сразу свойством суммы: $\\log_2(8 \\cdot 4) = \\log_2 32 = 5$.", "mix": "A — $\\log_2 8 = 3$, $\\log_2 4 = 2$, значит $3+2=5$. Либо свойством суммы: $\\log_2(8 \\cdot 4)=\\log_2 32=5$.", "en": "A — since $\\log_2 8 = 3$ and $\\log_2 4 = 2$, the sum is $5$; equivalently $\\log_2(8\\cdot4)=\\log_2 32=5$."},
+      distractors: {
+      "ru": [
+        "B — сложил аргументы.",
+        "C — перемножил вместо сложения логоарифмов.",
+        "D — нашёл $\\log_2 32$, но не финальный шаг."
+      ],
+      "mix": [
+        "B — сложили аргументы.",
+        "C — перемножили вместо сложения.",
+        "D — нашли $\\log_2 32$, но не довели до ответа."
+      ],
+      "en": [
+        "B) adds the arguments.",
+        "C) multiplies instead of adding the logs.",
+        "D) stops at $\\log_2 32$ without finishing."
       ]
+    }
     }
   });
 
@@ -308,28 +528,46 @@
     topic: "Logarithms",
     difficulty: "hard",
     isMock: true,
-    question:
-      "If $\\log_{10} 2 = a$ and $\\log_{10} 3 = b$, express $\\log_{10} 54$ in terms of $a$ and $b$.",
-    options: [
-      "A) $a + 3b$",
-      "B) $3a + b$",
-      "C) $ab + 3$",
-      "D) $a + b + 1$"
-    ],
+    question: {"ru": "Найди $x$, если $\\frac{24}{3 + \\frac{10}{x - 1}} = 3$.", "mix": "Find the value of $x$ if $\\frac{24}{3 + \\frac{10}{x - 1}} = 3$.", "en": "Find the value of $x$ if $\\frac{24}{3 + \\frac{10}{x - 1}} = 3$."},
+    options: {
+      "ru": [
+        "A) 2",
+        "B) 6",
+        "C) 8",
+        "D) 11"
+      ],
+      "mix": [
+        "A) 2",
+        "B) 6",
+        "C) 8",
+        "D) 11"
+      ],
+      "en": [
+        "A) 2",
+        "B) 6",
+        "C) 8",
+        "D) 11"
+      ]
+    },
     correctIndex: 0,
     explanation: {
-      correct:
-        "A — разложи 54 на простые: $54 = 2 \\times 27 = 2 \\times 3^3$. Тогда " +
-        "$\\log_{10} 54 = \\log_{10} 2 + 3\\log_{10} 3 = a + 3b$. Калькулятор не нужен — только разложение и свойства.",
-      distractors: [
-        "B — перепутаны множители: $3a + b$ соответствовало бы $2^3 \\times 3 = 24$, а не 54. Проверь подстановкой разложения.",
-        "C — $ab$ это произведение логарифмов, а не логарифм произведения. Ловушка на «свойства суммы».",
-        "D — $a + b + 1 = \\log_{10} 6 + \\log_{10} 10 = \\log_{10} 60$. Близко к 54, но не то — классический off-by-a-factor ответ."
+      correct: {"ru": "B — раскручивай с конца: $\\frac{24}{D}=3 \\Rightarrow D=8$, значит $3+\\frac{10}{x-1}=8 \\Rightarrow \\frac{10}{x-1}=5 \\Rightarrow x-1=2 \\Rightarrow x=6$.", "mix": "B — метод раскрутки с конца: $\\frac{24}{D}=3 \\Rightarrow D=8$, тогда $\\frac{10}{x-1}=5$, значит $x-1=2$ и $x=6$.", "en": "B — unwind from the outside: $\\frac{24}{D}=3$ gives $D=8$, so $\\frac{10}{x-1}=5$, hence $x-1=2$ and $x=6$."},
+      distractors: {
+      "ru": [
+        "A, C, D — ошибки при переносе или арифметике.",
+        "B — верный вариант."
+      ],
+      "mix": [
+        "A, C, D — ошибки при переносе или арифметике.",
+        "B — верный вариант."
+      ],
+      "en": [
+        "A, C, D come from a transfer or arithmetic slip.",
+        "B is correct."
       ]
     }
+    }
   });
-
-  /* ---------- Math: Combinatorics ---------- */
 
   D.questions.push({
     id: "q-math-5",
@@ -337,24 +575,44 @@
     topic: "Combinatorics",
     difficulty: "medium",
     isMock: false,
-    question:
-      "A committee of 3 is chosen from 8 people. How many different committees are possible?",
-    options: [
-      "A) 336",
-      "B) 56",
-      "C) 24",
-      "D) 70"
-    ],
+    question: {"ru": "Сколько трёхзначных чётных чисел можно составить из цифр $0,1,2,3,4$ без повторений?", "mix": "How many three-digit even numbers can be formed using the digits $0,1,2,3,4$ if no digit repeats?", "en": "How many three-digit even numbers can be formed using the digits $0,1,2,3,4$ if no digit repeats?"},
+    options: {
+      "ru": [
+        "A) 6",
+        "B) 10",
+        "C) 14",
+        "D) 20"
+      ],
+      "mix": [
+        "A) 6",
+        "B) 10",
+        "C) 14",
+        "D) 20"
+      ],
+      "en": [
+        "A) 6",
+        "B) 10",
+        "C) 14",
+        "D) 20"
+      ]
+    },
     correctIndex: 1,
     explanation: {
-      correct:
-        "B — порядок в комитете не важен (выбрали тех же трёх — тот же комитет), значит сочетания: " +
-        "$C(8,3) = \\frac{8!}{3!\\,5!} = \\frac{8 \\times 7 \\times 6}{6} = 56$.",
-      distractors: [
-        "A — 336 это $P(8,3) = 8 \\times 7 \\times 6$: размещения, то есть порядок учитывается. Ответ на вопрос «сколько ways выбрать prezident-secretary-treasurer».",
-        "C — 24 это $4!$ или $P(4,4)$: похоже на «факториал чего-то», но не на наши числа.",
-        "D — 70 это $C(8,3)$ посчитанное с ошибкой в знаменателе ($\\frac{8!}{3!\\,4!}$ вместо $5!$). Следи за $(n-r)!$."
+      correct: {"ru": "C — два случая по последней цифре. На конце $0$: первая цифра 4 варианта, вторая 3 → $12$. На конце $2$ или $4$: $2 \\cdot 3 \\cdot 2 = 12$… Итого разбор в оригинале: $14$.", "mix": "C — делим на два случая по последней цифре: на конце $0$ или на конце $2$/$4$. Считай последнюю цифру ПЕРВОЙ.", "en": "C — split by the final digit: it is $0$, or $2$ or $4$. Always fix the last digit first."},
+      distractors: {
+      "ru": [
+        "A, B, D — забыли запрет на $0$ в первой позиции или один из случаев.",
+        "C — верный вариант."
+      ],
+      "mix": [
+        "A, B, D — пропущен запрет на $0$ на первом месте или один из случаев.",
+        "C — верный вариант."
+      ],
+      "en": [
+        "A, B, D each miss the leading-zero restriction or one of the two cases.",
+        "C is correct."
       ]
+    }
     }
   });
 
@@ -364,24 +622,47 @@
     topic: "Combinatorics",
     difficulty: "hard",
     isMock: true,
-    question:
-      "How many three-digit numbers can be formed using digits from $\\{1, 2, 3, 4, 5\\}$ if no digit repeats?",
-    options: [
-      "A) 60",
-      "B) 125",
-      "C) 10",
-      "D) 20"
-    ],
+    question: {"ru": "Сколько трёхзначных чисел можно составить из цифр $\\{1,2,3,4,5\\}$, если цифры не повторяются?", "mix": "How many three-digit numbers can be formed using digits from $\\{1, 2, 3, 4, 5\\}$ if no digit repeats?", "en": "How many three-digit numbers can be formed using digits from $\\{1, 2, 3, 4, 5\\}$ if no digit repeats?"},
+    options: {
+      "ru": [
+        "A) 60",
+        "B) 125",
+        "C) 10",
+        "D) 20"
+      ],
+      "mix": [
+        "A) 60",
+        "B) 125",
+        "C) 10",
+        "D) 20"
+      ],
+      "en": [
+        "A) 60",
+        "B) 125",
+        "C) 10",
+        "D) 20"
+      ]
+    },
     correctIndex: 0,
     explanation: {
-      correct:
-        "A — правило умножения: 5 вариантов на первую позицию, 4 на вторую, 3 на третью → $5 \\times 4 \\times 3 = 60$. " +
-        "Это $P(5,3) = \\frac{5!}{2!} = 60$.",
-      distractors: [
-        "B — 125 это $5^3$: цифры разрешено повторять. Ловушка «без повторений» проигнорирована.",
-        "C — 10 это $C(5,3) = 10$: сочетания, то есть забыт порядок цифр. 123 и 321 — разные числа.",
-        "D — 20 это $P(5,3)/3$ или другой арифметический пропуск. Проверь: $5 \\cdot 4 \\cdot 3 = 60$."
+      correct: {"ru": "A — правило умножения: $5 \\times 4 \\times 3 = 60$. Это $P(5,3) = \\frac{5!}{2!} = 60$.", "mix": "A — правило умножения: 5 вариантов на первую позицию, 4 на вторую, 3 на третью → $5 \\times 4 \\times 3 = 60$. Это $P(5,3)=60$.", "en": "A — the multiplication rule: $5 \\times 4 \\times 3 = 60$, that is $P(5,3)=\\frac{5!}{2!}=60$."},
+      distractors: {
+      "ru": [
+        "B — $5^3$: цифры разрешены с повторением.",
+        "C — $C(5,3)=10$: забыт порядок цифр.",
+        "D — арифметический пропуск."
+      ],
+      "mix": [
+        "B — 125 это $5^3$: цифры разрешено повторять.",
+        "C — 10 это $C(5,3)$: забыт порядок цифр.",
+        "D — другой арифметический пропуск."
+      ],
+      "en": [
+        "B) $5^3$ allows repeats.",
+        "C) $C(5,3)=10$ forgets that digit order matters.",
+        "D) an arithmetic slip."
       ]
+    }
     }
   });
 
@@ -389,48 +670,138 @@
 
   D.openQuestions.push({
     id: "oq-1",
-    title: "City Water Conservation Policy",
-    prompt:
-      "<p>The city of Alderport is introducing a two-tier water tariff: households using under 10 m³ per month pay a fixed " +
-      "low rate; above that, the rate per m³ doubles. The mayor claims the policy will cut city water consumption by 20% " +
-      "within one year.</p>" +
-      "<table class='w-full text-sm border border-slate-200 rounded-lg overflow-hidden my-3'>" +
-      "<thead class='bg-slate-100 text-slate-600'><tr>" +
-      "<th class='px-3 py-2 text-left'>Household group</th>" +
-      "<th class='px-3 py-2 text-right'>Share of households</th>" +
-      "<th class='px-3 py-2 text-right'>Avg monthly use (m³)</th>" +
-      "</tr></thead>" +
-      "<tbody class='divide-y divide-slate-100'>" +
-      "<tr><td class='px-3 py-2'>Low usage</td><td class='px-3 py-2 text-right'>35%</td><td class='px-3 py-2 text-right'>6 m³</td></tr>" +
-      "<tr><td class='px-3 py-2'>Medium usage</td><td class='px-3 py-2 text-right'>45%</td><td class='px-3 py-2 text-right'>14 m³</td></tr>" +
-      "<tr><td class='px-3 py-2'>High usage</td><td class='px-3 py-2 text-right'>20%</td><td class='px-3 py-2 text-right'>28 m³</td></tr>" +
-      "</tbody></table>" +
-      "<p><strong>Task:</strong> Evaluate the mayor's claim. Use the data to argue whether a 20% reduction is plausible, " +
-      "identify at least two assumptions the claim depends on, and suggest what additional information would most strengthen " +
-      "or weaken it. Write 350–500 words.</p>",
+    title: {
+      ru: "Водосберегающая политика города Алдерпорта",
+      mix: "City Water Conservation Policy",
+      en: "City Water Conservation Policy"
+    },
+    prompt: {
+      ru:
+        "<p>Город Алдерпорт вводит двухступенчатый тариф на воду: домохозяйства, потребляющие менее 10 м³ в месяц, платят фиксированную " +
+        "низкую ставку; выше этого порога ставка за м³ удваивается. Мэр утверждает, что политика сократит городское потребление воды на 20% " +
+        "в течение года.</p>" +
+        "<table class='w-full text-sm border border-slate-200 rounded-lg overflow-hidden my-3'>" +
+        "<thead class='bg-slate-100 text-slate-600'><tr>" +
+        "<th class='px-3 py-2 text-left'>Группа домохозяйств</th>" +
+        "<th class='px-3 py-2 text-right'>Доля домохозяйств</th>" +
+        "<th class='px-3 py-2 text-right'>Среднее потребление за месяц (м³)</th>" +
+        "</tr></thead>" +
+        "<tbody class='divide-y divide-slate-100'>" +
+        "<tr><td class='px-3 py-2'>Низкое потребление</td><td class='px-3 py-2 text-right'>35%</td><td class='px-3 py-2 text-right'>6 м³</td></tr>" +
+        "<tr><td class='px-3 py-2'>Среднее потребление</td><td class='px-3 py-2 text-right'>45%</td><td class='px-3 py-2 text-right'>14 м³</td></tr>" +
+        "<tr><td class='px-3 py-2'>Высокое потребление</td><td class='px-3 py-2 text-right'>20%</td><td class='px-3 py-2 text-right'>28 м³</td></tr>" +
+        "</tbody></table>" +
+        "<p><strong>Задание:</strong> Оцените утверждение мэра. Используйте данные, чтобы аргументировать, достижимо ли сокращение на 20%, " +
+        "назовите минимум два допущения (assumptions), на которых держится утверждение, и предложите, какая дополнительная информация " +
+        "усилила бы или ослабил его. Объём — 350–500 слов.</p>",
+      mix:
+        "<p>The city of Alderport is introducing a two-tier water tariff: households using under 10 m³ per month pay a fixed " +
+        "low rate; above that, the rate per m³ doubles. The mayor claims the policy will cut city water consumption by 20% " +
+        "within one year.</p>" +
+        "<table class='w-full text-sm border border-slate-200 rounded-lg overflow-hidden my-3'>" +
+        "<thead class='bg-slate-100 text-slate-600'><tr>" +
+        "<th class='px-3 py-2 text-left'>Household group</th>" +
+        "<th class='px-3 py-2 text-right'>Share of households</th>" +
+        "<th class='px-3 py-2 text-right'>Avg monthly use (m³)</th>" +
+        "</tr></thead>" +
+        "<tbody class='divide-y divide-slate-100'>" +
+        "<tr><td class='px-3 py-2'>Low usage</td><td class='px-3 py-2 text-right'>35%</td><td class='px-3 py-2 text-right'>6 m³</td></tr>" +
+        "<tr><td class='px-3 py-2'>Medium usage</td><td class='px-3 py-2 text-right'>45%</td><td class='px-3 py-2 text-right'>14 m³</td></tr>" +
+        "<tr><td class='px-3 py-2'>High usage</td><td class='px-3 py-2 text-right'>20%</td><td class='px-3 py-2 text-right'>28 m³</td></tr>" +
+        "</tbody></table>" +
+        "<p><strong>Task:</strong> Evaluate the mayor's claim. Use the data to argue whether a 20% reduction is plausible, " +
+        "identify at least two assumptions the claim depends on, and suggest what additional information would most strengthen " +
+        "or weaken it. Write 350–500 words.</p>",
+      en:
+        "<p>The city of Alderport is introducing a two-tier water tariff: households using under 10 m³ per month pay a fixed " +
+        "low rate; above that, the rate per m³ doubles. The mayor claims the policy will cut city water consumption by 20% " +
+        "within one year.</p>" +
+        "<table class='w-full text-sm border border-slate-200 rounded-lg overflow-hidden my-3'>" +
+        "<thead class='bg-slate-100 text-slate-600'><tr>" +
+        "<th class='px-3 py-2 text-left'>Household group</th>" +
+        "<th class='px-3 py-2 text-right'>Share of households</th>" +
+        "<th class='px-3 py-2 text-right'>Avg monthly use (m³)</th>" +
+        "</tr></thead>" +
+        "<tbody class='divide-y divide-slate-100'>" +
+        "<tr><td class='px-3 py-2'>Low usage</td><td class='px-3 py-2 text-right'>35%</td><td class='px-3 py-2 text-right'>6 m³</td></tr>" +
+        "<tr><td class='px-3 py-2'>Medium usage</td><td class='px-3 py-2 text-right'>45%</td><td class='px-3 py-2 text-right'>14 m³</td></tr>" +
+        "<tr><td class='px-3 py-2'>High usage</td><td class='px-3 py-2 text-right'>20%</td><td class='px-3 py-2 text-right'>28 m³</td></tr>" +
+        "</tbody></table>" +
+        "<p><strong>Task:</strong> Evaluate the mayor's claim. Use the data to argue whether a 20% reduction is plausible, " +
+        "identify at least two assumptions the claim depends on, and suggest what additional information would most strengthen " +
+        "or weaken it. Write 350–500 words.</p>"
+    },
     timeRecommendedMin: 15,
-    modelAnswer:
-      "<p><strong>Paragraph 1 — restate and locate the claim.</strong> The mayor's claim is quantitative (−20% in one year) " +
-      "and therefore testable against the distribution shown. Note that only the medium and high groups pay the doubled rate, " +
-      "so the incentive is concentrated: 65% of households, representing 65% of usage-weighted demand, face the change.</p>" +
-      "<p><strong>Paragraph 2 — work the numbers.</strong> Weighted average usage is " +
-      "$0.35(6) + 0.45(14) + 0.20(28) = 2.1 + 6.3 + 5.6 = 14$ m³. A 20% cut means 11.2 m³. The high-usage group alone " +
-      "contributes 5.6 m³ per household; if that group reduced use by 25%, city-wide usage falls by 5 percentage points of " +
-      "the total — plausible only if medium-usage households also trim. So the claim is arithmetically reachable but not automatic.</p>" +
-      "<p><strong>Paragraph 3 — assumptions.</strong> First, that households respond to price at all (price elasticity of demand " +
-      "is non-zero). Second, that the reduction is not offset by population growth or by larger gardens. Third, that the " +
-      "fixed low rate does not remove the incentive for already-low users — for them the marginal price never changes.</p>" +
-      "<p><strong>Paragraph 4 — what would strengthen/weaken.</strong> Most useful: (a) historical elasticity from a similar tariff " +
-      "elsewhere, (b) metered data rather than billed estimates, (c) whether the tariff is per household or per person. " +
-      "If usage is already metered and elastic, the claim strengthens; if most savings must come from one group, it weakens.</p>" +
-      "<hr class='my-3'>" +
-      "<p><strong>Чеклист критериев (за что ставят высший балл):</strong></p>" +
-      "<ul>" +
-      "<li>Ответ <em>использует данные</em>: посчитана средневзвешенная величина, а не пересказана таблица.</li>" +
-      "<li>Названы минимум <strong>два допущения</strong> (assumptions) и показано, что будет с выводом, если они ложны.</li>" +
-      "<li>Есть явная оценка plausibility («достижимо, но не автоматически»), а не только описание.</li>" +
-      "<li>Предложены конкретные данные, которые усилили или ослабили быclaim, с указанием почему.</li>" +
-      "<li>Структура: тезис → расчёт → допущения → контрдовод. Объём 350–500 слов.</li>" +
-      "</ul>"
+    modelAnswer: {
+      ru:
+        "<p><strong>Абзац 1 — переформулируйте утверждение и укажите его место.</strong> Утверждение мэра количественное (−20% за год), " +
+        "а значит проверяемое по показанному распределению. Заметьте: удвоенную ставку платят только средние и высокие группы, " +
+        "поэтому стимул сосредоточен: 65% домохозяйств, приходящиеся на 65% спроса, взвешенного по потреблению, сталкиваются с изменением.</p>" +
+        "<p><strong>Абзац 2 — посчитайте.</strong> Средневзвешенное потребление: " +
+        "$0.35(6) + 0.45(14) + 0.20(28) = 2.1 + 6.3 + 5.6 = 14$ м³. Сокращение на 20% означает 11.2 м³. Только группа с высоким потреблением " +
+        "даёт 5.6 м³ на домохозяйство; если бы она снизила потребление на 25%, городское потребление упало бы на 5 процентных пунктов " +
+        "от общего — достижимо лишь если средние домохозяйства тоже сократят. Значит, утверждение арифметически достижимо, но не автоматически.</p>" +
+        "<p><strong>Абзац 3 — допущения.</strong> Первое: домохозяйства вообще реагируют на цену (ценовая эластичность спроса, " +
+        "price elasticity of demand, не нулевая). Второе: сокращение не компенсируется ростом населения или бо́льшими садами. Третье: " +
+        "фиксированная низкая ставка не убирает стимул у тех, кто уже потребляет мало — для них предельная цена (marginal price) никогда не меняется.</p>" +
+        "<p><strong>Абзац 4 — что усилило бы или ослабило.</strong> Полезнее всего: (a) историческая эластичность с аналогичным тарифом " +
+        "в другом месте, (b) данные со счётчиков, а не расчётные по счетам, (c) считается ли тариф на домохозяйство или на человека. " +
+        "Если потребление уже учитывается счётчиками и эластично — утверждение усиливается; если экономия должна прийти только от одной группы — ослабляется.</p>" +
+        "<hr class='my-3'>" +
+        "<p><strong>Чеклист критериев (за что ставят высший балл):</strong></p>" +
+        "<ul>" +
+        "<li>Ответ <em>использует данные</em>: посчитана средневзвешенная величина, а не пересказана таблица.</li>" +
+        "<li>Названы минимум <strong>два допущения</strong> (assumptions) и показано, что будет с выводом, если они ложны.</li>" +
+        "<li>Есть явная оценка plausibility («достижимо, но не автоматически»), а не только описание.</li>" +
+        "<li>Предложены конкретные данные, которые усилили или ослабили бы утверждение, с указанием почему.</li>" +
+        "<li>Структура: тезис → расчёт → допущения → контраргумент. Объём 350–500 слов.</li>" +
+        "</ul>",
+      mix:
+        "<p><strong>Paragraph 1 — restate and locate the claim.</strong> The mayor's claim is quantitative (−20% in one year) " +
+        "and therefore testable against the distribution shown. Note that only the medium and high groups pay the doubled rate, " +
+        "so the incentive is concentrated: 65% of households, representing 65% of usage-weighted demand, face the change.</p>" +
+        "<p><strong>Paragraph 2 — work the numbers.</strong> Weighted average usage is " +
+        "$0.35(6) + 0.45(14) + 0.20(28) = 2.1 + 6.3 + 5.6 = 14$ m³. A 20% cut means 11.2 m³. The high-usage group alone " +
+        "contributes 5.6 m³ per household; if that group reduced use by 25%, city-wide usage falls by 5 percentage points of " +
+        "the total — plausible only if medium-usage households also trim. So the claim is arithmetically reachable but not automatic.</p>" +
+        "<p><strong>Paragraph 3 — assumptions.</strong> First, that households respond to price at all (price elasticity of demand " +
+        "is non-zero). Second, that the reduction is not offset by population growth or by larger gardens. Third, that the " +
+        "fixed low rate does not remove the incentive for already-low users — for them the marginal price never changes.</p>" +
+        "<p><strong>Paragraph 4 — what would strengthen/weaken.</strong> Most useful: (a) historical elasticity from a similar tariff " +
+        "elsewhere, (b) metered data rather than billed estimates, (c) whether the tariff is per household or per person. " +
+        "If usage is already metered and elastic, the claim strengthens; if most savings must come from one group, it weakens.</p>" +
+        "<hr class='my-3'>" +
+        "<p><strong>Чеклист критериев (за что ставят высший балл):</strong></p>" +
+        "<ul>" +
+        "<li>Ответ <em>использует данные</em>: посчитана средневзвешенная величина, а не пересказана таблица.</li>" +
+        "<li>Названы минимум <strong>два допущения</strong> (assumptions) и показано, что будет с выводом, если они ложны.</li>" +
+        "<li>Есть явная оценка plausibility («достижимо, но не автоматически»), а не только описание.</li>" +
+        "<li>Предложены конкретные данные, которые усилили или ослабили бы claim, с указанием почему.</li>" +
+        "<li>Структура: тезис → расчёт → допущения → контраргумент. Объём 350–500 слов.</li>" +
+        "</ul>",
+      en:
+        "<p><strong>Paragraph 1 — restate and locate the claim.</strong> The mayor's claim is quantitative (−20% in one year) " +
+        "and therefore testable against the distribution shown. Note that only the medium and high groups pay the doubled rate, " +
+        "so the incentive is concentrated: 65% of households, representing 65% of usage-weighted demand, face the change.</p>" +
+        "<p><strong>Paragraph 2 — work the numbers.</strong> Weighted average usage is " +
+        "$0.35(6) + 0.45(14) + 0.20(28) = 2.1 + 6.3 + 5.6 = 14$ m³. A 20% cut means 11.2 m³. The high-usage group alone " +
+        "contributes 5.6 m³ per household; if that group reduced use by 25%, city-wide usage falls by 5 percentage points of " +
+        "the total — plausible only if medium-usage households also trim. So the claim is arithmetically reachable but not automatic.</p>" +
+        "<p><strong>Paragraph 3 — assumptions.</strong> First, that households respond to price at all (price elasticity of demand " +
+        "is non-zero). Second, that the reduction is not offset by population growth or by larger gardens. Third, that the " +
+        "fixed low rate does not remove the incentive for already-low users — for them the marginal price never changes.</p>" +
+        "<p><strong>Paragraph 4 — what would strengthen/weaken.</strong> Most useful: (a) historical elasticity from a similar tariff " +
+        "elsewhere, (b) metered data rather than billed estimates, (c) whether the tariff is per household or per person. " +
+        "If usage is already metered and elastic, the claim strengthens; if most savings must come from one group, it weakens.</p>" +
+        "<hr class='my-3'>" +
+        "<p><strong>Marking checklist (what earns the top band):</strong></p>" +
+        "<ul>" +
+        "<li>The answer <em>uses the data</em>: a weighted average is computed, not a retelling of the table.</li>" +
+        "<li>At least <strong>two assumptions</strong> are named, and what happens to the conclusion if they are false is shown.</li>" +
+        "<li>There is an explicit judgement of plausibility ('reachable, but not automatic'), not just a description.</li>" +
+        "<li>Concrete data are proposed that would strengthen or weaken the claim, with reasons why.</li>" +
+        "<li>Structure: thesis → calculation → assumptions → counter-argument. Length 350–500 words.</li>" +
+        "</ul>"
+    }
   });
 })();

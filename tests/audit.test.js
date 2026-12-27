@@ -77,8 +77,10 @@ function boot() {
 
   const DATA_FILES = [
     'data/roadmap.js', 'data/lessons.js', 'data/questions.js',
-    'data/week1.js', 'data/week1_extra.js', 'data/week2.js', 'data/week3.js',
-    'data/week4.js', 'data/week5.js', 'data/week5_math_boost.js', 'data/week5_ct_boost.js',
+    'data/week1.js', 'data/week1_extra.js', 'data/week2.js', 'data/week2_extra.js',
+    'data/week3.js', 'data/week3_extra.js',
+    'data/week4.js', 'data/week4_extra.js', 'data/week4_boost.js',
+    'data/week5.js', 'data/week5_math_boost.js', 'data/week5_ct_boost.js',
     'data/resources.js'
   ];
   const APP_FILES = ['js/state.js', 'js/i18n.js', 'js/ui.js', 'js/trainer.js', 'js/app.js'];
@@ -208,9 +210,50 @@ test('no unclosed $ in any LaTeX string', () => {
     .concat(D.questions.reduce((a, x) => a.concat(flat(x.options)), []))
     .concat(D.lessons.reduce((a, l) => a.concat(flat([l.title, l.summary]
       .concat(l.sections.map(s => s.title), l.sections.map(s => s.content)))), []))
-    .concat(D.openQuestions.reduce((a, o) => a.concat(flat([o.prompt, o.modelAnswer])), []));
+    .concat(D.openQuestions.reduce((a, o) => a.concat(flat([o.prompt, o.modelAnswer])), []))
+    .concat(D.roadmap.reduce((a, wk) => a.concat(flat([wk.title, wk.subtitle, wk.focus])), []))
+    .concat(D.roadmap.reduce((a, wk) =>
+      a.concat(wk.days.reduce((b, d) => b.concat(flat([d.label, d.task])), [])), []));
   const odd = strings.filter(c => typeof c === 'string' && (c.match(/\$/g) || []).length % 2 !== 0);
   assert(odd.length === 0, odd.length + ' unbalanced: ' + String(odd[0]).slice(0, 60));
+});
+
+test('every roadmap week and day field is localised, and en carries no Cyrillic', () => {
+  const CYR = /[а-яА-ЯёЁ]/;
+  const isRecord = v => v && typeof v === 'object' && !Array.isArray(v) && (v.ru || v.mix || v.en);
+  const bad = [];
+  let checked = 0;
+
+  const checkField = (where, key, value) => {
+    if (!isRecord(value)) { bad.push(where + '.' + key + ' is not { ru, mix, en }'); return; }
+    ['ru', 'mix', 'en'].forEach(lang => {
+      const s = value[lang];
+      if (typeof s !== 'string' || !s.trim()) { bad.push(where + '.' + key + '.' + lang + ' empty'); return; }
+      checked++;
+      if (lang === 'en' && CYR.test(s)) bad.push(where + '.' + key + '.en has Cyrillic');
+      if (lang !== 'en' && !CYR.test(s)) bad.push(where + '.' + key + '.' + lang + ' has no Cyrillic');
+    });
+  };
+
+  D.roadmap.forEach(wk => {
+    ['title', 'subtitle', 'focus'].forEach(k => checkField(wk.id, k, wk[k]));
+    (wk.days || []).forEach(d => {
+      ['label', 'task'].forEach(k => checkField(d.id, k, d[k]));
+      // Primitives stay primitives.
+      ['id', 'subject'].forEach(k => {
+        if (typeof d[k] !== 'string') bad.push(d.id + '.' + k + ' is not a primitive');
+      });
+      if (typeof d.estMin !== 'number') bad.push(d.id + '.estMin is not a number');
+      // Rest days carry no topic key at all; every other day has a string
+      // (an empty one for mixed/review days). Neither may be localised.
+      if (d.topic !== undefined && typeof d.topic !== 'string') bad.push(d.id + '.topic is not a string');
+    });
+  });
+
+  assert(bad.length === 0, bad.slice(0, 6).join(' | '));
+  eq(D.roadmap.length, 5, 'week count');
+  eq(checked, 255, 'localised strings (5×3 + 35×2 fields × 3 languages)');
+  console.log('      (' + D.roadmap.length + ' weeks, 85 fields × 3 languages checked)');
 });
 
 test('KaTeX renders every lesson and question with zero errors', () => {
@@ -1027,14 +1070,27 @@ test('Lq() / Ll() / Ld() resolve a record for the current language', () => {
   I.setLang('ru');
   eq(I.Lq(wrapped).question, 'Вопрос по-русски', 'Lq question (ru)');
 
-  const lesson = D.lessons[0];
+  // Ll() must still pass an unlocalised (plain string) lesson through.
+  // data/lessons.js is localised now, so this uses a synthetic old-style lesson.
+  const plainLesson = {
+    id: 'plain-lesson', subject: 'CT', topic: 'Logic', readTime: '1 мин',
+    title: 'Plain title', summary: 'Plain summary',
+    sections: [{ type: 'theory', title: 'Plain section', content: '<p>text</p>' }]
+  };
   I.setLang('en');
-  eq(I.Ll(lesson).title, lesson.title, 'Ll passes a plain string through');
-  assert(I.Ll(lesson).sections.length === lesson.sections.length, 'Ll sections');
+  eq(I.Ll(plainLesson).title, 'Plain title', 'Ll passes a plain string through');
+  eq(I.Ll(plainLesson).summary, 'Plain summary', 'Ll passes a plain summary through');
+  assert(I.Ll(plainLesson).sections.length === plainLesson.sections.length, 'Ll sections');
 
-  const day = D.roadmap[0].days[0];
+  // Ld() must still pass an unlocalised (plain string) record through.
+  // data/roadmap.js is localised now, so this uses a synthetic old-style day.
+  const plainDay = {
+    id: 'plain-day', label: 'Plain label', task: 'Plain task', topic: '',
+    subject: 'CT', lessons: [], questionTags: [], estMin: 0
+  };
   I.setLang('mix');
-  eq(I.Ld(day).label, day.label, 'Ld passes a plain string through');
+  eq(I.Ld(plainDay).label, 'Plain label', 'Ld passes a plain string through');
+  eq(I.Ld(plainDay).task, 'Plain task', 'Ld passes a plain task through');
   I.setLang('mix');
 });
 
@@ -1284,6 +1340,54 @@ test('language matrix: ru is Cyrillic, en has none, mix keeps English questions'
   console.log('      (ru: all Cyrillic · en: none · mix: English questions, Russian theory)');
 });
 
+test('language matrix across ALL lessons, questions and open questions', () => {
+  const CYR = /[а-яА-ЯёЁ]/;
+  // Numeric and pure-formula strings carry no alphabet to localise.
+  const needsScript = s => {
+    const t = String(s).replace(/^[A-E]\)\s*/, '').replace(/\$[^$]*\$/g, '').trim();
+    return /[A-Za-zА-Яа-я]{2,}/.test(t);
+  };
+  const bad = [];
+
+  LANGS.forEach(lang => {
+    I.setLang(lang);
+    D.lessons.forEach(l => {
+      const r = I.Ll(l);
+      const blob = String(r.title) + String(r.summary) +
+        (r.sections || []).map(s => s.title + s.content).join('');
+      if (lang === 'en' && CYR.test(blob)) bad.push('lesson ' + l.id + ': en has Cyrillic');
+      if (lang === 'ru' && !CYR.test(blob)) bad.push('lesson ' + l.id + ': ru has no Cyrillic');
+    });
+    D.questions.forEach(x => {
+      const r = I.Lq(x);
+      // The question text must follow the mode language.
+      const q = String(r.question);
+      if (needsScript(q)) {
+        if (lang !== 'ru' && CYR.test(q)) bad.push('question ' + x.id + ': ' + lang + ' question not English');
+        if (lang === 'ru' && !CYR.test(q)) bad.push('question ' + x.id + ': ru question not Cyrillic');
+      }
+      // Options: names, brands and numbers are shared across languages
+      // ("A) Amir", "B) Brand B"), and some banks keep one plain array for
+      // every language — so en/mix options must be script-clean, while ru
+      // options are never forced into Cyrillic.
+      (r.options || []).forEach((s, i) => {
+        if (!needsScript(s)) return;
+        if (lang !== 'ru' && CYR.test(String(s))) bad.push('question ' + x.id + ': ' + lang + ' option ' + i + ' has Cyrillic');
+      });
+    });
+    D.openQuestions.forEach(o => {
+      const r = I.Loq(o);
+      const blob = String(r.title) + String(r.prompt) + String(r.modelAnswer);
+      if (lang === 'en' && CYR.test(blob)) bad.push('open question ' + o.id + ': en has Cyrillic');
+    });
+  });
+
+  I.setLang('mix');
+  assert(bad.length === 0, bad.slice(0, 8).join(' | '));
+  console.log('      (' + D.lessons.length + ' lessons, ' + D.questions.length +
+    ' questions, ' + D.openQuestions.length + ' essays: en clean · mix questions English · ru Cyrillic)');
+});
+
 test('the Plan renders KaTeX formulas and has no stray {$f(a+1)$', () => {
   const bad = [];
   LANGS.forEach(lang => {
@@ -1447,7 +1551,9 @@ test('every <table> in a lesson or a question sits inside a scroll wrapper', () 
 test('every Open Question essay renders its table inside a scroll wrapper', () => {
   // All four essays carry a comparison table in the prompt — and the simulator
   // only ever shows one, so drive each of them through the real screen.
-  const withTables = D.openQuestions.filter(o => /<table/.test(o.prompt + o.modelAnswer));
+  // prompt/modelAnswer may be plain strings (old essays) or { ru, mix, en }
+  // records (localised ones) — flatten every language variant before matching.
+  const withTables = D.openQuestions.filter(o => /<table/.test(flat([o.prompt, o.modelAnswer]).join(' ')));
   assert(withTables.length > 0, 'no Open Question carries a table');
 
   const bad = [];
