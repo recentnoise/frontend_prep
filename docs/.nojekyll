@@ -1,0 +1,8 @@
+# Tells GitHub Pages to skip Jekyll and serve the files as-is.
+#
+# Pages is configured to publish docs/, so this file belongs inside docs/ —
+# Jekyll only runs over the published folder. It matters because Jekyll hides
+# underscore-prefixed directories, and docs/data/_superseded/ lives there.
+#
+# (A copy at the repo root is harmless and covers the case where someone
+#  repoints Pages back to "/ (root)".)

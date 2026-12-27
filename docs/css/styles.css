@@ -1,0 +1,250 @@
+/* ============================================================
+   Cardiff Exam Prep Trainer — custom styles
+   (Tailwind covers most; this file: scrollbars, animations,
+    KaTeX sizing, print, and a few component classes)
+   ============================================================ */
+
+/* ---------- Language switch (RU | MIX | EN) ----------
+   The labels are compact by design; on touch screens give them a real
+   tap target (~40px tall) without widening the control. */
+.cdp-lang-switch { flex-shrink: 0; }
+.cdp-lang-btn { min-height: 2rem; min-width: 2.25rem; }
+@media (pointer: coarse) {
+  .cdp-lang-btn { min-height: 2.75rem; min-width: 2.75rem; }   /* 44px on phones */
+}
+
+/* ---------- iOS safe areas (iPhone 11 / 12 and later: notch + home bar) ----
+   The header is sticky, so without the top inset the tab strip sits under the
+   notch; the bottom inset keeps content clear of the home indicator. */
+@supports (padding: env(safe-area-inset-top)) {
+  header {
+    padding-top: env(safe-area-inset-top);
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+  body {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* ---------- Scrollbars ---------- */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+*::-webkit-scrollbar { width: 9px; height: 9px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover { background-color: #94a3b8; }
+
+/* Mobile tab strip: hide scrollbar (the strip itself still scrolls). */
+#tab-nav-mobile { scrollbar-width: none; -ms-overflow-style: none; }
+#tab-nav-mobile::-webkit-scrollbar { display: none; }
+
+/* Any horizontal scroll strip built by the app: no visible scrollbar, but a
+   soft fade so it reads as "there is more to the right". */
+.cdp-scrollx {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+.cdp-scrollx::-webkit-scrollbar { display: none; }
+
+/* ---------- Tables (lessons, Open Questions, breakdowns) ----------
+   ui.js wrapTables() puts every <table> inside .cdp-tablewrap. On a 375px
+   screen a 4-column comparison table is wider than the viewport, so the
+   wrapper scrolls it instead of letting it drag <body> sideways. */
+.cdp-tablewrap {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+.cdp-tablewrap > table { max-width: none; }
+.cdp-tablewrap::-webkit-scrollbar { height: 6px; }
+.cdp-tablewrap::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+
+/* ---------- KaTeX ---------- */
+.katex { font-size: 1.06em; max-width: 100%; }
+.katex-display { margin: 0.85em 0; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.katex-display > .katex { white-space: normal; max-width: 100%; }
+/* A long formula must break instead of stretching its line / the page. */
+.cdp-lesson-section .katex-display,
+.cdp-lesson-section .katex { overflow-wrap: anywhere; }
+
+/* ---------- Animations ---------- */
+@keyframes cdpFadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes cdpFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes cdpPop {
+  0%   { transform: scale(0.96); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes cdpShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+}
+@keyframes cdpPulseSoft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+.cdp-fade-up   { animation: cdpFadeUp .32s ease-out both; }
+.cdp-fade-in   { animation: cdpFadeIn .25s ease-out both; }
+.cdp-pop       { animation: cdpPop .22s cubic-bezier(.2,.9,.3,1.2) both; }
+.cdp-shake     { animation: cdpShake .4s ease-in-out both; }
+.cdp-pulse-soft{ animation: cdpPulseSoft 1.6s ease-in-out infinite; }
+
+/* staggered reveal for lists */
+.cdp-stagger > * { animation: cdpFadeUp .3s ease-out both; }
+.cdp-stagger > *:nth-child(1) { animation-delay: .02s; }
+.cdp-stagger > *:nth-child(2) { animation-delay: .06s; }
+.cdp-stagger > *:nth-child(3) { animation-delay: .10s; }
+.cdp-stagger > *:nth-child(4) { animation-delay: .14s; }
+.cdp-stagger > *:nth-child(5) { animation-delay: .18s; }
+.cdp-stagger > *:nth-child(6) { animation-delay: .22s; }
+.cdp-stagger > *:nth-child(7) { animation-delay: .26s; }
+.cdp-stagger > *:nth-child(8) { animation-delay: .30s; }
+.cdp-stagger > *:nth-child(9) { animation-delay: .34s; }
+.cdp-stagger > *:nth-child(10){ animation-delay: .38s; }
+
+/* ---------- Modal ---------- */
+#modal-root.is-open #modal-panel { transform: scale(1); opacity: 1; }
+#modal-root.is-open #modal-backdrop { animation: cdpFadeIn .2s ease-out both; }
+
+/* ---------- Accordion ---------- */
+.cdp-acc-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows .28s ease;
+}
+.cdp-acc-body > div { overflow: hidden; }
+.cdp-acc.open .cdp-acc-body { grid-template-rows: 1fr; }
+.cdp-acc.open .cdp-acc-chevron { transform: rotate(180deg); }
+.cdp-acc-chevron { transition: transform .25s ease; }
+
+/* ---------- Option cards (trainer) ---------- */
+.cdp-opt {
+  transition: border-color .15s ease, background-color .15s ease, box-shadow .15s ease, transform .1s ease;
+}
+.cdp-opt:not(.locked):hover { transform: translateY(-1px); }
+.cdp-opt.locked { cursor: default; }
+.cdp-opt.sel-wrong { animation: cdpShake .35s ease-in-out both; }
+
+/* ---------- Progress bars ---------- */
+.cdp-bar { transition: width .6s cubic-bezier(.25,.9,.3,1); }
+
+/* ---------- Question grid (exam mode) ---------- */
+.cdp-qcell {
+  width: 2.35rem; height: 2.35rem;
+  font-size: .8rem; font-weight: 600;
+  border-radius: .55rem;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  color: #64748b;
+  transition: all .13s ease;
+}
+.cdp-qcell:hover { border-color: #a5b4fc; }
+.cdp-qcell.answered   { background: #eef2ff; border-color: #c7d2fe; color: #4338ca; }
+.cdp-qcell.flagged    { background: #fef9c3; border-color: #fde68a; color: #a16207; }
+.cdp-qcell.answered.flagged { background: linear-gradient(135deg, #eef2ff 55%, #fef9c3 55%); }
+.cdp-qcell.current    { outline: 2px solid #6366f1; outline-offset: 1px; color: #312e81; }
+.cdp-qcell.correct    { background: #dcfce7; border-color: #bbf7d0; color: #15803d; }
+.cdp-qcell.wrong      { background: #fee2e2; border-color: #fecaca; color: #b91c1c; }
+
+/* ---------- Timer ---------- */
+.cdp-timer.warn  { color: #b45309; }
+.cdp-timer.danger{ color: #b91c1c; animation: cdpPulseSoft 1s ease-in-out infinite; }
+
+/* ---------- Report / export block ---------- */
+.cdp-report {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .78rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ---------- Lesson sections ---------- */
+.cdp-lesson-section p { margin-bottom: .6em; }
+.cdp-lesson-section p:last-child { margin-bottom: 0; }
+.cdp-lesson-section ul { list-style: disc; padding-left: 1.25rem; margin-bottom: .6em; }
+.cdp-lesson-section ol { list-style: decimal; padding-left: 1.35rem; margin-bottom: .6em; }
+.cdp-lesson-section li { margin-bottom: .25em; }
+.cdp-lesson-section strong { font-weight: 700; }
+.cdp-lesson-section code {
+  font-family: ui-monospace, monospace;
+  font-size: .85em;
+  background: #f1f5f9;
+  padding: .1em .35em;
+  border-radius: .3em;
+  color: #4338ca;
+}
+
+/* ---------- Checkbox ---------- */
+.cdp-check {
+  appearance: none;
+  width: 1.15rem; height: 1.15rem;
+  border: 2px solid #cbd5e1;
+  border-radius: .35rem;
+  background: #fff;
+  cursor: pointer;
+  position: relative;
+  transition: all .15s ease;
+  flex-shrink: 0;
+}
+.cdp-check:hover { border-color: #818cf8; }
+.cdp-check:checked {
+  background: #4f46e5;
+  border-color: #4f46e5;
+}
+.cdp-check:checked::after {
+  content: "";
+  position: absolute;
+  left: .32rem; top: .1rem;
+  width: .3rem; height: .55rem;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* ---------- Utility ---------- */
+.cdp-scrollshadow { position: relative; }
+.cdp-line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------- Print ---------- */
+@media print {
+  header, #toast-root, .cdp-no-print { display: none !important; }
+  body { background: #fff; }
+  main { padding: 0; }
+  .cdp-report { font-size: 10px; }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
