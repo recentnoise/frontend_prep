@@ -1360,11 +1360,17 @@ test('language matrix across ALL lessons, questions and open questions', () => {
     });
     D.questions.forEach(x => {
       const r = I.Lq(x);
-      // The question text must follow the mode language.
+      // Read the mode's own field straight from the record as well: going
+      // through Lq() alone can mask a bad `mix` field when some earlier test
+      // left the language somewhere else.
+      const rawMix = x.question && typeof x.question === 'object' ? String(x.question.mix) : '';
       const q = String(r.question);
       if (needsScript(q)) {
         if (lang !== 'ru' && CYR.test(q)) bad.push('question ' + x.id + ': ' + lang + ' question not English');
         if (lang === 'ru' && !CYR.test(q)) bad.push('question ' + x.id + ': ru question not Cyrillic');
+      }
+      if (rawMix && needsScript(rawMix) && CYR.test(rawMix)) {
+        bad.push('question ' + x.id + ': the mix field itself is Russian');
       }
       // Options: names, brands and numbers are shared across languages
       // ("A) Amir", "B) Brand B"), and some banks keep one plain array for
