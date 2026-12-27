@@ -39,3 +39,5 @@ dist/
 # Nothing references them; they are the pre-i18n week1..week4 versions.
 # The pattern is unanchored so it also matches docs/data/_superseded/.
 _superseded/
+# ---- Project rules for AI agents: useful locally, not part of the repo ----
+CLAUDE.md
