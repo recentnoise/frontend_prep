@@ -18,7 +18,7 @@
         mix: "Неделя 3 (Практикум): Causal Flaws — 4 главных кейса с разбором",
         en: "Week 3 (Workshop): Causal Flaws — 4 Core Worked Cases"
       },
-      readTime: "7 мин",
+      readTime: "8 мин",
       summary: {
         ru: "Разбираем на живых примерах из пробника и учебников: почему нельзя верить статистике без проверки альтернативных причин, обратной стрелки и совпадений.",
         mix: "Разбираем 4 реальных кейса: альтернативное объяснение, проверка конкурирующей гипотезы, третья причина (common cause) и post hoc.",
@@ -39,20 +39,23 @@
                 "<em>Как правильно сравнивать:</em> Нужно сравнивать смертность среди <strong>одинаково тяжёлых пациентов</strong> (например, только с одинаковым диагнозом и стадией).</p>" +
                 "<p><strong>Кейс 2 (Усталость школьников в ноябре):</strong><br>" +
                 "<em>Ситуация:</em> В ноябре старшеклассники жалуются на усталость. Директор говорит: «Это из-за подготовки к зимним экзаменам». Учитель возражает: «Нет, это из-за короткого светового дня и тёмного утра».<br>" +
-                "<em>Как проверить спор:</em> Посмотрите на <strong>младшие классы</strong> (у которых в ноябре нет никаких экзаменов, но утро такое же тёмное). Если они тоже резко устают в ноябре — прав учитель про свет!</p>",
+                "<em>Как проверить спор:</em> Посмотрите на <strong>младшие классы</strong> (у которых в ноябре нет никаких экзаменов, но утро такое же тёмное). Если они тоже резко устают в ноябре — прав учитель про свет!</p>" +
+                "<p><strong>Разбор вариантов (A–D):</strong> A) «Сколько часов спят одиннадцатиклассники летом» — не разделяет свет и экзамены; B) «Сонливость восьмиклассников в январе» — <strong>верный ход</strong>: у них нет экзаменов, но утро такое же тёмное; C) «Какой предмет кажется самым трудным» — не про причину; D) «Сколько кофе продано в буфете в декабре» — не про январь и не про причину.</p>",
             mix: "<p><strong>Кейс 1 (Главная больница):</strong><br>" +
                 "<em>Утверждение:</em> «В Central Hospital умирает 8% пациентов, а в местной клинике — 2%. Значит, в Central Hospital лечат хуже».<br>" +
                 "<em>Ошибка:</em> Сюда привозят <strong>самых тяжёлых пациентов</strong> со всего региона. Честное сравнение возможно только <em>among equally ill patients</em> (среди одинаково тяжёлых).</p>" +
                 "<p><strong>Кейс 2 (Усталость в ноябре):</strong><br>" +
                 "<em>Спор:</em> Директор винит ноябрьские экзамены, а учитель — короткий световой день.<br>" +
-                "<em>Проверка (Testing a hypothesis):</em> Посмотреть на <strong>младшие классы без экзаменов</strong>. Если их усталость в ноябре тоже выросла — виноват световой день, а не экзамены.</p>",
+                "<em>Проверка (Testing a hypothesis):</em> Посмотреть на <strong>младшие классы без экзаменов</strong>. Если их усталость в ноябре тоже выросла — виноват световой день, а не экзамены.</p>" +
+                "<p><strong>Разбор вариантов (A–D):</strong> A) летний сон 11 класса — не разделяет факторы; B) сонливость 8 класса в январе — <strong>верный ход</strong> (нет экзаменов, но то же тёмное утро); C) трудный предмет — не про причину; D) кофе в декабре — не про январь.</p>",
             en: "<p><strong>Case 1 (City Hospital Mortality):</strong><br>" +
                 "<em>Claim:</em> 'Central Hospital has an 8% mortality rate, compared to 2% at local clinics. Therefore, Central Hospital provides worse care.'<br>" +
                 "<em>The Flaw:</em> Central Hospital receives the <strong>most severely ill patients</strong> from the entire region.<br>" +
                 "<em>Fair comparison:</em> You must compare outcomes <strong>among equally ill patients</strong>.</p>" +
                 "<p><strong>Case 2 (November Fatigue):</strong><br>" +
                 "<em>Dispute:</em> The principal blames November exam prep; a teacher blames dark mornings.<br>" +
-                "<em>How to test:</em> Check <strong>younger students who have no exams</strong>. If they also become noticeably more tired in November, dark mornings are the likely cause.</p>"
+                "<em>How to test:</em> Check <strong>younger students who have no exams</strong>. If they also become noticeably more tired in November, dark mornings are the likely cause.</p>" +
+                "<p><strong>Option breakdown (A–D):</strong> A) how 11-graders sleep in summer — separates neither factor; B) January sleepiness of 8-graders — <strong>the right move</strong> (no exams, same dark mornings); C) the hardest subject — not about the cause; D) December coffee sales — not about January or the cause.</p>"
           }
         },
         {
@@ -93,11 +96,11 @@
         mix: "Неделя 3 (Практикум): Sampling & Controls — 4 ловушки исследований",
         en: "Week 3 (Workshop): Sampling & Controls — 4 Study Design Traps"
       },
-      readTime: "7 мин",
+      readTime: "9 мин",
       summary: {
-        ru: "Как устроены задачи №26–33 пробника Cardiff: правило одной переменной, смещение отбора врачами, отсутствие базы сравнения и лотерея против добровольцев.",
-        mix: "Разбор главных ловушек дизайна: fair test (одна переменная), selection bias, отсутствие baseline и lottery vs self-selection.",
-        en: "Mastering experiment design questions: fair tests (one variable), selection bias, missing baselines, and randomised trials vs volunteers."
+        ru: "Как устроены задачи №26–33 пробника Cardiff: правило одной переменной, смещение отбора врачами, отсутствие базы сравнения, лотерея против добровольцев, доля бросивших и равные по тяжести подгруппы.",
+        mix: "Разбор главных ловушек дизайна: fair test (одна переменная), selection bias, отсутствие baseline, lottery vs self-selection, survivorship и равные подгруппы.",
+        en: "Mastering experiment design questions: fair tests (one variable), selection bias, missing baselines, randomised trials vs volunteers, survivorship and equal-severity subgroups."
       },
       sections: [
         {
@@ -126,9 +129,9 @@
         {
           type: "trap",
           title: {
-            ru: "2. Смещение отбора (Selection Bias), база сравнения и лотерея",
-            mix: "2. Selection Bias, Baseline и Lottery vs Self-Selection",
-            en: "2. Selection Bias, Missing Baseline, and Randomisation"
+            ru: "2. Четыре ловушки: отбор врачами, база сравнения, лотерея и выжившие",
+            mix: "2. Selection Bias, Baseline, Lottery и Survivorship",
+            en: "2. Selection Bias, Missing Baseline, Randomisation and Survivorship"
           },
           content: {
             ru: "<p><strong>Ловушка 1 (Врачи сами выбирают лекарство):</strong><br>" +
@@ -137,13 +140,36 @@
                 "«85% людей с кашлем, пивших наш травяной чай, поправились за неделю → чай лечит кашель!».<br>" +
                 "<em>Вопрос на засыпку:</em> А какой процент людей с обычным кашлем поправляется за неделю <strong>вообще без чая</strong>? Может, тоже 85% (или 90%)! Без контрольной группы вывода нет.</p>" +
                 "<p><strong>Ловушка 3 (500 добровольцев vs 40 школ по лотерее):</strong><br>" +
-                "Исследование A взяло 500 школ, которые <strong>сами вызвались</strong> внедрить новый метод. Исследование B взяло всего 40 школ, но разделило их <strong>случайной лотереей</strong> (20 с методом, 20 без). Какое надёжнее? <strong>Всегда B (лотерея)!</strong> Добровольцы изначально более мотивированы и организованы, поэтому даже большая выборка в 500 школ искажена самоотбором.</p>",
+                "Исследование A взяло 500 школ, которые <strong>сами вызвались</strong> внедрить новый метод. Исследование B взяло всего 40 школ, но разделило их <strong>случайной лотереей</strong> (20 с методом, 20 без). Какое надёжнее? <strong>Всегда B (лотерея)!</strong> Добровольцы изначально более мотивированы и организованы, поэтому даже большая выборка в 500 школ искажена самоотбором.</p>" +
+                "<p><strong>Ловушка 4 (Выжившие и бросившие — Survivorship bias):</strong><br>" +
+                "«90% пациентов, ПРОШЕДШИХ наш двухнедельный курс от бессонницы, начали спать лучше». А сколько человек бросили курс на полпути? Считали только дошедших — а именно они чаще всего и «успешны». Всегда спрашивай: (1) контрольная база (сколько спит лучше без курса) и (2) долю выбывших (drop-out share).</p>",
             mix: "<p><strong>Selection Bias:</strong> Если врачи сами назначают новое лекарство самым тяжёлым пациентам, низкий процент выздоровления может отражать тяжесть болезни, а не слабость лекарства.</p>" +
                 "<p><strong>Missing Baseline:</strong> «85% пивших чай поправились за 7 дней». Без контрольной группы неизвестно, сколько людей с кашлем выздоравливают за 7 дней сами по себе.</p>" +
-                "<p><strong>Lottery (40) vs Self-Selection (500):</strong> 40 школ, распределённых <strong>случайно (lottery / RCT)</strong>, надёжнее 500 школ-добровольцев, потому что лотерея убирает <em>self-selection bias</em>.</p>",
+                "<p><strong>Lottery (40) vs Self-Selection (500):</strong> 40 школ, распределённых <strong>случайно (lottery / RCT)</strong>, надёжнее 500 школ-добровольцев, потому что лотерея убирает <em>self-selection bias</em>.</p>" +
+                "<p><strong>Survivorship bias:</strong> «90% ПРОШЕДШИХ курс спят лучше» — а сколько бросили по пути? Считают только дошедших. Всегда спрашивай про baseline И drop-out share.</p>",
             en: "<p><strong>Selection Bias:</strong> If doctors choose who gets a new drug and give it mainly to the sickest patients, worse outcomes reflect patient severity rather than drug failure.</p>" +
                 "<p><strong>Missing Baseline:</strong> '85% of cough sufferers who drank herbal tea recovered within a week.' Without knowing what percentage recover within a week <strong>without</strong> the tea, the claim proves nothing.</p>" +
-                "<p><strong>Randomisation vs Self-Selection:</strong> A study of 40 schools assigned by <strong>random lottery</strong> is more reliable than 500 volunteer schools, because volunteers tend to be more motivated and better resourced.</p>"
+                "<p><strong>Randomisation vs Self-Selection:</strong> A study of 40 schools assigned by <strong>random lottery</strong> is more reliable than 500 volunteer schools, because volunteers tend to be more motivated and better resourced.</p>" +
+                "<p><strong>Survivorship bias:</strong> '90% of patients who COMPLETED the course sleep better' — how many dropped out midway? Only finishers are counted, and finishers are the ones who 'succeed'. Always ask for the baseline AND the drop-out share.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "3. Равные подгруппы, placebo и два вида случайности",
+            mix: "3. Равные подгруппы, placebo и два вида случайности",
+            en: "3. Equal-Severity Subgroups, Placebo and Two Kinds of Randomness"
+          },
+          content: {
+            ru: "<p><strong>Приём «равные по тяжести подгруппы».</strong> Когда пациенты (или врачи) сами выбирали лечение, сравнение «в лоб» ложное: принимавшие могли быть здоровее изначально. Приём: <strong>разбей на равные по тяжести подгруппы и сравнивай внутри каждой</strong>: «среди пациентов с одинаково тяжёлыми симптомами принимавшие препарат выздоравливали чаще» — вот доказательство, а не «принявшие в целом были здоровее». То же с витамином: «с одинаковым исходным уровнем усталости».</p>" +
+                "<p><strong>Placebo и ослепление (blinding).</strong> Часть улучшения даёт сама вера в лечение — эффект плацебо (placebo effect). Поэтому часть группы получает «пустышку», а пациенты и/или врачи могут быть <strong>ослеплены</strong> (blind), чтобы не влиять на результат.</p>" +
+                "<p><strong>Два вида случайности.</strong> <em>Random assignment</em> — жеребьёвка раздаёт участников по группам (лотерея делит одну и ту же выборку пополам). <em>Random sampling</em> — случайный отбор того, кто вообще попадает в исследование из популяции. В задачах «какое исследование надёжнее» решает именно random assignment: он убирает самоотбор даже в маленькой выборке.</p>",
+            mix: "<p><strong>Приём «равные подгруппы».</strong> Когда лечение выбирали сами пациенты или врачи, сравнение «в лоб» ложное. Разбей на <strong>равные по тяжести подгруппы</strong> и сравнивай внутри: «among equally ill patients принимавшие препарат выздоравливали чаще» — доказательство.</p>" +
+                "<p><strong>Placebo / blinding.</strong> Вера в лечение даёт placebo effect; часть группы получает «пустышку», участники и/или врачи могут быть ослеплены (blind).</p>" +
+                "<p><strong>Два вида случайности:</strong> <em>random assignment</em> — жеребьёвка делит участников по группам; <em>random sampling</em> — отбор участников из популяции. В задачах про надёжность решает random assignment.</p>",
+            en: "<p><strong>The equal-severity subgroup trick.</strong> When patients (or doctors) chose the treatment, a head-to-head comparison is false: the treated may simply have been healthier. Split the patients into <strong>subgroups of equal severity and compare within each</strong>: 'among patients with equally severe symptoms, the drug group still recovered more often' — that is the proof, not 'the treated were generally healthier'. Same with the vitamin: 'at the same initial level of fatigue'.</p>" +
+                "<p><strong>Placebo and blinding.</strong> Part of the improvement comes from believing in the treatment — the placebo effect. That is why part of a group receives a 'sugar pill', and patients and/or doctors may be <strong>blinded</strong> so they cannot influence the result.</p>" +
+                "<p><strong>Two kinds of randomness.</strong> <em>Random assignment</em> — a lottery deals participants into the groups (it splits one and the same sample in half). <em>Random sampling</em> — a random draw decides who enters the study from the population. In 'which study is more reliable' items, random assignment is what matters: it removes self-selection even in a small sample.</p>"
           }
         }
       ]
@@ -157,7 +183,7 @@
         mix: "Неделя 3 (Практикум): Formal Logic — unless, контрапозитив и круги Эйлера",
         en: "Week 3 (Workshop): Formal Logic — Unless, Contrapositives, and Venn Diagrams"
       },
-      readTime: "8 мин",
+      readTime: "10 мин",
       summary: {
         ru: "Подробный разбор с примерами: как без ошибок переводить конструкцию 'unless', считать минимум пересечения в кругах Эйлера и проверять силлогизмы.",
         mix: "Пошаговый разбор конструкций unless, контрапозитива $A \\to B$, силлогизмов All/Some и формулы пересечения множеств.",
@@ -179,14 +205,17 @@
                 "<p><strong>Пример 2 (Контрапозитив — что МОЖНО, а что НЕЛЬЗЯ переворачивать):</strong><br>" +
                 "Дано: <em>«Если ученик сдал экзамен ($A$), то он получил сертификат ($B$)»</em> ($A \\to B$).<br>" +
                 "• ✅ <strong>Верно всегда (контрапозитив):</strong> «Если сертификата НЕТ ($\\neg B$), то экзамен НЕ сдан ($\\neg A$)».<br>" +
-                "• ❌ <strong>Ловушка (нельзя!):</strong> «Если сертификат ЕСТЬ ($B$), то он точно сдал экзамен ($A$)» — вдруг сертификат выдали ещё и за олимпиаду?</p>",
+                "• ❌ <strong>Ловушка (нельзя!):</strong> «Если сертификат ЕСТЬ ($B$), то он точно сдал экзамен ($A$)» — вдруг сертификат выдали ещё и за олимпиаду?</p>" +
+                "<p><strong>Отрицание числового порога («более 3» ↔ «не более 3»):</strong> «пропустить <strong>более 3</strong> семинаров» — это $x > 3$; его отрицание — <strong>«не более 3»</strong>, то есть $x \\le 3$ (граничное значение 3 входит!). Так же: отрицание «не менее 5» ($x \\ge 5$) — «менее 5». В задачах «допущен → что следует?» контрапозитив сразу переворачивает порог: допущен $\\implies$ пропусков <strong>не более 3</strong> (0, 1, 2 или 3).</p>",
             mix: "<p><strong>Правило <code>unless</code>:</strong> заменяй <code>A unless B</code> на <code>If NOT B, then A</code> (контрапозитив: <code>If NOT A, then B</code>).</p>" +
                 "<p><strong>Пример:</strong> <em>«The trip will go ahead unless it rains or the bus breaks down»</em>.<br>" +
                 "Если поездка <strong>НЕ состоялась</strong> ($\\neg A$), значит сработало условие $B$: либо пошёл дождь, либо сломался автобус (at least one of them).</p>" +
-                "<p><strong>Контрапозитив:</strong> из $A \\to B$ всегда следует $\\neg B \\to \\neg A$, но <strong>НЕ следует</strong> $B \\to A$!</p>",
+                "<p><strong>Контрапозитив:</strong> из $A \\to B$ всегда следует $\\neg B \\to \\neg A$, но <strong>НЕ следует</strong> $B \\to A$!</p>" +
+                "<p><strong>Отрицание порога (threshold negation):</strong> «more than 3» = $x > 3$; его отрицание — <strong>«at most 3»</strong>, $x \\le 3$ (граничное значение входит!). «At least 5» = $x \\ge 5$, отрицание — «fewer than 5». Допущен $\\implies$ пропусков <strong>не более 3</strong>.</p>",
             en: "<p><strong>Rule for <code>unless</code>:</strong> Replace <code>unless</code> with <code>if not</code>. Thus, <em>'A unless B'</em> means <code>If not B, then A</code>, whose contrapositive is <code>If not A, then B</code>.</p>" +
                 "<p><strong>Example:</strong> <em>'The trip goes ahead unless it rains or the bus breaks down.'</em> If the trip did <strong>not</strong> go ahead, then <strong>at least one</strong> of those two things happened (rain, bus breakdown, or both).</p>" +
-                "<p><strong>Contrapositive trap:</strong> From $A \\to B$, you can always conclude $\\neg B \\to \\neg A$, but you can <strong>NEVER</strong> conclude $B \\to A$.</p>"
+                "<p><strong>Contrapositive trap:</strong> From $A \\to B$, you can always conclude $\\neg B \\to \\neg A$, but you can <strong>NEVER</strong> conclude $B \\to A$.</p>" +
+                "<p><strong>Negating a numeric threshold:</strong> 'more than 3' means $x > 3$, and its negation is <strong>'at most 3'</strong>, $x \\le 3$ — the boundary value counts. Likewise, the negation of 'at least 5' ($x \\ge 5$) is 'fewer than 5'. So the contrapositive flips the threshold: allowed $\\implies$ <strong>at most 3</strong> misses (0, 1, 2, or 3).</p>"
           }
         },
         {
@@ -202,18 +231,40 @@
                 "<em>Решение в 1 действие:</em> Сложим любителей двух игр: $7 + 8 = 15$. Но всего в группе только $12$ человек! «Лишние» $15 - 12 = 3$ человека обязаны попасть в пересечение.<br>" +
                 "• <strong>Минимум пересечения:</strong> $\\max(0,\\; |A| + |B| - N) = 7 + 8 - 12 = 3$.<br>" +
                 "• <strong>Максимум пересечения:</strong> $\\min(|A|, |B|) = 7$ (если все баскетболисты заодно играют и в волейбол).</p>" +
+                "<p><strong>Вариация «ни того ни другого» — вычти их из N ($N_{\\text{раб}} = N - k$):</strong> если часть людей не имеет ни одного из признаков, сначала убери её из общего числа и считай пересечение по остатку. <em>Задача:</em> в группе 20 школьников 14 изучают английский, 12 — китайский, а 3 — ни одного. Рабочее число: $N_{\\text{раб}} = 20 - 3 = 17$ — именно эти школьники изучают хотя бы один язык. Тогда оба языка: $14 + 12 - 17 = 9$.</p>" +
                 "<p><strong>Пример 4 (Силлогизмы All / None / Some):</strong><br>" +
                 "Дано: <em>«Все гимнастки учатся в 9 классе»</em> и <em>«Никто из 9 класса не ходит на вечернюю секцию»</em>.<br>" +
                 "• Вывод: ни одна гимнастка не ходит на вечернюю секцию.<br>" +
-                "• Но если сказано <em>«<strong>Некоторые</strong> девятиклассники любят физику»</em>, мы <strong>НЕ можем</strong> утверждать, что гимнастки любят физику (круги «гимнастки» и «любители физики» внутри 9 класса могут вообще не пересекаться!).</p>",
+                "• Но если сказано <em>«<strong>Некоторые</strong> девятиклассники любят физику»</em>, мы <strong>НЕ можем</strong> утверждать, что гимнастки любят физику (круги «гимнастки» и «любители физики» внутри 9 класса могут вообще не пересекаться!).</p>" +
+                "<p><strong>А теперь положительная цепочка — вывод ЕСТЬ:</strong> «Все программисты отдела знают Python» и «Некоторые сотрудники отдела не знают Python». Контрапозитив первого утверждения: «не знает Python $\\to$ не программист» — значит, эти сотрудники точно не программисты. Итог: <strong>«Некоторые сотрудники отдела не являются программистами»</strong>. Общее правило цепочки: <em>«Все A — это B»</em> + <em>«Все B — это C»</em> $\\implies$ <em>«Все A — это C»</em>; следи, чтобы конец одной стрелки совпадал с началом другой.</p>",
             mix: "<p><strong>Формула пересечения для $N$ человек:</strong><br>" +
                 "• Минимум в обеих группах: $\\max(0,\\; |A| + |B| - N)$. Пример: $7 + 8 - 12 = 3$.<br>" +
                 "• Максимум в обеих группах: $\\min(|A|, |B|) = 7$.</p>" +
-                "<p><strong>Силлогизм:</strong> Если <em>All A are B</em> и <em>Some B are C</em>, то делать вывод о связи между $A$ и $C$ <strong>нельзя</strong> — части $A$ и $C$ могут лежать в разных половинах множества $B$.</p>",
+                "<p><strong>Вариация «ни того ни другого»:</strong> сначала вычти из $N$ тех, у кого нет ни одного признака: $N_{\\text{раб}} = N - k$. Пример: 20 школьников, 14 английский, 12 китайский, 3 — ни одного $\\implies N_{\\text{раб}} = 20 - 3 = 17$; оба языка $= 14 + 12 - 17 = 9$.</p>" +
+                "<p><strong>Силлогизм:</strong> Если <em>All A are B</em> и <em>Some B are C</em>, то делать вывод о связи между $A$ и $C$ <strong>нельзя</strong> — части $A$ и $C$ могут лежать в разных половинах множества $B$.</p>" +
+                "<p><strong>Положительная цепочка (вывод ЕСТЬ):</strong> «All programmers know Python» + «Some employees do not know Python». Контрапозитив первого: «не знает Python $\\to$ не программист» $\\implies$ <strong>Some employees are not programmers</strong>. Общее правило: <em>All A are B</em> + <em>All B are C</em> $\\implies$ <em>All A are C</em> — хвост одной стрелки должен быть началом другой.</p>",
             en: "<p><strong>Venn Overlap Formula (for total $N$):</strong><br>" +
                 "• <strong>Minimum overlap:</strong> $\\max(0,\\; |A| + |B| - N)$. For 12 students with 7 in basketball and 8 in volleyball: $7 + 8 - 12 = 3$.<br>" +
                 "• <strong>Maximum overlap:</strong> $\\min(|A|, |B|) = 7$.</p>" +
-                "<p><strong>Syllogism rule:</strong> From <em>All A are B</em> and <em>Some B are C</em>, you <strong>cannot</strong> conclude that any $A$ are $C$.</p>"
+                "<p><strong>The 'neither' variation — subtract them from N first ($N_{\\text{work}} = N - k$):</strong> if some people have none of the two traits, remove them from the total and apply the overlap formula to the remainder. Example: 20 students, 14 study English, 12 Chinese, and 3 study neither $\\implies N_{\\text{work}} = 20 - 3 = 17$ study at least one language; both $= 14 + 12 - 17 = 9$.</p>" +
+                "<p><strong>Syllogism rule:</strong> From <em>All A are B</em> and <em>Some B are C</em>, you <strong>cannot</strong> conclude that any $A$ are $C$.</p>" +
+                "<p><strong>Now a positive chain — the conclusion EXISTS:</strong> 'All programmers in the department know Python' plus 'Some employees do not know Python'. The contrapositive of the first ('does not know Python $\\to$ not a programmer') means those employees cannot be programmers: <strong>'Some employees are not programmers'</strong>. General chain rule: <em>All A are B</em> + <em>All B are C</em> $\\implies$ <em>All A are C</em>; the end of one arrow must match the start of the next.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "3. Паттерн уникальности: два совпали → хотя бы один нарушитель",
+            mix: "3. Паттерн уникальности: два совпали → хотя бы один нарушитель",
+            en: "3. The Uniqueness Pattern: Two Matches → At Least One Impostor"
+          },
+          content: {
+            ru: "<p><strong>Правило уникальности:</strong> если у всех подлинных объектов признак различен («у настоящих банкнот серийные номера уникальны»), а у двух объектов этот признак <strong>совпал</strong>, то хотя бы один из них — не настоящий: «По крайней мере одна из двух банкнот — не настоящая».</p>" +
+                "<p><strong>Разбор (паттерн задачи про банкноты):</strong> две найденные купюры имеют одинаковый серийный номер. Помогает ли вывод «обе фальшивые»? Нет: одна купюра может быть настоящей, а вторая — её точной копией. Железно только <em>«хотя бы одна не настоящая»</em> — две подлинные банкноты с одинаковым номером быть не могут. А «все банкноты в кассе фальшивые» — вывод ещё сильнее и из условия не следует.</p>",
+            mix: "<p><strong>Uniqueness pattern:</strong> «Genuine banknotes always have unique serial numbers» + два совпавших номера $\\implies$ <strong>at least one is not genuine</strong> (хотя бы одна — не настоящая).</p>" +
+                "<p><strong>Почему не «обе фальшивые»:</strong> одна купюра может быть настоящей, а вторая — её копией. Железна только слабая версия: «at least one is not genuine».</p>",
+            en: "<p><strong>The uniqueness pattern:</strong> genuine banknotes always have unique serial numbers; two banknotes share the same number $\\implies$ <strong>at least one of them is not genuine</strong>.</p>" +
+                "<p><strong>Why not 'both are counterfeit':</strong> one note may be genuine and the other its exact copy. Only the weak conclusion is forced — 'at least one is not genuine'; 'all notes in the register are counterfeit' goes further and does not follow.</p>"
           }
         }
       ]
@@ -227,7 +278,7 @@
         mix: "Неделя 3 (Практикум): Knights & Knaves + Таблицы исключений",
         en: "Week 3 (Workshop): Knights & Knaves and Elimination Grids"
       },
-      readTime: "7 мин",
+      readTime: "11 мин",
       summary: {
         ru: "Пошаговый метод решения головоломок пробника без угадывания: перебор гипотезы 'Кто говорит правду?' и заполнение таблиц сопоставления.",
         mix: "Пошаговый разбор Knights & Knaves (через проверку каждого кандидата на правду) и таблиц исключений $5\\times 5$.",
@@ -274,19 +325,123 @@
                 "<li>Начинай с <strong>прямых фактов</strong> («Али не получил книгу» $\\to$ ставь $\\times$; «Мадина получила шахматы» $\\to$ ставь $\\checkmark$ и сразу вычёркивай крестиками $\\times$ всю строку Мадины и весь столбец «шахматы»).</li>" +
                 "<li>Затем читай <strong>связки</strong> («Тот, кто получил глобус, старше Каната» $\\to$ значит Канат точно $\\times$ для глобуса).</li>" +
                 "<li>Как только в строке или столбце остался <strong>один пустой квадрат</strong> — ставь $\\checkmark$ и снова вычёркивай остальную строку и столбец.</li>" +
-                "</ol>",
+                "</ol>" +
+                "<p><strong>Готовая сетка 4×4 по шагам.</strong> Задача: Амир, Белла, Дастан и Карина заказали разные напитки — чай, кофе, сок, молоко. Амир — ни чай, ни кофе; Карина — ни сок, ни молоко; Белла — ни чай, ни кофе, ни сок; Дастан — ни кофе, ни молоко. Что заказал Дастан?</p>" +
+                "<ol>" +
+                "<li><strong>Шаг 1 — прямые запреты ($\\times$):</strong> Амир×чай, Амир×кофе; Карина×сок, Карина×молоко; Белла×чай, Белла×кофе, Белла×сок; Дастан×кофе, Дастан×молоко.</li>" +
+                "<li><strong>Шаг 2 — строка с одним выжившим:</strong> у Беллы вычеркнуто 3 клетки из 4 — свободна только клетка «Молоко»: ставь $\\checkmark$ Белла×Молоко.</li>" +
+                "<li><strong>Шаг 3 — каскад от $\\checkmark$:</strong> молоко занято — зачёркивай весь столбец «Молоко»: $\\times$ Амир×Молоко, $\\times$ Дастан×Молоко (Карина×Молоко уже вычеркнута).</li>" +
+                "<li><strong>Шаг 4 — новый выживший:</strong> у Амира вычеркнуто всё, кроме «Сок»: $\\checkmark$ Амир×Сок; зачёркиваем столбец «Сок»: $\\times$ Дастан×Сок, $\\times$ Карина×Сок.</li>" +
+                "<li><strong>Шаг 5 — остаток:</strong> Дастану остался только чай ($\\checkmark$ Дастан×Чай — кофе запрещён условием), Карине — кофе ($\\checkmark$ Карина×Кофе). <strong>Ответ: Дастан заказал чай.</strong></li>" +
+                "</ol>" +
+                "<p>Итоговая сетка ($\\times$ — невозможно, $\\checkmark$ — верно):</p>" +
+                "<table class='w-full text-sm border border-slate-200 my-2'><thead class='bg-slate-100 text-slate-600'><tr><th class='px-2 py-1 text-left'></th><th class='px-2 py-1 text-center'>Чай</th><th class='px-2 py-1 text-center'>Кофе</th><th class='px-2 py-1 text-center'>Сок</th><th class='px-2 py-1 text-center'>Молоко</th></tr></thead><tbody class='divide-y divide-slate-100'>" +
+                "<tr><td class='px-2 py-1'>Амир</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\checkmark$</td><td class='px-2 py-1 text-center'>$\\times$</td></tr>" +
+                "<tr><td class='px-2 py-1'>Белла</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\checkmark$</td></tr>" +
+                "<tr><td class='px-2 py-1'>Дастан</td><td class='px-2 py-1 text-center'>$\\checkmark$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td></tr>" +
+                "<tr><td class='px-2 py-1'>Карина</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\checkmark$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td></tr>" +
+                "</tbody></table>",
             mix: "<p>В задачах с 4–5 людьми и предметами рисуй мини-матрицу на черновике:</p>" +
                 "<ol>" +
                 "<li>Прямые запреты отмечай $\\times$, точные совпадения — $\\checkmark$.</li>" +
                 "<li>После каждого $\\checkmark$ сразу зачёркивай крестиками всю строку и столбец.</li>" +
                 "<li>Косвенные подсказки («владелец красной машины старше Саши») дают скрытый $\\times$ (Саша $\\neq$ красная машина).</li>" +
-                "</ol>",
+                "</ol>" +
+                "<p><strong>Готовая сетка 4×4 (задача про напитки):</strong> Амир — ни чай, ни кофе; Карина — ни сок, ни молоко; Белла — ни чай, ни кофе, ни сок; Дастан — ни кофе, ни молоко.</p>" +
+                "<ol>" +
+                "<li>Прямые запреты — $\\times$. У Беллы вычеркнуто 3 клетки из 4 $\\implies$ $\\checkmark$ Белла×Молоко.</li>" +
+                "<li>От $\\checkmark$ зачёркивай столбец «Молоко» (Амир, Дастан — $\\times$).</li>" +
+                "<li>У Амира осталась только клетка «Сок» $\\implies$ $\\checkmark$ Амир×Сок; зачёркиваем столбец «Сок» (Дастан — $\\times$).</li>" +
+                "<li>Дастану остался чай ($\\checkmark$), Карине — кофе ($\\checkmark$). <strong>Ответ: Дастан — чай.</strong></li>" +
+                "</ol>" +
+                "<table class='w-full text-sm border border-slate-200 my-2'><thead class='bg-slate-100 text-slate-600'><tr><th class='px-2 py-1 text-left'></th><th class='px-2 py-1 text-center'>Чай</th><th class='px-2 py-1 text-center'>Кофе</th><th class='px-2 py-1 text-center'>Сок</th><th class='px-2 py-1 text-center'>Молоко</th></tr></thead><tbody class='divide-y divide-slate-100'>" +
+                "<tr><td class='px-2 py-1'>Амир</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\checkmark$</td><td class='px-2 py-1 text-center'>$\\times$</td></tr>" +
+                "<tr><td class='px-2 py-1'>Белла</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\checkmark$</td></tr>" +
+                "<tr><td class='px-2 py-1'>Дастан</td><td class='px-2 py-1 text-center'>$\\checkmark$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td></tr>" +
+                "<tr><td class='px-2 py-1'>Карина</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\checkmark$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td></tr>" +
+                "</tbody></table>",
             en: "<p>For matching 5 people to 5 items, draw a quick grid on scrap paper:</p>" +
                 "<ol>" +
                 "<li>Mark direct negatives with $\\times$ and direct matches with $\\checkmark$.</li>" +
                 "<li>Whenever you place a $\\checkmark$, immediately fill the rest of that row and column with $\\times$.</li>" +
                 "<li>Use indirect clues ('the chess winner is older than Sara' $\\implies$ Sara $\\times$ chess) to force the remaining cells.</li>" +
-                "</ol>"
+                "</ol>" +
+                "<p><strong>A filled 4×4 grid, step by step.</strong> Amir, Bella, Dastan and Karina each order a different drink: tea, coffee, juice or milk. Amir orders neither tea nor coffee; Karina orders neither juice nor milk; Bella orders neither tea, coffee nor juice; Dastan orders neither coffee nor milk. What does Dastan order?</p>" +
+                "<ol>" +
+                "<li><strong>Step 1 — direct bans ($\\times$):</strong> Amir×tea, Amir×coffee; Karina×juice, Karina×milk; Bella×tea, Bella×coffee, Bella×juice; Dastan×coffee, Dastan×milk.</li>" +
+                "<li><strong>Step 2 — the row with one survivor:</strong> Bella has 3 of 4 cells crossed out — only 'Milk' is free: place $\\checkmark$ on Bella×Milk.</li>" +
+                "<li><strong>Step 3 — cascade from the $\\checkmark$:</strong> milk is taken, so cross out the whole Milk column: $\\times$ Amir×Milk, $\\times$ Dastan×Milk (Karina×Milk is already crossed).</li>" +
+                "<li><strong>Step 4 — a new survivor:</strong> Amir has only 'Juice' left: $\\checkmark$ Amir×Juice; cross out the Juice column: $\\times$ Dastan×Juice, $\\times$ Karina×Juice.</li>" +
+                "<li><strong>Step 5 — the remainder:</strong> only tea is left for Dastan ($\\checkmark$ Dastan×Tea — coffee was banned by the clues), and coffee for Karina ($\\checkmark$ Karina×Coffee). <strong>Answer: Dastan orders tea.</strong></li>" +
+                "</ol>" +
+                "<p>The final grid ($\\times$ — impossible, $\\checkmark$ — certain):</p>" +
+                "<table class='w-full text-sm border border-slate-200 my-2'><thead class='bg-slate-100 text-slate-600'><tr><th class='px-2 py-1 text-left'></th><th class='px-2 py-1 text-center'>Tea</th><th class='px-2 py-1 text-center'>Coffee</th><th class='px-2 py-1 text-center'>Juice</th><th class='px-2 py-1 text-center'>Milk</th></tr></thead><tbody class='divide-y divide-slate-100'>" +
+                "<tr><td class='px-2 py-1'>Amir</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\checkmark$</td><td class='px-2 py-1 text-center'>$\\times$</td></tr>" +
+                "<tr><td class='px-2 py-1'>Bella</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\checkmark$</td></tr>" +
+                "<tr><td class='px-2 py-1'>Dastan</td><td class='px-2 py-1 text-center'>$\\checkmark$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td></tr>" +
+                "<tr><td class='px-2 py-1'>Karina</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\checkmark$</td><td class='px-2 py-1 text-center'>$\\times$</td><td class='px-2 py-1 text-center'>$\\times$</td></tr>" +
+                "</tbody></table>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "3. Пересечение множеств внутри Logic Puzzles: $\\max(0,\\; A + B - N)$",
+            mix: "3. Пересечение множеств: $\\max(0,\\; A + B - N)$",
+            en: "3. Set Overlap Inside Logic Puzzles: $\\max(0,\\; A + B - N)$"
+          },
+          content: {
+            ru: "<p>Задача «В IT-клубе 15 участников. Минимум 10 пишут на Python и минимум 9 — на JavaScript» — это пересечение множеств, хотя тег у задачи Logic Puzzles. Формула (она же живёт в теме Formal Logic):</p>" +
+                "$$\\text{Min}(A \\cap B) = \\max(0,\\; A + B - N)$$" +
+                "<ul>" +
+                "<li><strong>Считай:</strong> $10 + 9 - 15 = 4$ $\\implies$ «минимум 4 знают оба языка» — верный вариант «не менее 4».</li>" +
+                "<li><strong>Отсечка:</strong> если бы $A + B < N$ (скажем, 5 и 4 при $N = 15$), формула дала бы минус — значит, пересечение может быть пустым, и гарантировано 0.</li>" +
+                "<li><strong>«Минимум» ≠ «ровно»:</strong> гарантировано «at least 4», а не «exactly 4» — оба языка могут знать все 9 изучающих JavaScript.</li>" +
+                "<li><strong>Максимум</strong> пересечения — $\\min(A, B)$: меньший круг целиком внутри большего.</li>" +
+                "</ul>",
+            mix: "<p>«15 участников, минимум 10 — Python, минимум 9 — JavaScript» — это пересечение множеств. Формула: $\\text{Min}(A \\cap B) = \\max(0,\\; A + B - N) = 10 + 9 - 15 = 4$ $\\implies$ «at least 4» (не «exactly 4»). Если $A + B < N$ — отсечка даёт 0: пересечение может быть пустым. Максимум пересечения — $\\min(A, B)$.</p>",
+            en: "<p>'A coding club has 15 members; at least 10 code in Python and at least 9 in JavaScript' is a set-overlap question, even though the tag says Logic Puzzles. The formula (it also lives in the Formal Logic topic): $\\text{Min}(A \\cap B) = \\max(0,\\; A + B - N) = 10 + 9 - 15 = 4$, so the guarantee is 'at least 4', never 'exactly 4' — up to 9 members could know both. If $A + B < N$, the clamp gives 0: the overlap may be empty. The maximum overlap is $\\min(A, B)$.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "4. «Unless / если не A или не B»: перевод в $\\neg(A \\lor B)$",
+            mix: "4. «Unless / если не A или не B» → $\\neg(A \\lor B)$",
+            en: "4. 'Unless / if not A or not B' as $\\neg(A \\lor B)$"
+          },
+          content: {
+            ru: "<p><strong>Перевод:</strong> «Поездка в горы состоится, если не пойдёт сильный дождь или не закроют перевал». Блокирующее условие — «дождь <em>или</em> закрытый перевал», то есть $R \\lor C$; поездка идёт, когда $\\neg(R \\lor C)$ (ни дождя, ни закрытия).</p>" +
+                "<p><strong>Отказ условия → сработала хотя бы одна причина:</strong> если поездка НЕ состоялась, контрапозитив даёт $R \\lor C$ — случилось <strong>хотя бы одно</strong> из двух: дождь, закрытие перевала или оба сразу. Не «и оба»!</p>" +
+                "<p><strong>Ловушка ответа:</strong> «дождь И перевал» — слишком сильно («или» не требует обоих); «только дождь» — слишком слабо (мог быть только перевал). Верен вариант «хотя бы одно из двух».</p>",
+            mix: "<p><strong>Перевод:</strong> «The trip goes ahead unless heavy rain or a closed pass»: блокирующее условие — $R \\lor C$ (дождь <em>или</em> закрытый перевал); поездка идёт при $\\neg(R \\lor C)$.</p>" +
+                "<p><strong>Отказ условия:</strong> поездка НЕ состоялась $\\implies R \\lor C$ — сработала <strong>хотя бы одна</strong> причина (или обе). «Обе сразу» — ловушка: «или» их не требует.</p>",
+            en: "<p><strong>Translation:</strong> 'The trip goes ahead unless heavy rain or a closed pass' — the blocking condition is 'rain OR closed pass', $R \\lor C$; the trip happens exactly when $\\neg(R \\lor C)$ (no rain and no closure).</p>" +
+                "<p><strong>Condition fails → at least one cause fired:</strong> if the trip did NOT go ahead, the contrapositive gives $R \\lor C$ — <strong>at least one</strong> of the two happened (rain, the closed pass, or both). 'Both happened' is too strong: 'or' does not require both; 'only rain' is too weak: the pass alone could explain it.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "5. Встречное движение: «окно встреч = 2 × время в пути»",
+            mix: "5. Встречное движение: «окно встреч = 2 × время в пути»",
+            en: "5. Head-On Motion: the Meeting Window = 2 × Travel Time"
+          },
+          content: {
+            ru: "<p><strong>Задача (hard, трамваи):</strong> трамваи ходят между двумя конечными через равные интервалы; путь в каждую сторону занимает ровно 1 час. Трамвай выезжает из Whitesea и за час пути встречает 6 трамваев, идущих в обратную сторону (не считая трамваев на конечных). Как часто отправляются трамваи из Greylake?</p>" +
+                "<p><strong>Вывод «окна встреч» — шаг за шагом:</strong></p>" +
+                "<ol>" +
+                "<li>Наш трамвай на линии с момента $t = 0$ до $t = 60$ минут: время в пути $T = 60$ мин.</li>" +
+                "<li>Встречный трамвай может нас встретить, только пока оба на линии: он выехал из Greylake в момент $s$ и будет на линии до $s + T$.</li>" +
+                "<li>Отрезки $[0; T]$ и $[s; s + T]$ пересекаются, когда $s > -T$ (иначе он выехал раньше и уже приехал на нашу конечную — трамваи на конечных не считаем) и $s < T$ (иначе он выехал после нашего приезда). Итого: $-T < s < T$.</li>" +
+                "<li>Значит, встречными являются все трамваи, выехавшие из Greylake <strong>за час до нашего выезда И в течение нашего часа пути</strong>: окно встреч $= 2 \\times T = 2 \\times 60 = 120$ минут.</li>" +
+                "<li>В это окно попадают 6 трамваев — шесть равных интервалов укладываются в 120 минут: $120 / 6 = 20$ минут. <strong>Ответ: каждые 20 минут.</strong></li>" +
+                "</ol>" +
+                "<p><strong>Ловушка:</strong> разделить $60 / 6 = 10$ — значит забыть трамваи, которые были на линии УЖЕ при нашем выезде (они нас тоже встречают). Отсюда и правило: <strong>окно встреч = 2 × время в пути</strong>.</p>",
+            mix: "<p><strong>Правило «окно встреч = 2 × время в пути» (полный вывод):</strong> трамвай на линии $[0; T]$ встречает все встречные, выехавшие в окне $(-T; T)$: те, что уже были на линии при нашем выезде ($s > -T$), и те, что выедут за наш час пути ($s < T$). Окно $= 2T = 120$ минут.</p>" +
+                "<p><strong>Трамваи (hard):</strong> 6 встречных трамваев заполняют окно 120 минут $\\implies 120 / 6 = 20$ минут. Ловушка $60 / 6 = 10$ — забыть трамваи, уже шедшие навстречу при нашем старте.</p>",
+            en: "<p><strong>The meeting-window rule (= 2 × travel time), derived:</strong> a tram on the line during $[0, T]$ meets every oncoming tram that left the other terminus inside the window $(-T, T)$ — those already on the line when we depart ($s > -T$; the ones at the terminals don't count) and those leaving during our own hour ($s < T$). The window is $2T = 120$ minutes.</p>" +
+                "<p><strong>Trams (hard):</strong> six oncoming trams fill the 120-minute window $\\implies 120 / 6 = 20$ minutes between departures. The trap is $60 / 6 = 10$ — forgetting the trams already heading our way when we set off.</p>"
           }
         }
       ]
@@ -389,9 +544,9 @@
         mix: "Неделя 3 (Практикум): Geometry & Trig — 4 главных шаблона",
         en: "Week 3 (Workshop): Right Triangles and Trigonometry Templates"
       },
-      readTime: "7 мин",
+      readTime: "8 мин",
       summary: {
-        ru: "Полный разбор геометрических и тригонометрических задач из пробника Cardiff: треугольник 30–60–90, высота к гипотенузе, разность 4-х степеней и углы без калькулятора.",
+        ru: "Полный разбор геометрических и тригонометрических задач из пробника Cardiff: треугольник 30–60–90 (площадь и периметр), высота к гипотенузе (прямой и обратный ход), разность 4-х степеней и табличные значения без калькулятора.",
         mix: "Разбор задач №1, №21, №24: треугольник 30–60–90, $CH = \\sqrt{AH\\cdot HB}$, $\\cos^4 2\\alpha - \\sin^4 2\\alpha$ и табличные углы.",
         en: "Worked solutions for the exact geometry and trig patterns tested: 30-60-90 triangles, altitude to hypotenuse, double-angle identities, and exact values."
       },
@@ -410,17 +565,19 @@
                 "<li>Катет напротив $30^\\circ$ равен половине гипотенузы: $AC = 10 / 2 = 5$.</li>" +
                 "<li>Второй катет больше в $\\sqrt{3}$ раз: $BC = 5\\sqrt{3}$.</li>" +
                 "<li>Площадь: $S = \\frac{1}{2} \\cdot 5 \\cdot 5\\sqrt{3} = \\frac{25\\sqrt{3}}{2}$.</li>" +
+                "<li><strong>Периметр (его спрашивают не реже площади!):</strong> $P = AC + BC + AB = 5 + 5\\sqrt{3} + 10 = 15 + 5\\sqrt{3}$ см — складывают все три стороны.</li>" +
                 "</ol>" +
                 "<p><strong>Пример 2 (Задача №24 пробника):</strong> Высота $CH$ к гипотенузе $AB$ делит её на отрезки $AH = 4$ и $HB = 9$. Найдите $CH$ и катет $AC$.</p>" +
                 "<ul>" +
                 "<li><strong>Высота:</strong> $CH = \\sqrt{AH \\cdot HB} = \\sqrt{4 \\cdot 9} = 6$.</li>" +
                 "<li><strong>Катет через проекцию:</strong> $AC = \\sqrt{AH \\cdot AB} = \\sqrt{4 \\cdot (4+9)} = \\sqrt{52} = 2\\sqrt{13}$.</li>" +
+                "<li><strong>Обратный ход:</strong> если даны $CH$ и $HB$, а отрезки гипотенузы — нет, вырази $AH$ из той же формулы: $AH = \\frac{CH^2}{HB}$, затем $AB = AH + HB$. Пример: $CH = 6$, $HB = 9 \\Rightarrow AH = \\frac{36}{9} = 4 \\Rightarrow AB = 4 + 9 = 13$ см.</li>" +
                 "</ul>",
             mix: "<p><strong>Пример 1 ($30^\\circ\\text{–}60^\\circ\\text{–}90^\\circ$):</strong> $AB = 10$, $\\angle A = 2\\angle B \\implies \\angle B = 30^\\circ$.<br>" +
-                "Катеты: $AC = 5$ и $BC = 5\\sqrt{3} \\implies S = \\frac{1}{2} \\cdot 5 \\cdot 5\\sqrt{3} = \\frac{25\\sqrt{3}}{2}$.</p>" +
-                "<p><strong>Пример 2 (Высота к гипотенузе):</strong> $AH = 4,\\; HB = 9 \\implies CH = \\sqrt{4 \\cdot 9} = 6$, а катет $AC = \\sqrt{AH \\cdot AB} = \\sqrt{4 \\cdot 13} = 2\\sqrt{13}$.</p>",
-            en: "<p><strong>Example 1 (30-60-90 Triangle):</strong> In right $\\triangle ABC$ with $AB = 10$ and $\\angle A = 2\\angle B$, we get $\\angle B = 30^\\circ$. Legs are $5$ and $5\\sqrt{3}$, so Area $= \\frac{1}{2}(5)(5\\sqrt{3}) = \\frac{25\\sqrt{3}}{2}$.</p>" +
-                "<p><strong>Example 2 (Altitude to Hypotenuse):</strong> If $AH = 4$ and $HB = 9$, then $CH = \\sqrt{4 \\cdot 9} = 6$ and leg $AC = \\sqrt{AH \\cdot AB} = \\sqrt{4 \\cdot 13} = 2\\sqrt{13}$.</p>"
+                "Катеты: $AC = 5$ и $BC = 5\\sqrt{3} \\implies S = \\frac{1}{2} \\cdot 5 \\cdot 5\\sqrt{3} = \\frac{25\\sqrt{3}}{2}$; периметр $P = 5 + 5\\sqrt{3} + 10 = 15 + 5\\sqrt{3}$.</p>" +
+                "<p><strong>Пример 2 (Высота к гипотенузе):</strong> $AH = 4,\\; HB = 9 \\implies CH = \\sqrt{4 \\cdot 9} = 6$, а катет $AC = \\sqrt{AH \\cdot AB} = \\sqrt{4 \\cdot 13} = 2\\sqrt{13}$. <strong>Обратный ход:</strong> даны $CH$ и $HB$? Тогда $AH = \\frac{CH^2}{HB}$ и $AB = AH + HB$ (пример: $CH = 6$, $HB = 9 \\Rightarrow AH = 4 \\Rightarrow AB = 13$).</p>",
+            en: "<p><strong>Example 1 (30-60-90 Triangle):</strong> In right $\\triangle ABC$ with $AB = 10$ and $\\angle A = 2\\angle B$, we get $\\angle B = 30^\\circ$. Legs are $5$ and $5\\sqrt{3}$, so Area $= \\frac{1}{2}(5)(5\\sqrt{3}) = \\frac{25\\sqrt{3}}{2}$ and the perimeter is $P = 5 + 5\\sqrt{3} + 10 = 15 + 5\\sqrt{3}$ cm.</p>" +
+                "<p><strong>Example 2 (Altitude to Hypotenuse):</strong> If $AH = 4$ and $HB = 9$, then $CH = \\sqrt{4 \\cdot 9} = 6$ and leg $AC = \\sqrt{AH \\cdot AB} = \\sqrt{4 \\cdot 13} = 2\\sqrt{13}$. <strong>Inverse route:</strong> when $CH$ and $HB$ are given instead of the segments, use $AH = \\frac{CH^2}{HB}$ and then $AB = AH + HB$ (e.g. $CH = 6$, $HB = 9$ give $AH = 4$ and $AB = 13$ cm).</p>"
           }
         },
         {
@@ -437,12 +594,17 @@
                 "<li>Вторая скобка равна $1$ (основное тождество).</li>" +
                 "<li>Первая скобка — косинус двойного угла для $2\\alpha$: $\\cos(2 \\cdot 2\\alpha) = \\cos(4\\alpha)$.</li>" +
                 "</ol>" +
+                "<p><strong>Таблица табличных значений (30°/45°/60°) — выучить наизусть:</strong><br>" +
+                "• $\\sin 30^\\circ = \\cos 60^\\circ = \\frac{1}{2}$; &nbsp;&nbsp; • $\\sin 45^\\circ = \\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$; &nbsp;&nbsp; • $\\sin 60^\\circ = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$.<br>" +
+                "Отсюда, например, $\\cos^2 45^\\circ = \\left(\\frac{\\sqrt{2}}{2}\\right)^2 = \\frac{2}{4} = \\frac{1}{2}$ — именно это значение нужно в №24 пробника: $\\sin 120^\\circ \\cdot \\cos 150^\\circ + \\cos^2 45^\\circ = -\\frac{3}{4} + \\frac{1}{2} = -\\frac{1}{4}$.</p>" +
                 "<p><strong>Быстрая таблица тупых углов (без калькулятора):</strong><br>" +
                 "• $\\sin(180^\\circ - \\alpha) = +\\sin\\alpha$ (во 2-й четверти синус положительный: $\\sin 120^\\circ = \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$).<br>" +
                 "• $\\cos(180^\\circ - \\alpha) = -\\cos\\alpha$ (косинус отрицательный: $\\cos 150^\\circ = -\\frac{\\sqrt{3}}{2}$).</p>",
             mix: "<p><strong>Пример 3:</strong> $\\cos^4(2\\alpha) - \\sin^4(2\\alpha) = (\\cos^2 2\\alpha - \\sin^2 2\\alpha)\\cdot 1 = \\cos(4\\alpha)$.</p>" +
+                "<p><strong>Табличные значения:</strong> $\\sin 30^\\circ = \\cos 60^\\circ = \\frac{1}{2}$; $\\sin 45^\\circ = \\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$; $\\sin 60^\\circ = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$. Значит $\\cos^2 45^\\circ = \\frac{1}{2}$.</p>" +
                 "<p><strong>Тупые углы:</strong> $\\sin 120^\\circ = +\\frac{\\sqrt{3}}{2}$, но $\\cos 120^\\circ = -\\frac{1}{2}$ и $\\cos 150^\\circ = -\\frac{\\sqrt{3}}{2}$ (знак минус во II четверти!).</p>",
             en: "<p><strong>Example 3:</strong> $\\cos^4(2\\alpha) - \\sin^4(2\\alpha) = (\\cos^2 2\\alpha - \\sin^2 2\\alpha)(\\cos^2 2\\alpha + \\sin^2 2\\alpha) = \\cos(4\\alpha) \\cdot 1 = \\cos(4\\alpha)$.</p>" +
+                "<p><strong>Standard values:</strong> $\\sin 30^\\circ = \\cos 60^\\circ = \\frac{1}{2}$; $\\sin 45^\\circ = \\cos 45^\\circ = \\frac{\\sqrt{2}}{2}$; $\\sin 60^\\circ = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$. Hence $\\cos^2 45^\\circ = \\frac{1}{2}$.</p>" +
                 "<p><strong>Obtuse angles:</strong> In Quadrant II, sine is positive ($\\sin 120^\\circ = \\frac{\\sqrt{3}}{2}$) while cosine is negative ($\\cos 120^\\circ = -\\frac{1}{2}$, $\\cos 150^\\circ = -\\frac{\\sqrt{3}}{2}$).</p>"
           }
         }
@@ -988,13 +1150,22 @@
         },
         distractors: {
           ru: [
-            "E — 9 это максимум пересечения, а не минимум."
+            "A — занижено: формула даёт гарантированный минимум 4 ($9 + 10 - 15$), меньше 4 пересечение быть не может.",
+            "B — занижено по той же причине: минимум 4, а не 3.",
+            "D — $15 - 10 = 5$: это ученики, не играющие в бадминтон (то есть только настольный теннис), а не играющие в оба.",
+            "E — 9 это максимум пересечения ($\\min(9, 10)$), а не минимум."
           ],
           mix: [
+            "A — занижено: минимум по формуле 4 ($9 + 10 - 15$), меньше быть не может.",
+            "B — занижено по той же причине: минимум 4, а не 3.",
+            "D — $15 - 10 = 5$: это «только настольный теннис», а не оба спорта.",
             "E — 9 это максимум пересечения, а спрашивают минимум."
           ],
           en: [
-            "E — 9 is the maximum possible overlap, not the minimum."
+            "A — too low: the formula guarantees a minimum of 4 ($9 + 10 - 15$); the overlap cannot be smaller.",
+            "B — too low for the same reason: the minimum is 4, not 3.",
+            "D — $15 - 10 = 5$: these are the members who do not play badminton (table tennis only), not those playing both.",
+            "E — 9 is the maximum possible overlap ($\\min(9, 10)$), not the minimum."
           ]
         }
       }

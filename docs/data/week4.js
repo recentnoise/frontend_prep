@@ -115,11 +115,11 @@
         mix: "Неделя 4: Формат TSA — Parallel Reasoning, Principles и таблицы",
         en: "Week 4: TSA Mixed — Parallel Reasoning, Principles and Tables"
       },
-      readTime: "6 мин",
+      readTime: "9 мин",
       summary: {
-        ru: "Сложные задания финальной части теста: поиск аналогичной логической ошибки без привязки к сюжету, оправдание принципа и быстрые таблицы.",
-        mix: "Parallel Reasoning через буквы A/B/C, выбор общего принципа и быстрые таблицы цен/скорости.",
-        en: "Tackling late-section TSA questions: parallel logical flaws, justifying principles, and fast rate/table problems."
+        ru: "Сложные задания финальной части теста: поиск аналогичной логической ошибки без привязки к сюжету, оправдание принципа, быстрые таблицы и целочисленные уравнения в деньгах.",
+        mix: "Parallel Reasoning через буквы A/B/C, выбор общего принципа, быстрые таблицы цен/скорости и целые уравнения в деньгах.",
+        en: "Tackling late-section TSA questions: parallel logical flaws, justifying principles, fast rate/table problems, and integer money equations."
       },
       sections: [
         {
@@ -159,9 +159,71 @@
           },
           content: {
             ru: "<p><strong>Пример (Цена чистого белка):</strong> Батончик A: 100 г, 40% белка, 800 тг → белка $40$ г, цена $800/40 = 20$ тг/г. Батончик B: 100 г, 50% белка, 900 тг → белка $50$ г, цена $900/50 = 18$ тг/г (выгоднее!). Сразу отбрасывай варианты, которые дороже и содержат меньше белка.</p>" +
-                "<p><strong>Пример (Кто бежал дольше?):</strong> Иман стартовала на 2 сек позже Майи и финишировала на 3 сек раньше неё. Значит, время Иман меньше времени Майи на $2 + 3 = 5$ секунд (а не $3 - 2 = 1$!). Всегда рисуй прямую времени.</p>",
-            mix: "<p><strong>Цена за 1 г:</strong> сначала вычисляй массу чистого вещества ($100 \\times 50\\% = 50$ г), потом дели цену на неё. В задачах на старт/финиш рисуй таймлайн: «позже на 2 с и раньше на 3 с» = разница $2 + 3 = 5$ секунд.</p>",
-            en: "<p><strong>Pure-ingredient cost:</strong> compute pure grams first ($100 \\times 50\\% = 50\\text{ g}$), then divide price by pure grams. For staggered race times, 'started 2s later and finished 3s earlier' means $2 + 3 = 5\\text{ s}$ faster.</p>"
+                "<p><strong>Пример (Кто бежал дольше?):</strong> Иман стартовала на 2 сек позже Майи и финишировала на 3 сек раньше неё. Значит, время Иман меньше времени Майи на $2 + 3 = 5$ секунд (а не $3 - 2 = 1$!). Всегда рисуй прямую времени.</p>" +
+                "<p><strong>Полная цепочка «скорость выше ⇒ время меньше»:</strong> скорость Иман выше на $25\\%$, то есть $v_I = 1.25 \\cdot v_M = \\frac{5}{4} v_M$. Дистанция одна, а время обратно пропорционально скорости: $t_I = \\frac{4}{5} t_M$, значит $t_M = \\frac{5}{4} t_I$. Подставь в разницу: $t_M - t_I = \\frac{5}{4} t_I - t_I = \\frac{1}{4} t_I = 5$ ⇒ $t_I = 20$ секунд. Не обрывай на половине «время меньше на 5 секунд» — доведи до уравнения!</p>" +
+                "<p><strong>Перевод м/с в минуты:</strong> $t = \\frac{S}{v}$ даёт время в секундах; чтобы получить минуты, дели на $60$. Luiz: $900 / 1.5 = 600$ с $= 10$ мин; Bianca: $1500 / 5 = 300$ с $= 5$ мин. Сравнивай времена только в одинаковых единицах.</p>",
+            mix: "<p><strong>Цена за 1 г:</strong> сначала вычисляй массу чистого вещества ($100 \\times 50\\% = 50$ г), потом дели цену на неё. В задачах на старт/финиш рисуй таймлайн: «позже на 2 с и раньше на 3 с» = разница $2 + 3 = 5$ секунд.</p>" +
+                "<p><strong>Полная цепочка speed → time:</strong> скорость выше на $25\\%$ = $v_I = 1.25 \\cdot v_M = \\frac{5}{4} v_M$; при одинаковой дистанции время обратно пропорционально скорости: $t_I = \\frac{4}{5} t_M$ и $t_M = \\frac{5}{4} t_I$. Разница в $5$ с даёт $\\frac{1}{4} t_I = 5$ ⇒ $t_I = 20$ с. Не обрывай цепочку на середине!</p>" +
+                "<p><strong>Метры и секунды в минуты:</strong> $t = S/v$ — это секунды; дели на $60$, чтобы получить минуты (900 м при 1.5 м/с = 600 с = 10 мин). Сравнивай только одинаковые единицы.</p>",
+            en: "<p><strong>Pure-ingredient cost:</strong> compute pure grams first ($100 \\times 50\\% = 50\\text{ g}$), then divide price by pure grams. For staggered race times, 'started 2s later and finished 3s earlier' means $2 + 3 = 5\\text{ s}$ faster.</p>" +
+                "<p><strong>The full speed → time chain:</strong> a speed $25\\%$ higher means $v_I = 1.25 \\cdot v_M = \\frac{5}{4} v_M$; over the same distance time is inversely proportional to speed, so $t_I = \\frac{4}{5} t_M$ and $t_M = \\frac{5}{4} t_I$. The $5$-second gap gives $\\frac{1}{4} t_I = 5$ ⇒ $t_I = 20$ s. Never stop at half the chain.</p>" +
+                "<p><strong>m/s to minutes:</strong> $t = S/v$ yields seconds; divide by $60$ for minutes (900 m at 1.5 m/s = 600 s = 10 min). Compare times only in the same units.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "4. Целочисленные уравнения в деньгах, бюджет и тарифы",
+            mix: "4. Целые уравнения в деньгах, бюджет и тарифы (Integer Equations)",
+            en: "4. Integer Money Equations, Budgets and Tariff Plans"
+          },
+          content: {
+            ru: "<p><strong>Правило 1 — целочисленные уравнения в деньгах.</strong> Билеты по $1100$ и $900$ тг, кассир собрал ровно $12\\,400$ тг. Сократи на $100$: $11A + 9S = 124$. Перебирай <strong>меньший множитель</strong> ($S = 1, 2, 3, \\ldots$) и проверяй делимость: $(124 - 9S)$ должно делиться на $11$ нацело и давать целое $A > 0$. Единственное решение: $A = 8$, $S = 4$. В таких задачах ищи <strong>единственный положительный целочисленный корень</strong> — второго обычно просто нет.</p>" +
+                "<p><strong>Правило 2 — максимум количества при фиксированном бюджете.</strong> Чай $300$, кофе $500$, шоколад $600$; потрачено ровно $6400$ тг, чая и кофе поровну. Сгруппируй два дешёвых напитка в <strong>пару</strong> (чай + кофе = $800$ тг) и перебирай число пар $k \\ge 1$: остаток $6400 - 800k$ должен делиться на $600$ и быть не меньше $600$. При $k = 5$ остаток $2400$ = $4$ шоколада → всего $5 + 5 + 4 = 14$ напитков — это максимум.</p>" +
+                "<p><strong>Правило 3 — сравнение тарифов в четыре варианта.</strong> Не останавливайся на первом похожем ответе! Посчитай <strong>все</strong> варианты и сравни: $40$ поездок по $120$ = $4800$ тг; четыре 7-дневных проездных = $4000$ тг; один 30-дневный = $4200$ тг; три 7-дневных + 5 дней по разовым ($1200$ тг) = $4200$ тг. Дешевле всего четыре 7-дневных ($4000$ тг).</p>",
+            mix: "<p><strong>Правило 1 — integer equations в деньгах.</strong> $1100A + 900S = 12400$ → делим на $100$: $11A + 9S = 124$. Перебирай <strong>меньший множитель</strong> и проверяй делимость: $(124 - 9S)$ должно быть положительно и кратно $11$. Единственный корень: $A = 8$, $S = 4$ (аналогично $13A + 7C = 100$ → $A = 5$, $C = 5$).</p>" +
+                "<p><strong>Правило 2 — maximum quantity при бюджете.</strong> Сгруппируй дешёвое в пару (чай + кофе = $800$ тг) и перебирай число пар $k$: остаток должен делиться на цену третьего напитка. При $k = 5$ остаток $2400$ = $4$ шоколада → максимум $14$ напитков.</p>" +
+                "<p><strong>Правило 3 — tariff comparison.</strong> Считай ВСЕ четыре варианта: $40 \\times 120 = 4800$; четыре 7-дневных = $4000$; 30-дневный = $4200$; микс = $4200$. Дешевле — четыре 7-дневных проездных.</p>",
+            en: "<p><strong>Rule 1 — integer money equations.</strong> Tickets at $1100$ and $900$ tenge, total exactly $12400$: divide by $100$ to get $11A + 9S = 124$. Enumerate the <strong>smaller factor</strong> and check divisibility: $(124 - 9S)$ must be a positive multiple of $11$. The unique positive integer root is $A = 8$, $S = 4$ (same move as $13A + 7C = 100$ → $A = 5$, $C = 5$).</p>" +
+                "<p><strong>Rule 2 — maximum quantity on a fixed budget.</strong> Group the two cheap items into a pair (tea + coffee = $800$) and try the number of pairs $k$: the remainder must divide evenly by the third price. At $k = 5$ the remainder $2400$ buys $4$ chocolates → the maximum is $14$ drinks.</p>" +
+                "<p><strong>Rule 3 — compare all four tariff plans.</strong> Never stop at the first plausible option: $40 \\times 120 = 4800$; four 7-day passes = $4000$; one 30-day pass = $4200$; a mix = $4200$. Four 7-day passes win.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "5. Сетка расписания: «два дня не подряд»",
+            mix: "5. Сетка расписания: «два дня не подряд» (Grid Logic)",
+            en: "5. Schedule Grids: Two Non-Adjacent Days"
+          },
+          content: {
+            ru: "<p><strong>Шаг 1.</strong> Впиши сначала <strong>точные</strong> условия: История — в пятницу; Физика — во вторник и ещё в один день. Осталось Пн, Ср, Чт.</p>" +
+                "<p><strong>Шаг 2.</strong> Наложи ограничение «два дня Math <strong>не подряд</strong>». Если бы Физика забрала Понедельник, Математике достались бы Ср + Чт — а это <strong>соседние</strong> дни, значит так нельзя. Единственный выход: Понедельник забирает Математика (второй день Math — Ср или Чт, Физика — оставшийся).</p>" +
+                "<p><strong>Приём для «ОБЯЗАНО / must be true»:</strong> ищи день, который остаётся единственным возможным <strong>при любом допустимом раскладе</strong>. Здесь это Понедельник — математика стоит там при любом варианте, а Ср и Чт возможны лишь выборочно.</p>",
+            mix: "<p><strong>Шаг 1.</strong> Впиши точные условия: History = Friday, Physics = Tuesday + one more day. Осталось Пн, Ср, Чт.</p>" +
+                "<p><strong>Шаг 2.</strong> Ограничение «два дня Math не подряд»: если Physics заберёт Monday, то Математике достанутся Ср + Чт — соседние дни, нельзя. Значит Monday обязана забрать Математика.</p>" +
+                "<p><strong>Приём для «must be true»:</strong> ищи день, единственный возможный при любом допустимом раскладе — здесь это Monday.</p>",
+            en: "<p><strong>Step 1.</strong> Fill the fixed conditions first: History = Friday, Physics = Tuesday plus one more day. Monday, Wednesday and Thursday remain.</p>" +
+                "<p><strong>Step 2.</strong> Apply 'the two Math days are not adjacent'. If Physics took Monday, Math would be stuck on Wednesday + Thursday — adjacent, impossible. So Monday must be a Math day (the second Math day is Wednesday or Thursday, and Physics takes the other).</p>" +
+                "<p><strong>For 'must be true' items:</strong> find the day that stays possible in every valid arrangement — here, Monday.</p>"
+          }
+        },
+        {
+          type: "theory",
+          title: {
+            ru: "6. Индикаторы главного вывода (в т.ч. «Поэтому»)",
+            mix: "6. Индикаторы главного вывода (Main Conclusion Indicators)",
+            en: "6. Main-Conclusion Indicators (Including 'Therefore')"
+          },
+          content: {
+            ru: "<p>Вопрос «What is the main conclusion?» встречается и в TSA-секции. Главный вывод часто стоит сразу после слова-индикатора или в самом начале текста:</p>" +
+                "<ul><li><strong>Русские индикаторы:</strong> <em>поэтому, следовательно, значит, итак, таким образом, выходит, что</em>.</li>" +
+                "<li><strong>English indicators:</strong> <code>therefore</code>, <code>so</code>, <code>thus</code>, <code>consequently</code>, <code>it follows that</code>.</li></ul>" +
+                "<p><strong>Пример:</strong> «Планшеты облегчают рюкзаки, но экран хуже запоминает длинные тексты, а ремонт гаджетов дорог. <strong>Поэтому</strong> школам следует использовать планшеты только для коротких заданий…» — рекомендация после «Поэтому» и есть главный вывод; всё до него — предпосылки и уступки. Полная схема разбора — в конспекте «Скелет аргумента» (тема Argument Structure).</p>",
+            mix: "<p>Main Conclusion в TSA тоже ищется по индикаторам: <code>therefore</code>, <code>so</code>, <code>thus</code>, <code>consequently</code>; по-русски — «поэтому», «следовательно», «значит», «итак».</p>" +
+                "<p><strong>Пример:</strong> плюсы и минусы планшетов → «<strong>Поэтому</strong> школам следует использовать планшеты только для коротких заданий» — рекомендация после индикатора и есть главный вывод; остальное — premises и уступки. Полная схема — в конспекте «Скелет аргумента».</p>",
+            en: "<p>Main-conclusion questions appear in the TSA section too. The main conclusion often sits right after an indicator word or at the very start: <code>therefore</code>, <code>so</code>, <code>thus</code>, <code>consequently</code>, <code>it follows that</code>.</p>" +
+                "<p><strong>Example:</strong> pros and cons of tablets → 'Therefore, schools should use tablets only for short tasks' — the recommendation after the indicator is the main conclusion; everything before it is premises or a concession. The full breakdown lives in the Argument Structure lesson.</p>"
           }
         }
       ]
@@ -175,11 +237,11 @@
         mix: "Неделя 4: Комбинаторика и вероятность (5 задач из пробника)",
         en: "Week 4: Combinatorics and Probability (5 Exam Templates)"
       },
-      readTime: "7 мин",
+      readTime: "10 мин",
       summary: {
-        ru: "В пробнике Cardiff сразу 5 задач на подсчёт вариантов и вероятность: метод склейки, чётные числа без нуля впереди, комитеты и шахматная доска.",
-        mix: "Метод склейки, чётные/нечётные числа без нуля в начале, сочетания «хотя бы 2» и фигуры на шахматной доске.",
-        en: "Glue method for adjacent seating, even/odd digits avoiding leading zero, 'at least 2' committees, and chessboard placements."
+        ru: "В пробнике Cardiff сразу 5 задач на подсчёт вариантов и вероятность: метод склейки, чётные числа без нуля впереди, комитеты и шахматная доска — теперь с полными выводами каждой формулы (разделы 2–3).",
+        mix: "Метод склейки, чётные/нечётные числа без нуля в начале, сочетания «хотя бы 2» и фигуры на шахматной доске — с полными выводами (разделы 2–3).",
+        en: "Glue method for adjacent seating, even/odd digits avoiding leading zero, 'at least 2' committees, and chessboard placements — now with every formula derived in full (sections 2–3)."
       },
       sections: [
         {
@@ -191,34 +253,101 @@
           },
           content: {
             ru: "<ol>" +
-                "<li><strong>«Сидят рядом» (Метод склейки):</strong> если 2 человека из $n$ должны сидеть рядом, склей их в 1 блок. Блоков становится $(n-1)$, способов переставить блоки $(n-1)!$, а внутри пары $2!$ перестановок. Итого: $(n-1)! \\cdot 2!$.</li>" +
-                "<li><strong>«Хотя бы 2» (Комитеты):</strong> складывай случаи (2, 3, 4…) или вычитай запрещённые из общего числа $\\binom{n}{k} = \\frac{n(n-1)\\dots(n-k+1)}{k!}$.</li>" +
+                "<li><strong>«Сидят рядом» (Метод склейки):</strong> если 2 человека из $n$ должны сидеть рядом, склей их в 1 блок. Блоков становится $(n-1)$, способов переставить блоки $(n-1)!$, а внутри пары $2!$ перестановок. Итого: $(n-1)! \\cdot 2!$ <em>(вывод — в разделе 2)</em>.</li>" +
+                "<li><strong>«Хотя бы 2» (Комитеты):</strong> складывай случаи (2, 3, 4…) или вычитай запрещённые из общего числа $\\binom{n}{k} = \\frac{n(n-1)\\dots(n-k+1)}{k!}$ <em>(оба пути разобраны в разделе 3)</em>.</li>" +
                 "<li><strong>Чётные/нечётные числа без повторений:</strong> всегда начинай заполнять с <strong>последней цифры</strong>, а затем проверяй первую (чтобы туда не попал $0$!).</li>" +
-                "<li><strong>Две фигуры на доске $8 \\times 8$:</strong><br>• для <strong>ладей</strong>: белая — $64$ клетки, она бьёт строку (8) + столбец (8) − 1 = $15$ клеток, для чёрной остаётся $64 - 15 = 49$ клеток ($64 \\times 49 = 3\\,136$);<br>• для <strong>королей</strong>: дели белые клетки на 4 угловых ($60$ мест), 24 крайних ($58$ мест) и 36 центральных ($55$ мест)!</li>" +
+                "<li><strong>Две фигуры на доске $8 \\times 8$:</strong><br>• для <strong>ладей</strong>: белая — $64$ клетки, она бьёт строку (8) + столбец (8) − 1 = $15$ клеток, для чёрной остаётся $64 - 15 = 49$ клеток ($64 \\times 49 = 3\\,136$);<br>• для <strong>королей</strong>: дели белые клетки на 4 угловых ($60$ мест), 24 крайних ($58$ мест) и 36 центральных ($55$ мест)! <em>(вывод — в разделе 2)</em></li>" +
                 "<li><strong>Турнир на выбывание (нокаут):</strong> в каждом матче выбывает ровно один игрок. Чтобы из $N$ игроков остался один чемпион, должно выбыть $N - 1$ — значит, сыграно ровно $N - 1$ матчей, и раунды считать не нужно. <em>Пример:</em> 64 теннисиста → $64 - 1 = 63$ матча.</li>" +
                 "</ol>",
             mix: "<ol>" +
-                "<li><strong>Метод склейки:</strong> $(n-1)! \\cdot 2!$ способов.</li>" +
-                "<li><strong>«Хотя бы k»:</strong> $\\binom{n}{k} = \\frac{n!}{k!(n-k)!}$ — сумма нужных случаев или $\\text{Всего} - \\text{Запрещённые}$.</li>" +
+                "<li><strong>Метод склейки:</strong> $(n-1)! \\cdot 2!$ способов <em>(вывод — раздел 2)</em>.</li>" +
+                "<li><strong>«Хотя бы k»:</strong> $\\binom{n}{k} = \\frac{n!}{k!(n-k)!}$ — сумма нужных случаев или $\\text{Всего} - \\text{Запрещённые}$ <em>(раздел 3)</em>.</li>" +
                 "<li><strong>Чётные числа:</strong> сначала ставь последнюю цифру, и <strong>отдельно</strong> считай $0$ в конце!</li>" +
-                "<li><strong>Шахматы:</strong> ладьи $64 \\times 49 = 3\\,136$; короли $4\\cdot 60 + 24\\cdot 58 + 36\\cdot 55 = 3\\,612$.</li>" +
+                "<li><strong>Шахматы:</strong> ладьи $64 \\times 49 = 3\\,136$; короли $4\\cdot 60 + 24\\cdot 58 + 36\\cdot 55 = 3\\,612$ <em>(вывод — раздел 2)</em>.</li>" +
                 "<li><strong>Нокаут-турнир (knockout):</strong> каждый матч выбывает ровно $1$ игрок → чемпион определяется среди $N$ игроков за $N - 1$ матчей. <em>Пример:</em> 64 игрока → $63$ матча.</li>" +
                 "</ol>",
             en: "<ol>" +
-                "<li><strong>Adjacent seating (Glue method):</strong> $(n-1)! \\cdot 2!$ arrangements.</li>" +
-                "<li><strong>'At least k' committees:</strong> sum valid cases using $\\binom{n}{k}$ or subtract unwanted cases from total.</li>" +
+                "<li><strong>Adjacent seating (Glue method):</strong> $(n-1)! \\cdot 2!$ arrangements (derivation in section 2).</li>" +
+                "<li><strong>'At least k' committees:</strong> sum valid cases using $\\binom{n}{k}$ or subtract unwanted cases from total (both routes worked in section 3).</li>" +
                 "<li><strong>Even digits without repetition:</strong> fill the units digit first, splitting '$0$ at the end' from '$2, 4, \\dots$ at the end'.</li>" +
-                "<li><strong>Chessboard placements:</strong> non-attacking rooks $= 64 \\times 49 = 3,136$; non-attacking kings $= 4(60) + 24(58) + 36(55) = 3,612$.</li>" +
+                "<li><strong>Chessboard placements:</strong> non-attacking rooks $= 64 \\times 49 = 3,136$; non-attacking kings $= 4(60) + 24(58) + 36(55) = 3,612$ (derivation in section 2).</li>" +
                 "<li><strong>Knockout tournaments:</strong> every match eliminates exactly one player, so a champion is decided among $N$ players after exactly $N - 1$ matches — no need to count rounds. <em>Example:</em> 64 tennis players $\\to 64 - 1 = 63$ matches.</li>" +
                 "</ol>"
           }
         },
         {
+          type: "example",
+          title: {
+            ru: "2. Выводы, которых не хватало: метод склейки и короли 8×8",
+            mix: "2. Выводы: метод склейки и короли 8×8",
+            en: "2. Missing Derivations: the Glue Method and Kings on 8×8"
+          },
+          content: {
+            ru: "<p><strong>Откуда $(n-1)! \\cdot 2!$ (метод склейки)?</strong> Пусть $n$ человек садятся в ряд, и двое из них (А и Б) обязаны сидеть рядом.</p>" +
+                "<ul>" +
+                "<li><strong>Шаг 1 — склейка.</strong> Склеиваем А и Б в один блок. Объектов становится не $n$, а $n - 1$: это $(n - 2)$ отдельных людей плюс $1$ блок. Расставить $n - 1$ объектов в ряд — $(n-1)!$ способов.</li>" +
+                "<li><strong>Шаг 2 — содержимое блока.</strong> Внутри блока А и Б могут стоять как А-Б, так и Б-А — это $2! = 2$ способа.</li>" +
+                "<li><strong>Шаг 3 — правило произведения.</strong> Два независимых выбора перемножаем: $(n-1)! \\cdot 2!$.</li>" +
+                "</ul>" +
+                "<p><strong>Пример на 6 человек:</strong> 6 студентов садятся в ряд на 6 мест. Сколькими способами это можно сделать, если Алия и Борис обязаны сидеть рядом?</p>" +
+                "<p>Блоков после склейки: $6 - 1 = 5$ → расстановок блоков $5! = 120$; внутри блока — $2! = 2$ варианта. Итого: $5! \\cdot 2! = 120 \\cdot 2 = 240$ благоприятных расстановок из $6! = 720$ всех. <em>Вероятностная версия этой же задачи («Алия и Борис НЕ рядом», ответ $\\frac{2}{3}$) разобрана в практикуме w4x-math-1.</em></p>" +
+                "<p><strong>Откуда берутся 60, 58 и 55 (короли на доске $8 \\times 8$)?</strong> Белый король занимает клетку и «бьёт» её плюс соседние по шагу короля. Чёрному королю запрещены клетка белого и все битые клетки. Сколько разрешено — зависит от <strong>зоны</strong>, в которой стоит белый король (всего на доске $64$ клетки):</p>" +
+                "<ul>" +
+                "<li><strong>4 угловые клетки:</strong> белый король в углу бьёт себя и 3 соседние — под запретом $4$ клетки, разрешено $64 - 4 = 60$. Вклад: $4 \\cdot 60 = 240$.</li>" +
+                "<li><strong>24 крайние, не угловые</strong> — по $6$ клеток на каждую из 4 сторон: король бьёт себя и 5 соседей — под запретом $6$, разрешено $58$. Вклад: $24 \\cdot 58 = 1392$.</li>" +
+                "<li><strong>36 внутренних клеток</strong> — центральное поле $6 \\times 6$: король бьёт себя и 8 соседей — под запретом $9$, разрешено $55$. Вклад: $36 \\cdot 55 = 1980$.</li>" +
+                "</ul>" +
+                "<p><strong>Ответ:</strong> $240 + 1392 + 1980 = 3612$ расстановок (короли разного цвета, поэтому пары упорядочены). Проверка зон: $4 + 24 + 36 = 64$ ✓. Зональный разбор для доски $6 \\times 6$ (ответ $1040$) — в практикуме w4x-math-1.</p>",
+            mix: "<p><strong>Вывод $(n-1)! \\cdot 2!$:</strong> склеиваем пару в 1 блок → объектов $n - 1$ → $(n-1)!$ расстановок блоков; внутри блок даёт $2!$ перестановок. Правило произведения: $(n-1)! \\cdot 2!$.</p>" +
+                "<p><strong>Пример (6 человек):</strong> Алия и Борис должны сидеть рядом: $5! \\cdot 2! = 120 \\cdot 2 = 240$ расстановок из $6! = 720$ всех. Вероятность «рядом» $= \\frac{240}{720} = \\frac{1}{3}$.</p>" +
+                "<p><strong>Короли 8×8 — вывод 60/58/55:</strong> чёрному королю запрещены клетка белого и все битые им. Зоны: 4 угловые (бьёт 4 клетки → $64 - 4 = 60$); 24 крайних не угловых (бьёт 6 → $58$); 36 внутренних (бьёт 9 → $55$).</p>" +
+                "<p>Итого: $4 \\cdot 60 + 24 \\cdot 58 + 36 \\cdot 55 = 240 + 1392 + 1980 = 3612$. Проверка зон: $4 + 24 + 36 = 64$ ✓. Доска $6 \\times 6$ — в w4x-math-1.</p>",
+            en: "<p><strong>Deriving $(n-1)! \\cdot 2!$ (glue method):</strong> $n$ people sit in a row and two of them (A and B) must be adjacent. Glue the pair into one block: instead of $n$ objects we arrange $n - 1$ (the other $n-2$ people plus $1$ block) — that is $(n-1)!$ ways. Inside the block the pair can swap — $2! = 2$ ways. Product rule: $(n-1)! \\cdot 2!$.</p>" +
+                "<p><strong>Worked example (6 people):</strong> six students sit in a row; Aliya and Boris must be adjacent. Blocks: $6 - 1 = 5$ → $5! = 120$ block orders, times $2! = 2$ internal swaps: $5! \\cdot 2! = 240$ favourable arrangements out of $6! = 720$. (The probability version — \"not adjacent\", answer $\\frac{2}{3}$ — is worked in workshop w4x-math-1.)</p>" +
+                "<p><strong>Deriving 60, 58 and 55 (kings on an $8 \\times 8$ board):</strong> the White king occupies a square and attacks it plus the squares around it; the Black king cannot stand on the White square or on any attacked square. Zones (the board has $64$ squares):</p>" +
+                "<ul>" +
+                "<li><strong>4 corner squares:</strong> the king attacks $4$ squares → $64 - 4 = 60$ allowed. Contribution: $4 \\cdot 60 = 240$.</li>" +
+                "<li><strong>24 edge (non-corner) squares</strong> — $6$ per side: attacks $6$ squares → $58$ allowed. Contribution: $24 \\cdot 58 = 1392$.</li>" +
+                "<li><strong>36 interior squares</strong> — the central $6 \\times 6$ field: attacks $9$ → $55$ allowed. Contribution: $36 \\cdot 55 = 1980$.</li>" +
+                "</ul>" +
+                "<p><strong>Total:</strong> $240 + 1392 + 1980 = 3612$ placements (the kings differ in colour, so the pairs are ordered). Zone check: $4 + 24 + 36 = 64$ ✓. The $6 \\times 6$ version (answer $1040$) is in workshop w4x-math-1.</p>"
+          }
+        },
+        {
+          type: "example",
+          title: {
+            ru: "3. Шары одного и разного цвета; комитет «хотя бы 2» через complement",
+            mix: "3. Шары: произведение вместо суммы; комитет «at least 2» через complement",
+            en: "3. Ball Colours and the 'At Least 2' Committee via Complement"
+          },
+          content: {
+            ru: "<p><strong>Шары: считайте пары.</strong> В коробке 4 красных и 6 синих шара; вытаскивают 2 шара одновременно. Всего пар из 10 шаров: $\\binom{10}{2} = 45$ — это знаменатель любой вероятности.</p>" +
+                "<ul>" +
+                "<li><strong>Разный цвет = ПРОИЗВЕДЕНИЕ количеств</strong> (каждый красный можно спарить с каждым синим): $4 \\cdot 6 = 24$ пары. Это НЕ сумма $4 + 6 = 10$!</li>" +
+                "<li><strong>Одинаковый цвет = сумма сочетаний внутри одного цвета:</strong> $\\binom{4}{2} + \\binom{6}{2} = 6 + 15 = 21$.</li>" +
+                "</ul>" +
+                "<p>Контроль полноты: $24 + 21 = 45 = \\binom{10}{2}$ ✓. Тогда $P(\\text{разный цвет}) = \\frac{24}{45} = \\frac{8}{15}$, а $P(\\text{одинаковый}) = \\frac{21}{45} = \\frac{7}{15}$.</p>" +
+                "<p><strong>Второй тип (оба шара одного цвета):</strong> 4 красных и 5 синих → $\\frac{\\binom{4}{2} + \\binom{5}{2}}{\\binom{9}{2}} = \\frac{6 + 10}{36} = \\frac{16}{36} = \\frac{4}{9}$.</p>" +
+                "<p><strong>Комитет «хотя бы 2» — путь через complement.</strong> Из 5 мальчиков и 4 девочек выбирают комитет из 4 человек; в нём должно быть хотя бы 2 девочки. Оба пути дают один ответ:</p>" +
+                "<ul>" +
+                "<li><strong>Путь 1 — сумма случаев:</strong> $(2\\text{Д}, 2\\text{М}) = \\binom{4}{2}\\binom{5}{2} = 60$; $(3\\text{Д}, 1\\text{М}) = 20$; $(4\\text{Д}, 0\\text{М}) = 1$. Итого $60 + 20 + 1 = 81$.</li>" +
+                "<li><strong>Путь 2 — complement (вычти запрещённое из общего):</strong> всего комитетов $\\binom{9}{4} = 126$; запрещены «меньше 2 девочек»: ни одной девочки $\\binom{5}{4} = 5$ и ровно одна девочка $\\binom{4}{1}\\binom{5}{3} = 4 \\cdot 10 = 40$. Итого $126 - 5 - 40 = 81$ ✓.</li>" +
+                "</ul>" +
+                "<p><strong>Когда какой путь:</strong> считай «плохие» случаи — если их меньше, чем «хороших» (здесь 2 против 3), complement короче и надёжнее. Нотация на всю тема одна: $C(n, r) = \\binom{n}{r} = \\frac{n!}{r!(n-r)!}$.</p>",
+            mix: "<p><strong>Шары (4 красных, 6 синих, вынимают 2):</strong> всего пар $\\binom{10}{2} = 45$. Разный цвет = ПРОИЗВЕДЕНИЕ количеств $4 \\cdot 6 = 24$ (не сумма $4+6$!); одинаковый цвет = $\\binom{4}{2} + \\binom{6}{2} = 21$. Контроль: $24 + 21 = 45$ ✓ → $P(\\text{разный}) = \\frac{24}{45} = \\frac{8}{15}$.</p>" +
+                "<p><strong>Комитет из 4 из 5М + 4Д, «хотя бы 2 девочки» — два пути:</strong> 1) случаи: $\\binom{4}{2}\\binom{5}{2} + \\binom{4}{3}\\binom{5}{1} + \\binom{4}{4} = 60 + 20 + 1 = 81$. 2) Complement: $\\binom{9}{4} - \\binom{5}{4} - \\binom{4}{1}\\binom{5}{3} = 126 - 5 - 40 = 81$ ✓.</p>" +
+                "<p>Правило: если «плохих» случаев меньше, чем «хороших», считай через complement (Всего − Запрещённые). Нотация одна: $C(n,r) = \\binom{n}{r}$.</p>",
+            en: "<p><strong>Balls (4 red, 6 blue, draw 2):</strong> count PAIRS — total $\\binom{10}{2} = 45$. Different colours = PRODUCT of the counts: $4 \\cdot 6 = 24$ (not the sum $4 + 6$!); same colour = $\\binom{4}{2} + \\binom{6}{2} = 21$. Check: $24 + 21 = 45$, so $P(\\text{different}) = \\frac{24}{45} = \\frac{8}{15}$.</p>" +
+                "<p><strong>Committee of 4 from 5 boys and 4 girls, AT LEAST 2 girls — two routes:</strong> 1) case sum: $\\binom{4}{2}\\binom{5}{2} + \\binom{4}{3}\\binom{5}{1} + \\binom{4}{4} = 60 + 20 + 1 = 81$. 2) complement: $\\binom{9}{4} - \\binom{5}{4} - \\binom{4}{1}\\binom{5}{3} = 126 - 5 - 40 = 81$.</p>" +
+                "<p>Rule of thumb: when the 'bad' cases are fewer than the 'good' ones, use the complement (Total − Forbidden). One notation throughout: $C(n,r) = \\binom{n}{r}$.</p>"
+          }
+        },
+        {
           type: "algorithm",
           title: {
-            ru: "2. Подробный разбор задачи с нулём (3-значные чётные из $\\{0,1,2,3,4,5\\}$)",
-            mix: "2. Разбор ловушки с нулём в начале числа",
-            en: "2. Worked Example: Leading-Zero Trap"
+            ru: "4. Подробный разбор задачи с нулём (3-значные чётные из $\\{0,1,2,3,4,5\\}$)",
+            mix: "4. Разбор ловушки с нулём в начале числа",
+            en: "4. Worked Example: Leading-Zero Trap"
           },
           content: {
             ru: "<p>Сколько трёхзначных чётных чисел без повторения цифр можно составить из $\\{0, 1, 2, 3, 4, 5\\}$?</p>" +
@@ -236,14 +365,14 @@
         {
           type: "trap",
           title: {
-            ru: "3. Частые ошибки",
-            mix: "3. Частые ошибки",
-            en: "3. Common Traps"
+            ru: "5. Частые ошибки",
+            mix: "5. Частые ошибки",
+            en: "5. Common Traps"
           },
           content: {
             ru: "<ul>" +
                 "<li>Забыть умножить на $2!$ в задаче «сидят рядом» (Амина и Тимур могут сидеть как АТ, так и ТА).</li>" +
-                "<li>Считать $3 \\times 5 \\times 4 = 60$ для чётных чисел с нулём в наборе (туда попадают несуществующие числа вроде `024`).</li>" +
+                "<li>Считать $3 \\times 5 \\times 4 = 60$ для чётных чисел с нулём в наборе (туда попадают несуществующие числа вроде «024»).</li>" +
                 "</ul>",
             mix: "<ul>" +
                 "<li>Забыть $2!$ внутри склеенной пары.</li>" +
@@ -266,11 +395,11 @@
         mix: "Неделя 4: Парабола прибыли, турниры и статистика (№27–30 пробника)",
         en: "Week 4: Profit Maximisation, Tournaments and Statistics Puzzles"
       },
-      readTime: "7 мин",
+      readTime: "10 мин",
       summary: {
-        ru: "Самые дорогие задачи из конца математического теста: вершина параболы за 15 секунд без производной, круговые турниры и поиск чисел по моде/медиане.",
-        mix: "Середина между корнями параболы, круговые турниры и задачи на Mean + Median + Unique Mode.",
-        en: "Midpoint-of-roots profit optimisation, round-robin tournaments, and Mean/Median/Mode integer puzzles."
+        ru: "Самые дорогие задачи из конца математического теста: вершина параболы за 15 секунд без производной, круговые турниры и поиск чисел по моде/медиане. Плюс восемь мини-выводов редких приёмов: телескоп, гармоническое среднее, возрастная сумма, остатки и НОК, двое выбывших, AM-GM, максимум наименьшего и загон у стены.",
+        mix: "Середина между корнями параболы, круговые турниры и задачи на Mean + Median + Unique Mode. Плюс мини-выводы восьми редких приёмов.",
+        en: "Midpoint-of-roots profit optimisation, round-robin tournaments, and Mean/Median/Mode integer puzzles. Plus eight mini-derivations of rarer techniques: telescoping, harmonic mean, age sums, LCM remainders, two drop-outs, AM-GM, the largest possible minimum, and the wall enclosure."
       },
       sections: [
         {
@@ -317,11 +446,45 @@
           }
         },
         {
+          type: "algorithm",
+          title: {
+            ru: "3. Мини-выводы: восемь приёмов конца варианта",
+            mix: "3. Мини-выводы восьми приёмов (к трём шаблонам выше)",
+            en: "3. Mini-Derivations: Eight End-of-Paper Techniques"
+          },
+          content: {
+            ru: "<p><strong>Мини-вывод 1 — телескопическая разность:</strong> для $T_n = \\frac{1}{n(n+2)}$ найдите $T_n - T_{n+1}$. Общий знаменатель — все четыре множителя подряд: $T_n - T_{n+1} = \\frac{1}{n(n+2)} - \\frac{1}{(n+1)(n+3)} = \\frac{(n+1)(n+3) - n(n+2)}{n(n+1)(n+2)(n+3)}$. Числитель: $(n^2+4n+3) - (n^2+2n) = 2n+3$. Ответ: $\\frac{2n+3}{n(n+1)(n+2)(n+3)}$.</p>" +
+                "<p><strong>Мини-вывод 2 — гармоническое среднее:</strong> половину пути ехали $60$ км/ч, половину — $40$ км/ч. Средняя скорость НЕ среднее арифметическое ($50$), а весь путь, делённый на всё время: $v_{\\text{ср}} = \\frac{2s}{\\frac{s}{60} + \\frac{s}{40}} = \\frac{2 \\cdot 60 \\cdot 40}{60 + 40} = \\frac{4800}{100} = 48$ км/ч. При равных отрезках пути работает формула $\\frac{2v_1v_2}{v_1+v_2}$.</p>" +
+                "<p><strong>Мини-вывод 3 — сумма возрастов:</strong> четыре года назад сумма возрастов троих братьев была $24$. Сейчас она выросла на $3 \\cdot 4 = 12$: это $24 + 12 = 36$ (каждый брат повзрослел на $4$). Дальше сумма растёт на $3$ за каждый год (по одному на каждого брата): до $60$ не хватает $60 - 36 = 24$, значит $(60 - 36)/3 = 8$ лет.</p>" +
+                "<p><strong>Мини-вывод 4 — остатки и НОК:</strong> $N$ при делении на $6$ даёт остаток $5$, а при делении на $4$ — остаток $3$. В обоих случаях «не хватает один»: $N + 1$ делится и на $6$, и на $4$, значит $N+1$ кратно $\\text{НОК}(6, 4) = 12$. Отсюда $N = 12k - 1 = 12(k-1) + 11$ — остаток от деления на $12$ равен $11$.</p>" +
+                "<p><strong>Мини-вывод 5 — двое выбывших:</strong> стартовало $n$ игроков, двое выбыли, сыграв по $3$ партии и НЕ сыграв друг с другом. Оставшиеся $(n-2)$ доиграли круговой турнир: $\\frac{(n-2)(n-3)}{2}$ партий, плюс $3 + 3 = 6$ партий выбывших. Если всего $61$: $\\frac{(n-2)(n-3)}{2} = 55 \\Rightarrow (n-2)(n-3) = 110 = 11 \\cdot 10 \\Rightarrow n - 2 = 11 \\Rightarrow n = 13$. (Один выбывший — та же схема: $\\frac{(n-1)(n-2)}{2} + g$.)</p>" +
+                "<p><strong>Мини-вывод 6 — AM-GM, максимум произведения:</strong> при фиксированной сумме $a + b = S$ произведение максимально, когда $a = b$. Вывод: $ab = \\left(\\frac{a+b}{2}\\right)^2 - \\left(\\frac{a-b}{2}\\right)^2 = \\frac{S^2}{4} - \\left(\\frac{a-b}{2}\\right)^2$ — вычитаемое минимально (равно нулю) ровно при $a = b$. Пример: $a + b = 18 \\Rightarrow \\max(ab) = 9 \\cdot 9 = 81$.</p>" +
+                "<p><strong>Мини-вывод 7 — наибольшее значение наименьшего:</strong> пять натуральных чисел: среднее $8$, медиана $9$, единственная мода $10$; найдите НАИБОЛЬШЕЕ возможное наименьшее число. Сумма $= 5 \\cdot 8 = 40$; медиана $c = 9$; уникальная мода $10$ встречается минимум дважды $\\Rightarrow d = e = 10$; остаётся $a + b = 40 - 9 - 20 = 11$. Два ограничения: $a < b$ (иначе $a$ продублируется и мода перестанет быть единственной) и $b \\ne 9$ (иначе $9$ тоже задвоится). Из $a < b = 11 - a$ получаем $2a < 11$, то есть $a \\le 5$; при $a = 5$ имеем $b = 6$ — все условия выполнены (числа $5, 6, 9, 10, 10$). Ответ: $5$.</p>" +
+                "<p><strong>Мини-вывод 8 — загон у стены:</strong> $40$ м сетки, одна сторона загона примыкает к стене — сеткой огораживаются только ТРИ стороны. Пусть каждая из двух боковых сторон равна $x$; тогда третья сторона (параллельная стене) равна $40 - 2x$, а площадь $S(x) = x(40 - 2x)$. Нули параболы: $x = 0$ и $x = 20$; вершина посередине: $x = 10$. Максимальная площадь: $S = 10 \\cdot (40 - 20) = 200$ м². Ключевое отличие от четырёхстороннего периметра: одна сторона не огораживается, поэтому вычитается $2x$, а не $x$.</p>",
+            mix: "<p><strong>1. Телескоп:</strong> $T_n - T_{n+1} = \\frac{1}{n(n+2)} - \\frac{1}{(n+1)(n+3)} = \\frac{(n+1)(n+3) - n(n+2)}{n(n+1)(n+2)(n+3)} = \\frac{2n+3}{n(n+1)(n+2)(n+3)}$.</p>" +
+                "<p><strong>2. Гармоническое среднее:</strong> равные отрезки пути — $v_{\\text{ср}} = \\frac{2v_1v_2}{v_1+v_2} = \\frac{2 \\cdot 60 \\cdot 40}{100} = 48$ км/ч (не $50$!).</p>" +
+                "<p><strong>3. Возрасты:</strong> сумма за 4 года выросла на $3 \\cdot 4 = 12$: сейчас $36$. До $60$: $(60-36)/3 = 8$ лет (каждый год сумма растёт на $3$).</p>" +
+                "<p><strong>4. Остатки/НОК:</strong> «остаток $5$ при делении на $6$» и «остаток $3$ при делении на $4$» — это «$N+1$ делится нацело» на оба: $N+1$ кратно $\\text{НОК}(6, 4) = 12$ $\\Rightarrow$ остаток $11$.</p>" +
+                "<p><strong>5. Двое выбывших:</strong> $\\frac{(n-2)(n-3)}{2} + 6 = 61 \\Rightarrow (n-2)(n-3) = 110 = 11 \\cdot 10 \\Rightarrow n = 13$.</p>" +
+                "<p><strong>6. AM-GM:</strong> $ab = \\frac{S^2}{4} - \\left(\\frac{a-b}{2}\\right)^2$ — максимум при $a = b$: $a+b = 18 \\Rightarrow 9 \\cdot 9 = 81$.</p>" +
+                "<p><strong>7. Максимум наименьшего:</strong> $a + b = 11$, $a < b$ (иначе мода не единственная) $\\Rightarrow 2a < 11 \\Rightarrow \\max(a) = 5$ (при $b = 6$).</p>" +
+                "<p><strong>8. Загон у стены:</strong> огораживаются три стороны: $S(x) = x(40 - 2x)$, вершина $x = 10$, $S_{\\max} = 200$ м².</p>",
+            en: "<p><strong>Mini-derivation 1 — telescoping difference:</strong> for $T_n = \\frac{1}{n(n+2)}$, the common denominator is all four factors in a row: $T_n - T_{n+1} = \\frac{(n+1)(n+3) - n(n+2)}{n(n+1)(n+2)(n+3)} = \\frac{(n^2+4n+3) - (n^2+2n)}{n(n+1)(n+2)(n+3)} = \\frac{2n+3}{n(n+1)(n+2)(n+3)}$.</p>" +
+                "<p><strong>Mini-derivation 2 — harmonic mean:</strong> half the distance at $60$ km/h and half at $40$ km/h. The average speed is total distance over total time: $v = \\frac{2s}{\\frac{s}{60} + \\frac{s}{40}} = \\frac{2 \\cdot 60 \\cdot 40}{60 + 40} = 48$ km/h — for equal legs the formula is $\\frac{2v_1v_2}{v_1+v_2}$, never the arithmetic mean ($50$).</p>" +
+                "<p><strong>Mini-derivation 3 — age sums:</strong> four years ago the three brothers' ages summed to $24$; today the sum grew by $3 \\cdot 4 = 12$, so it is $36$. Each further year adds $3$ to the sum (one per brother), so reaching $60$ takes $(60 - 36)/3 = 8$ years.</p>" +
+                "<p><strong>Mini-derivation 4 — remainders and LCM:</strong> $N$ leaves remainder $5$ modulo $6$ and remainder $3$ modulo $4$ — in both cases «one short». So $N + 1$ is divisible by both $6$ and $4$, hence by $\\text{lcm}(6, 4) = 12$: $N = 12k - 1 = 12(k-1) + 11$, and the remainder modulo $12$ is $11$.</p>" +
+                "<p><strong>Mini-derivation 5 — two eliminated players:</strong> $n$ players started; two withdrew after $3$ games each without playing each other. The remaining $(n-2)$ completed a full round-robin: $\\frac{(n-2)(n-3)}{2}$ games, plus $3 + 3 = 6$ games by the withdrawers. With $61$ in total: $\\frac{(n-2)(n-3)}{2} = 55 \\Rightarrow (n-2)(n-3) = 110 = 11 \\cdot 10 \\Rightarrow n = 13$.</p>" +
+                "<p><strong>Mini-derivation 6 — AM-GM (max product):</strong> with a fixed sum $a + b = S$, the product is maximal when $a = b$, because $ab = \\left(\\frac{a+b}{2}\\right)^2 - \\left(\\frac{a-b}{2}\\right)^2 = \\frac{S^2}{4} - \\left(\\frac{a-b}{2}\\right)^2$ and the subtracted term is minimal ($0$) exactly at $a = b$. Example: $a + b = 18 \\Rightarrow \\max(ab) = 9 \\cdot 9 = 81$.</p>" +
+                "<p><strong>Mini-derivation 7 — the largest possible minimum:</strong> five positive integers with mean $8$, median $9$ and unique mode $10$; find the LARGEST possible smallest. Sum $= 5 \\times 8 = 40$; median $c = 9$; the unique mode $10$ appears at least twice, so $d = e = 10$ and $a + b = 40 - 9 - 20 = 11$. Two constraints: $a < b$ (otherwise $a$ would tie with $10$ and the mode would stop being unique) and $b \\ne 9$ (otherwise $9$ would repeat too). From $a < b = 11 - a$ we get $2a < 11$, so $a \\le 5$; at $a = 5$ we have $b = 6$ and all conditions hold ($5, 6, 9, 10, 10$). Answer: $5$.</p>" +
+                "<p><strong>Mini-derivation 8 — pen against a wall:</strong> $40$ m of fencing with one side against a wall — only THREE sides get fenced. Let each of the two side lengths be $x$; the side parallel to the wall is then $40 - 2x$ and the area is $S(x) = x(40 - 2x)$. The zeros are $x = 0$ and $x = 20$; the vertex sits in the middle at $x = 10$, giving the maximum area $S = 10 \\cdot (40 - 20) = 200$ m². The key difference from a four-sided perimeter: one side is not fenced, so $2x$ (not $x$) is subtracted.</p>"
+          }
+        },
+        {
           type: "trap",
           title: {
-            ru: "3. Две главные ловушки",
-            mix: "3. Две главные ловушки",
-            en: "3. Two Main Traps"
+            ru: "4. Две главные ловушки",
+            mix: "4. Две главные ловушки",
+            en: "4. Two Main Traps"
           },
           content: {
             ru: "<ul>" +
@@ -342,7 +505,7 @@
     }
   );
 
-  // ================= QUESTIONS (WEEK 4 — 18 вопросов: 6 CT + 12 Math) =================
+  // ================= QUESTIONS (WEEK 4 — 17 вопросов: 6 CT + 11 Math; дубль «короли 8×8» = w5m-q-18 удалён) =================
   D.questions.push(
     // --- CT: TSA Mixed (6) ---
     {

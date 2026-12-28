@@ -290,7 +290,7 @@
         "D) All drivers in the city centre work in office buildings."
       ]
     },
-    correctIndex: 1,
+    correctIndex: 0,
     explanation: {
       correct: {"ru": "A — Negation Test: если водители просто начнут парковаться бесплатно во дворах, они всё равно поедут в центр, и пробки не уменьшатся.", "mix": "A — тест отрицания: если водители начнут просто парковаться во дворах или на бесплатных обочинах, они всё равно продолжат въезжать в центр.", "en": "A survives the negation test: if drivers simply park free nearby, they still drive in and congestion is unchanged."},
       distractors: {
@@ -346,19 +346,16 @@
       distractors: {
       "ru": [
         "A) скорость, а не хранение.",
-        "B) верный вариант.",
         "C) это УСИЛИВАЕТ аналогию.",
         "D) происхождение не опровергает claim о хранении."
       ],
       "mix": [
         "A — про скорость, а не о хранении.",
-        "B — верный вариант.",
         "C — это <em>усиливает</em> аналогию.",
         "D — происхождение объясняет различия систем, но не claim о хранении."
       ],
       "en": [
         "A) concerns speed, not storage.",
-        "B) is the best weakener.",
         "C) in fact strengthens the analogy.",
         "D) explains differing origins, not whether storage is alike."
       ]
@@ -375,39 +372,42 @@
     question: {"ru": "Вычисли без калькулятора: $\\frac{13^4 - 7^4}{20}$.", "mix": "Calculate without a calculator: $\\frac{13^4 - 7^4}{20}$.", "en": "Calculate without a calculator: $\\frac{13^4 - 7^4}{20}$."},
     options: {
       "ru": [
-        "A) 240",
-        "B) 680",
-        "C) 2 600",
-        "D) 5 480"
+        "A) 120",
+        "B) 1 308",
+        "C) 2 616",
+        "D) 26 160"
       ],
       "mix": [
-        "A) 240",
-        "B) 680",
-        "C) 2 600",
-        "D) 5 480"
+        "A) 120",
+        "B) 1 308",
+        "C) 2 616",
+        "D) 26 160"
       ],
       "en": [
-        "A) 240",
-        "B) 680",
-        "C) 2 600",
-        "D) 5 480"
+        "A) 120",
+        "B) 1 308",
+        "C) 2 616",
+        "D) 26 160"
       ]
     },
     correctIndex: 1,
     explanation: {
-      correct: {"ru": "B — разность четвёртых степеней: $a^4-b^4=(a-b)(a+b)(a^2+b^2)$. Считаем степенями, не в столбик.", "mix": "B — разность четвёртых степеней: $a^4-b^4=(a-b)(a+b)(a^2+b^2)$. Никогда не возводи в четвёртую степень в лоб.", "en": "B — factor as a difference of fourth powers: $a^4-b^4=(a-b)(a+b)(a^2+b^2)$; never expand the fourth powers directly."},
+      correct: {"ru": "B — разность четвёртых степеней: $a^4-b^4=(a-b)(a+b)(a^2+b^2) = 6 \\cdot 20 \\cdot 218$. Множитель $(a+b)=20$ сокращается со знаменателем: остаётся $6 \\cdot 218 = 1308$.", "mix": "B — разность четвёртых степеней: $a^4-b^4=(a-b)(a+b)(a^2+b^2) = 6 \\cdot 20 \\cdot 218$. Множитель $(a+b)=20$ сокращается со знаменателем (denominator): остаётся $6 \\cdot 218 = 1308$.", "en": "B — factor as a difference of fourth powers: $a^4-b^4=(a-b)(a+b)(a^2+b^2) = 6 \\cdot 20 \\cdot 218$; the factor $(a+b)=20$ cancels the denominator, leaving $6 \\cdot 218 = 1308$."},
       distractors: {
       "ru": [
-        "A, C, D — ошибки при разложении или арифметике.",
-        "B — верный вариант."
+        "A — это только $(a-b)(a+b) = 6 \\cdot 20 = 120$: забыли множитель $(a^2+b^2)$.",
+        "C — поделили на 10 вместо 20 (или удвоили ответ): $26\\,160 / 10 = 2\\,616$.",
+        "D — забыли разделить на 20: это само $13^4 - 7^4 = 26\\,160$."
       ],
       "mix": [
-        "A, C, D — ошибки при разложении или арифметике.",
-        "B — верный вариант."
+        "A — это только $(a-b)(a+b) = 6 \\cdot 20 = 120$: забыли множитель $(a^2+b^2)$.",
+        "C — поделили на 10 вместо 20: $26\\,160 / 10 = 2\\,616$.",
+        "D — забыли разделить на 20: это само $13^4 - 7^4 = 26\\,160$."
       ],
       "en": [
-        "A, C, D come from a faulty factorisation or an arithmetic slip.",
-        "B is the intended answer."
+        "A — that is only $(a-b)(a+b) = 6 \\cdot 20 = 120$: the factor $(a^2+b^2)$ was forgotten.",
+        "C — divided by 10 instead of 20: $26\\,160 / 10 = 2\\,616$.",
+        "D — forgot to divide by 20: that is $13^4 - 7^4 = 26\\,160$ itself."
       ]
     }
     }
@@ -442,20 +442,20 @@
     },
     correctIndex: 0,
     explanation: {
-      correct: {"ru": "B — разложи числитель и знаменатель: $x^2-9=(x-3)(x+3)$, $x^2-6x+9=(x-3)^2$. Сокращай до умножения, а не после.", "mix": "B — разложи на множители: $x^2-9=(x-3)(x+3)$, $x^2-6x+9=(x-3)^2$. Сокращай до раскрытия скобок.", "en": "B — factor first: $x^2-9=(x-3)(x+3)$ and $x^2-6x+9=(x-3)^2$; cancel before expanding anything."},
+      correct: {"ru": "A — разложи числитель и знаменатель: $x^2-9=(x-3)(x+3)$, $x^2-6x+9=(x-3)^2$. Сокращай до умножения, а не после: остаётся $1$.", "mix": "A — разложи на множители: $x^2-9=(x-3)(x+3)$, $x^2-6x+9=(x-3)^2$. Сокращай до раскрытия скобок: остаётся $1$.", "en": "A — factor first: $x^2-9=(x-3)(x+3)$ and $x^2-6x+9=(x-3)^2$; cancel before expanding anything, and $1$ is left."},
       distractors: {
       "ru": [
-        "A — сократил слишком много.",
+        "B — сократил слишком много: осталось $\\frac{x-3}{x+3}$ вместо $1$.",
         "C — потерял сокращение.",
         "D — ошибка при сокращении."
       ],
       "mix": [
-        "A — избыточное сокращение.",
+        "B — избыточное сокращение: осталось $\\frac{x-3}{x+3}$ вместо $1$.",
         "C — одно сокращение потеряно.",
         "D — ошибка при сокращении."
       ],
       "en": [
-        "A) cancels too much.",
+        "B) cancels too much: $\\frac{x-3}{x+3}$ is left instead of $1$.",
         "C) loses one cancellation.",
         "D) an error while cancelling."
       ]
@@ -519,7 +519,7 @@
     topic: "Logarithms",
     difficulty: "hard",
     isMock: true,
-    question: {"ru": "Найди $x$, если $\\frac{24}{3 + \\frac{10}{x - 1}} = 3$.", "mix": "Find the value of $x$ if $\\frac{24}{3 + \\frac{10}{x - 1}} = 3$.", "en": "Find the value of $x$ if $\\frac{24}{3 + \\frac{10}{x - 1}} = 3$."},
+    question: {"ru": "Найди $x$, если $\\frac{24}{3 + \\frac{25}{x - 1}} = 3$.", "mix": "Find the value of $x$ if $\\frac{24}{3 + \\frac{25}{x - 1}} = 3$.", "en": "Find the value of $x$ if $\\frac{24}{3 + \\frac{25}{x - 1}} = 3$."},
     options: {
       "ru": [
         "A) 2",
@@ -540,21 +540,18 @@
         "D) 11"
       ]
     },
-    correctIndex: 0,
+    correctIndex: 1,
     explanation: {
-      correct: {"ru": "B — раскручивай с конца: $\\frac{24}{D}=3 \\Rightarrow D=8$, значит $3+\\frac{10}{x-1}=8 \\Rightarrow \\frac{10}{x-1}=5 \\Rightarrow x-1=2 \\Rightarrow x=6$.", "mix": "B — метод раскрутки с конца: $\\frac{24}{D}=3 \\Rightarrow D=8$, тогда $\\frac{10}{x-1}=5$, значит $x-1=2$ и $x=6$.", "en": "B — unwind from the outside: $\\frac{24}{D}=3$ gives $D=8$, so $\\frac{10}{x-1}=5$, hence $x-1=2$ and $x=6$."},
+      correct: {"ru": "B — раскручивай с конца: $\\frac{24}{D}=3 \\Rightarrow D=8$, значит $3+\\frac{25}{x-1}=8 \\Rightarrow \\frac{25}{x-1}=5 \\Rightarrow x-1=5 \\Rightarrow x=6$.", "mix": "B — метод раскрутки с конца: $\\frac{24}{D}=3 \\Rightarrow D=8$, тогда $\\frac{25}{x-1}=5$, значит $x-1=5$ и $x=6$.", "en": "B — unwind from the outside: $\\frac{24}{D}=3$ gives $D=8$, so $\\frac{25}{x-1}=5$, hence $x-1=5$ and $x=6$."},
       distractors: {
       "ru": [
-        "A, C, D — ошибки при переносе или арифметике.",
-        "B — верный вариант."
+        "A, C, D — ошибки при переносе или арифметике: подставь свой $x$ в $\\frac{24}{3 + \\frac{25}{x - 1}}$ и проверь, что дробь равна $3$."
       ],
       "mix": [
-        "A, C, D — ошибки при переносе или арифметике.",
-        "B — верный вариант."
+        "A, C, D — ошибки при переносе или арифметике: подставь свой $x$ в $\\frac{24}{3 + \\frac{25}{x - 1}}$ и проверь, что дробь равна $3$."
       ],
       "en": [
-        "A, C, D come from a transfer or arithmetic slip.",
-        "B is correct."
+        "A, C, D come from a transfer or arithmetic slip — plug your $x$ into $\\frac{24}{3 + \\frac{25}{x - 1}}$ and check that it equals $3$."
       ]
     }
     }

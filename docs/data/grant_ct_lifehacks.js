@@ -153,7 +153,7 @@
   {
     "id": "gcl-lesson-3",
     "subject": "CT",
-    "topic": "Assumptions",
+    "topic": "TSA Mixed",
     "title": {
       "ru": "Мастер-шпаргалка CT: Negation Test, 4 ошибки причинности и бланк №34",
       "mix": "CT Master Cheat-Sheet: Negation Test, 4 Causal Flaws & Q34 Blueprint",
@@ -173,9 +173,9 @@
           "en": "The Negation Test for Assumptions"
         },
         "content": {
-          "ru": "<p>Допущение (Assumption) — это невысказанный мостик, без которого вывод рушится. Чтобы проверить вариант ответа, <strong>добавь к нему «НЕ»</strong>:</p><ul><li>Если после отрицания главный вывод автора <strong>разваливается</strong> — это правильное допущение!</li><li>Если выводу от этого «ни холодно ни жарко» — вариант неверный (ловушка).</li></ul>",
-          "mix": "<p>An assumption is an unstated bridge required for the conclusion to hold. To test an option, <strong>negate it ('NOT')</strong>:</p><ul><li>If negating it <strong>destroys</strong> the author's conclusion $\\implies$ it is the required assumption!</li><li>If the conclusion survives untouched $\\implies$ eliminate that option.</li></ul>",
-          "en": "<p>An assumption is an unstated bridge the conclusion depends on. To test an option, <strong>negate it</strong>:</p><ul><li>If negating it <strong>collapses</strong> the conclusion $\\implies$ correct assumption!</li><li>If the conclusion still stands $\\implies$ wrong option.</li></ul>"
+          "ru": "<p>Допущение (Assumption) — это невысказанный мостик, без которого вывод рушится. Чтобы проверить вариант ответа, <strong>добавь к нему «НЕ»</strong>:</p><ul><li>Если после отрицания главный вывод автора <strong>разваливается</strong> — это правильное допущение!</li><li>Если выводу от этого «ни холодно ни жарко» — вариант неверный (ловушка).</li></ul><p><strong>Мини-пример:</strong> «Тысячи офисных работников ежедневно ездят вдоль нового веломаршрута → число велосипедных поездок резко вырастет». Скрытое звено: «значительная часть работников захочет <em>и сможет</em> пересесть на велосипед». Отрицание: «ни один не захочет или не сможет» → вывод о поездках мёртв ✓ — допущение найдено.</p>",
+          "mix": "<p>An assumption is an unstated bridge required for the conclusion to hold. To test an option, <strong>negate it ('NOT')</strong>:</p><ul><li>If negating it <strong>destroys</strong> the author's conclusion $\\implies$ it is the required assumption!</li><li>If the conclusion survives untouched $\\implies$ eliminate that option.</li></ul><p><strong>Мини-пример:</strong> «Thousands of commuters pass the new bike route → bike trips will surge». Hidden link: «a significant share will want to AND be able to switch». Negate: «not one of them will want or manage to» → the conclusion dies ✓.</p>",
+          "en": "<p>An assumption is an unstated bridge the conclusion depends on. To test an option, <strong>negate it</strong>:</p><ul><li>If negating it <strong>collapses</strong> the conclusion $\\implies$ correct assumption!</li><li>If the conclusion still stands $\\implies$ wrong option.</li></ul><p><strong>Mini example:</strong> 'Thousands of commuters pass the new bike route, so bike trips will surge.' Hidden link: 'a significant share will want to AND be able to switch.' Negate it: 'not one of them will want or manage to' → the conclusion dies ✓.</p>"
         }
       },
       {
@@ -547,7 +547,7 @@
     "correctIndex": 2,
     "explanation": {
       "correct": {
-        "ru": "C — правило `unless`: если НЕ (ремонт или туман), поезд идёт вовремя. Раз поезд опоздал ($\\neg$ вовремя), сработало хотя бы одно из исключений: ремонт, туман или оба.",
+        "ru": "C — правило «unless»: если НЕ (ремонт или туман), поезд идёт вовремя. Раз поезд опоздал ($\\neg$ вовремя), сработало хотя бы одно из исключений: ремонт, туман или оба.",
         "mix": "C — 'On time unless (M or F)' means $\\neg\\text{On time} \\to (M \\text{ or } F)$.",
         "en": "C — 'A unless (M or F)' means $\\neg A \\to (M \\text{ or } F)$. Since the train was delayed, at least one of maintenance or fog occurred."
       },
@@ -662,15 +662,18 @@
       "distractors": {
         "ru": [
           "B — слишком сильно («некоторые» не значит «все»).",
-          "C — обратная ошибка ($A \\to B$)."
+          "C — обратная ошибка ($A \\to B$).",
+          "D — обратное обобщение: факты сказаны о программистах ВНУТРИ отдела, а «все программисты (где угодно) работают в этом отделе» из них не следует."
         ],
         "mix": [
           "B — 'some' does not mean 'all'.",
-          "C — converse error."
+          "C — converse error.",
+          "D — reverse generalisation: факты — о программистах внутри отдела, а не «все программисты работают здесь»."
         ],
         "en": [
           "B — overstates 'some' as 'all'.",
-          "C — converse error."
+          "C — converse error.",
+          "D — a reverse generalisation: the facts are about programmers inside the department, not about all programmers working here."
         ]
       }
     }

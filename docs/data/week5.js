@@ -603,8 +603,18 @@
           en: "B — the numerator equals $\\cos(4\\alpha)$, so the fraction simplifies to $1$."
         },
         distractors: {
-          ru: ["A, C, D, E — не узнали формулу $\\cos(2x)$."],
-          en: ["A, C, D, E — missed the double-angle cosine identity."]
+          ru: [
+            "A — обнулили числитель вместо сворачивания в $\\cos(4\\alpha)$.",
+            "C — добавили коэффициент $2$ из формулы синуса: у $\\cos(2x) = \\cos^2 x - \\sin^2 x$ двойки нет, поэтому дробь равна $1$, а не $2$.",
+            "D — оставили ответ функцией: числитель и знаменатель — один и тот же $\\cos(4\\alpha)$, дробь сокращается в $1$.",
+            "E — перепутали синус и косинус: числитель равен $\\cos(4\\alpha)$, а не $\\sin(4\\alpha)$."
+          ],
+          en: [
+            "A — zeroed the numerator instead of folding it into $\\cos(4\\alpha)$.",
+            "C — added the factor $2$ from the sine identity: $\\cos(2x) = \\cos^2 x - \\sin^2 x$ has no $2$, so the fraction equals $1$, not $2$.",
+            "D — left the answer as a function: numerator and denominator are the same $\\cos(4\\alpha)$, which cancels to $1$.",
+            "E — mixed up sine and cosine: the numerator is $\\cos(4\\alpha)$, not $\\sin(4\\alpha)$."
+          ]
         }
       }
     },
@@ -701,8 +711,18 @@
           en: "A — $\\log_{2^3}(2^4) = 4/3$ and $\\log_{3^3}(3^2) = 2/3$; sum $= 2$."
         },
         distractors: {
-          ru: ["B, C, D, E — ошибки при вынесении степени из основания."],
-          en: ["B, C, D, E — errors moving the base exponent out."]
+          ru: [
+            "B — занизили показатель второго члена до $1/3$ (хотя $9 = 3^2$, значит $2/3$): сумма $5/3$.",
+            "C — взяли только первый член: $\\log_8(16) = 4/3$, второй потеряли.",
+            "D — перевернули дробь: $\\log_{27}(9)$ приняли за $3/2$ (это значение $\\log_9(27)$).",
+            "E — второй член приняли за $1$ (как $\\log_{27}(27)$): $4/3 + 1 = 7/3$; но $27^1 = 27 \\ne 9$."
+          ],
+          en: [
+            "B — understated the second term's exponent as $1/3$ (though $9 = 3^2$, so it is $2/3$): the sum $5/3$.",
+            "C — took only the first term: $\\log_8(16) = 4/3$, losing the second.",
+            "D — inverted the fraction: $\\log_{27}(9)$ taken as $3/2$ (that is the value of $\\log_9(27)$).",
+            "E — took the second term as $1$ (like $\\log_{27}(27)$): $4/3 + 1 = 7/3$; but $27^1 = 27 \\ne 9$."
+          ]
         }
       }
     }

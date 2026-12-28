@@ -210,8 +210,14 @@
     if (sc) sc.scrollTop = 0;
   }
 
+  /* Pending hide from closeModal(): opening a modal again within the 190ms
+     transition must cancel it, or the stale timeout would empty the fresh
+     body and hide it right after it opened. */
+  var modalHideTimer = null;
+
   function openModal(title, bodyHtml, opts) {
     opts = opts || {};
+    if (modalHideTimer) { clearTimeout(modalHideTimer); modalHideTimer = null; }
     var root = el('modal-root');
     var titleNode = el('modal-title');
     titleNode.innerHTML = title;
@@ -255,7 +261,9 @@
     var root = el('modal-root');
     root.classList.remove('is-open');
     document.body.style.overflow = '';
-    setTimeout(function () {
+    if (modalHideTimer) clearTimeout(modalHideTimer);
+    modalHideTimer = setTimeout(function () {
+      modalHideTimer = null;
       root.classList.add('hidden');
       html(el('modal-body'), '');
       html(el('modal-title'), '');

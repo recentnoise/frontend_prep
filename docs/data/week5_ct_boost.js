@@ -1143,9 +1143,24 @@
           en: "C — the smallest possible overlap is $16 + 14 - 24 = 6$, and since the figures are 'at least', both languages may be studied by six or more students, so the answer is 'At least 6'."
         },
         distractors: {
-          ru: ["A — 'exactly 6' было бы верно только при 'exactly 16' и 'exactly 14'."],
-          mix: ["A — 'Exactly 6' верно только при 'exactly 16' и 'exactly 14'."],
-          en: ["A — 'Exactly 6' would hold only if the figures were exactly 16 and exactly 14."]
+          ru: [
+            "A — 'exactly 6' было бы верно только при 'exactly 16' и 'exactly 14'.",
+            "B — направление обратное: формула даёт НИЖНЮЮ оценку (at least), а пересечение может быть больше 6 (до 14).",
+            "D — $24 - 16 = 8$: это ученики без французского (только немецкий, $14 - 6 = 8$), а не оба языка.",
+            "E — $24 - 14 = 10$: это только французский ($16 - 6 = 10$); к тому же «exactly» из «at least» не следует."
+          ],
+          mix: [
+            "A — 'Exactly 6' верно только при 'exactly 16' и 'exactly 14'.",
+            "B — направление обратное: формула даёт lower bound (at least); пересечение может быть больше 6 (до 14).",
+            "D — $24 - 16 = 8$: это только немецкий ($14 - 6$), а не оба языка.",
+            "E — $24 - 14 = 10$: это только французский ($16 - 6$); и 'exactly' из 'at least' не следует."
+          ],
+          en: [
+            "A — 'Exactly 6' would hold only if the figures were exactly 16 and exactly 14.",
+            "B — the direction is reversed: the formula gives a LOWER bound (at least), and the overlap may exceed 6 (up to 14).",
+            "D — $24 - 16 = 8$: these are the students without French (German only, $14 - 6$), not both languages.",
+            "E — $24 - 14 = 10$: French only ($16 - 6$); besides, 'exactly' never follows from 'at least'."
+          ]
         }
       }
     },

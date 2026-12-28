@@ -20,7 +20,7 @@
         mix: "Неделя 2: Скелет аргумента (Premise → Intermediate → Conclusion)",
         en: "Week 2: Argument Structure — Premise, Intermediate & Main Conclusion"
       },
-      readTime: "8 мин",
+      readTime: "10 мин",
       summary: {
         ru: "Как разбирать любой текст на 4 строительных блока по методикам Cambridge Thinking Skills, Alec Fisher и Manhattan CR — и находить главный вывод за 15 секунд.",
         mix: "Разбор текста на 4 блока (Premise, Conclusion, Background, Counterpoint) и проверка через Therefore Test.",
@@ -80,21 +80,44 @@
               "<ul>" +
               "<li>Вариант 1: <em>«Сокращение физкультуры ведёт к провалам (A), ПОЭТОМУ у детей снизилась форма (B)»</em> — нелогично!</li>" +
               "<li>Вариант 2: <em>«У детей снизилась форма (B), ПОЭТОМУ сокращение физкультуры ведёт к провалам (A)»</em> — <strong>логично!</strong> Значит, B — промежуточный вывод, а <strong>A (в самом первом предложении!) — главный вывод</strong>.</li>" +
-              "</ul>",
+              "</ul>" +
+              "<p><strong>Схема-контраст: главный vs промежуточный вывод.</strong></p>" +
+              "<table><thead><tr><th>Признак</th><th>Главный вывод (Main Conclusion)</th><th>Промежуточный вывод (Intermediate)</th></tr></thead><tbody>" +
+              "<tr><td>Роль</td><td>Финальное требование автора — ради него написан весь текст</td><td>Ступенька: сам доказывается посылками И сам поддерживает главный вывод</td></tr>" +
+              "<tr><td>Где стоит</td><td>В НАЧАЛЕ или в КОНЦЕ текста</td><td>В середине или непосредственно ПЕРЕД главным выводом</td></tr>" +
+              "<tr><td>Проверка</td><td>«Всё остальное ПОЭТОМУ, что [главный вывод]» — сходится</td><td>«Посылки → ПОЭТОМУ [промежуточный] → ПОЭТОМУ [главный]» — работают обе стрелки</td></tr>" +
+              "<tr><td>Пример</td><td>«Вузам следует шире использовать тестовые задания»</td><td>«Тесты дают более быструю и справедливую проверку, чем эссе»</td></tr>" +
+              "</tbody></table>" +
+              "<p><strong>Особый случай — промежуточный вывод в КОНЦЕ абзаца.</strong> «Фонари снижают расход электроэнергии на 50% и затраты на замену ламп. <em>Следовательно, светодиодное освещение окупит себя за три года.</em> Поэтому совет должен одобрить замену.» Фраза после «Следовательно» стоит в хвосте абзаца, непосредственно перед главным выводом, и звучит как итог — но она мост к главному выводу: сначала её доказывают посылки, потом она доказывает главный вывод. Сам маркер «следовательно» не делает фразу главной — решает функция!</p>",
             mix:
               "<p>Если в тексте два вывода (<em>Intermediate Conclusion</em> и <em>Main Conclusion</em>), примени <strong>Therefore Test</strong>:</p>" +
               "<p><strong>Пример (из Manhattan CR):</strong> <em>«Cutbacks in gym are causing more kids to fail the fitness exam (A). Seniors had fewer gym classes, leading to reduced fitness (B), which caused more failures».</em></p>" +
               "<ul>" +
               "<li><em>«A, THEREFORE B»</em> — не имеет смысла.</li>" +
               "<li><em>«B (reduced fitness), THEREFORE A (more exam failures)»</em> — <strong>правильная цепочка!</strong> Значит, B — Intermediate Conclusion, а <strong>A — Main Conclusion</strong>.</li>" +
-              "</ul>",
+              "</ul>" +
+              "<p><strong>Схема-контраст:</strong></p>" +
+              "<table><thead><tr><th>Признак</th><th>Main Conclusion</th><th>Intermediate Conclusion</th></tr></thead><tbody>" +
+              "<tr><td>Роль</td><td>Финальное требование автора</td><td>Ступенька: доказывается посылками и поддерживает главный вывод</td></tr>" +
+              "<tr><td>Где стоит</td><td>В начале или в конце</td><td>В середине или прямо перед главным</td></tr>" +
+              "<tr><td>Проверка</td><td>«Всё остальное ПОЭТОМУ, что [главный]»</td><td>«Premises → ПОЭТОМУ [intermediate] → ПОЭТОМУ [main]» — обе стрелки работают</td></tr>" +
+              "</tbody></table>" +
+              "<p><strong>Intermediate в хвосте абзаца:</strong> «Следовательно, освещение окупится за три года. Поэтому совет должен одобрить замену» — фраза после 'следовательно', стоящая ПЕРЕД главным выводом, всё равно Intermediate: она мост к нему, а не итог. Маркер не решает — решает функция.</p>",
             en:
               "<p>When a passage contains two claims that both look like conclusions, one is an <strong>Intermediate Conclusion</strong> (supported by premises, and in turn supporting the final claim). Separate them with the <strong>Therefore Test</strong>:</p>" +
               "<p><strong>Example (Manhattan CR):</strong> <em>\"Cutbacks in gym are causing more kids to fail the fitness exam (A). This year's seniors had fewer gym classes, leading to reduced fitness levels (B), which caused more kids to fail.\"</em></p>" +
               "<ul>" +
               "<li>Test 1: <em>\"More kids fail (A), THEREFORE they have reduced fitness (B).\"</em> — Backwards!</li>" +
               "<li>Test 2: <em>\"Kids have reduced fitness (B), THEREFORE cutbacks cause more exam failures (A).\"</em> — <strong>Logical!</strong> Thus (B) is the Intermediate Conclusion and <strong>(A) is the Main Conclusion</strong>.</li>" +
-              "</ul>"
+              "</ul>" +
+              "<p><strong>Contrast scheme:</strong></p>" +
+              "<table><thead><tr><th>Feature</th><th>Main Conclusion</th><th>Intermediate Conclusion</th></tr></thead><tbody>" +
+              "<tr><td>Role</td><td>The author's final claim — everything else exists to support it</td><td>A stepping stone: itself proved by premises, and itself supporting the main conclusion</td></tr>" +
+              "<tr><td>Position</td><td>At the BEGINNING or the END of the passage</td><td>In the middle, or right BEFORE the main conclusion</td></tr>" +
+              "<tr><td>Test</td><td>'Everything else follows BECAUSE of [main]' — holds</td><td>'Premises → BECAUSE [intermediate] → BECAUSE [main]' — both arrows work</td></tr>" +
+              "<tr><td>Example</td><td>'Universities should use more test-based assessment'</td><td>'Tests give faster, fairer checking than essays'</td></tr>" +
+              "</tbody></table>" +
+              "<p><strong>Special case — an intermediate conclusion at the END of the paragraph.</strong> 'LED lighting cuts power use by 50% and lamp-replacement costs. Therefore, it pays for itself within three years. So the council should approve the replacement.' The 'Therefore' sentence sits at the tail of the argument, right before the main conclusion, and sounds like a summary — yet it is the bridge to the main conclusion: premises prove it first, and it proves the main claim. The marker word does not make it main; the function does.</p>"
           }
         },
         {
@@ -125,6 +148,28 @@
               "<li><strong>Two-speaker disputes:</strong> when a second speaker accepts the first speaker's data but introduces a missing factor, they challenge an <em>assumption</em>, not the factual accuracy of the premise.</li>" +
               "</ul>"
           }
+        },
+        {
+          type: "theory",
+          title: {
+            ru: "4. Составные условия: два необходимых («и») и отрицание «либо…либо» (де Морган)",
+            mix: "4. Составные условия: «и» двух необходимых и де Морган для «либо…либо»",
+            en: "4. Compound Conditions: Two Necessaries Joined by 'and' and De Morgan for 'Either…or'"
+          },
+          content: {
+            ru:
+              "<p><strong>Часть 1. Два необходимых условия через «и».</strong> «Выпуститься с Honours можно, <em>только если</em> студент держит GPA выше 3.7 <em>и</em> пишет выпускную дипломную работу (senior thesis)» = Honours → (GPA > 3.7 ∧ Thesis). Оба условия — <strong>необходимые</strong> (necessary conditions): без каждого из них Honours не получить. Зара получила диплом с Honours ⇒ она выполнила <strong>оба</strong> — в частности, написала дипломную работу. Ловушка: «only if» ≠ «if» — из правила НЕ следует, что каждый студент с GPA 3.7 получает Honours.</p>" +
+              "<p><strong>Часть 2. Отрицание «либо…либо» — закон де Моргана.</strong> «Музей закроется, если <em>ни</em> город не выделит экстренный грант ($G$), <em>ни</em> частный спонсор не покроет долги ($S$)» — то есть закроется, когда ¬$G$ ∧ ¬$S$ (оба условия провала). Отрицание по де Моргану: ¬(¬$G$ ∧ ¬$S$) ⇔ $G$ ∨ $S$. Музей НЕ закрылся ⇒ сработало <strong>хотя бы одно</strong> из двух: либо грант города, либо помощь спонсора (или оба сразу). Общий закон: ¬($A$ ∨ $B$) = ¬$A$ ∧ ¬$B$; «ни того ни другого» отрицается как «хотя бы одно».</p>" +
+              "<p><strong>Полный ход (задача про музей):</strong> закрытие гарантируют ¬$G$ ∧ ¬$S$; дано «музей не закрылся» ⇒ ¬(¬$G$ ∧ ¬$S$) ⇒ $G$ ∨ $S$ — верный ответ: «сработало хотя бы одно из двух». Вариант «и город выделил грант, и спонсор покрыл долги» слишком силён: для вывода достаточно одного условия.</p>",
+            mix:
+              "<p><strong>Часть 1. Два necessary conditions через «и».</strong> «Honours только если GPA > 3.7 AND senior thesis» = Honours → (GPA > 3.7 ∧ Thesis). Зара получила Honours ⇒ выполнила ОБА условия. Ловушка: 'only if' ≠ 'if' — обратное не следует.</p>" +
+              "<p><strong>Часть 2. Де Морган для «ни…ни».</strong> «Музей закроется, если ни грант ($G$), ни спонсор ($S$)» = закроется при ¬$G$ ∧ ¬$S$. Музей не закрылся ⇒ ¬(¬$G$ ∧ ¬$S$) ⇔ $G$ ∨ $S$ — сработало хотя бы одно. LAW: ¬($A$ ∨ $B$) = ¬$A$ ∧ ¬$B$; «ни того ни другого» → «хотя бы одно».</p>" +
+              "<p>Вариант «и то, и другое» слишком силён — для вывода достаточно одного условия.</p>",
+            en:
+              "<p><strong>Part 1. Two necessary conditions joined by 'and'.</strong> 'You graduate with Honours only if you keep a GPA above 3.7 AND write a senior thesis' means Honours → (GPA > 3.7 ∧ Thesis). Both are necessary conditions: without either, no Honours. Zara got the Honours diploma ⇒ she satisfied BOTH — in particular, she wrote the thesis. Trap: 'only if' is not 'if' — it does NOT follow that every 3.7-GPA student gets Honours.</p>" +
+              "<p><strong>Part 2. Negating 'either…or' — De Morgan's law.</strong> 'The museum will close if NEITHER the city grants emergency money ($G$) NOR a private sponsor covers the debts ($S$)' means it closes when ¬G ∧ ¬S (both fail). Negating: ¬(¬G ∧ ¬S) ⇔ G ∨ S. The museum did NOT close ⇒ at least ONE of the two happened. General law: ¬(A ∨ B) = ¬A ∧ ¬B; 'neither…nor' negates to 'at least one'.</p>" +
+              "<p><strong>Full move (the museum item):</strong> closing is guaranteed by (¬G ∧ ¬S); given 'the museum did not close' ⇒ ¬(¬G ∧ ¬S) ⇒ G ∨ S — the right answer is 'at least one of the two worked'. The option 'both the grant AND the sponsorship' is too strong: one condition alone suffices.</p>"
+          }
         }
       ]
     },
@@ -137,7 +182,7 @@
         mix: "Неделя 2: Скрытые допущения (Necessary Assumptions) и Negation Test",
         en: "Week 2: Hidden Assumptions & The Negation Test"
       },
-      readTime: "8 мин",
+      readTime: "10 мин",
       summary: {
         ru: "Как находить невысказанный мостик между фактом и выводом (примеры из Cambridge Thinking Skills и Manhattan CR) и проверять ответ за 10 секунд через отрицание.",
         mix: "Поиск логического разрыва (Gap) между Premise и Conclusion + пошаговый Negation Test.",
@@ -236,6 +281,75 @@
               "<li><strong>Extreme Wording:</strong> uses <code>always</code>, <code>never</code>, or <code>completely</code> when the conclusion only needs a moderate claim — its negation leaves the argument intact.</li>" +
               "</ul>"
           }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "4. Недостающий знаменатель: доля от целого",
+            mix: "4. Недостающий знаменатель: доля от целого (Share of the Whole)",
+            en: "4. The Missing Denominator: Share of the Whole"
+          },
+          content: {
+            ru:
+              "<p><strong>Правило.</strong> Когда вывод говорит «упадёт вдвое», «срезает уровень», «снизит число», а посылка называет лишь один фактор — скрытое допущение почти всегда о <strong>доле</strong>: названный фактор должен составлять существенную часть целого (<em>the missing denominator</em>, недостающий знаменатель). Без «доли от целого» вывод не держится.</p>" +
+              "<ul>" +
+              "<li><strong>Краситель К:</strong> завод перешёл на безопасный краситель → «уровень токсинов в реке скоро упадёт вдвое». Критическое допущение: остатки красителя К давали <strong>существенную долю</strong> загрязнения реки, а не крошечный процент.</li>" +
+              "<li><strong>MTC в клеях:</strong> запретить все товары с MTC → «срезать национальный уровень астмы вдвое». Допущение: на долю MTC приходится <strong>не меньше половины</strong> всех случаев астмы; если, скажем, 10% — запрет не спасёт.</li>" +
+              "<li><strong>Гены BRCA:</strong> тест на два гена всем женщинам → «ежегодное число скринингов маммографией снизится». Допущение: <strong>хотя бы часть</strong> женщин с отрицательным результатом по обоим генам станет проходить скрининг реже (отрицание «ни одна не изменит поведения» → вывод мёртв).</li>" +
+              "</ul>" +
+              "<p><strong>Negation Test для этого типа:</strong> отрицай долю — «эта доля ничтожна» / «никто не изменит поведения» — и смотри, рушится ли вывод. Рушится → допущение найдено.</p>",
+            mix:
+              "<p><strong>Правило «доля от целого».</strong> Вывод «упадёт вдвое / срезает уровень» держится на допущении о <strong>доле</strong>: названный фактор должен составлять significant part of the whole (missing denominator).</p>" +
+              "<ul><li>Краситель К → «токсины упадут вдвое»: нужен <strong>significant share</strong> загрязнения реки, а не крошечный процент.</li><li>MTC → «астма режется вдвое»: на MTC должно приходиться <strong>не меньше половины</strong> всех случаев астмы.</li><li>BRCA → «маммографий станет меньше»: <strong>хотя бы часть</strong> женщин с отрицательным тестом изменит поведение.</li></ul>" +
+              "<p>Negation Test: отрицай долю — и проверяй, рушится ли вывод.</p>",
+            en:
+              "<p><strong>The rule.</strong> When the conclusion says 'will fall by half' or 'will cut the level' while the premise names only one factor, the hidden assumption is about the <strong>share</strong>: the named factor must account for a significant part of the whole (the missing denominator).</p>" +
+              "<ul><li><strong>Dye K:</strong> switching to a safe dye halves river toxins only if the old dye accounted for a significant share of the pollution, not a tiny percent.</li><li><strong>MTC in glues:</strong> banning it cuts national asthma in half only if MTC causes at least half of the cases; at 10% the ban will not deliver.</li><li><strong>BRCA genes:</strong> testing every woman reduces mammogram counts only if at least some women with a negative result change their screening behaviour.</li></ul>" +
+              "<p><strong>Negation Test for this type:</strong> negate the share ('it is negligible' / 'nobody changes behaviour') — if the conclusion collapses, the assumption is found.</p>"
+          }
+        },
+        {
+          type: "theory",
+          title: {
+            ru: "5. Выручка ≠ прибыль (Profit = Revenue − Cost)",
+            mix: "5. Выручка ≠ прибыль (Revenue vs Profit)",
+            en: "5. Revenue Is Not Profit"
+          },
+          content: {
+            ru:
+              "<p><strong>Формула (Manhattan CR):</strong> <em>Прибыль (Profit) = Выручка (Revenue) − Издержки (Cost)</em>. Опрос о желаниях обещает только спрос — то есть возможную выручку; прибыль будет, только если выручка перекроет расходы.</p>" +
+              "<p><strong>Пример:</strong> «70% опрошенных жителей хотят ночную доставку → ночная смена сразу принесёт прибыль». Необходимое (и наиболее уязвимое) допущение: выручка от <em>реальных</em> ночных заказов покроет затраты на ночные зарплаты и логистику. Желание ≠ заказ ≠ прибыль.</p>" +
+              "<p><strong>Где встречается:</strong> в вопросах Assumptions, Evaluate и Weaken — вариант про покрытие затрат почти всегда и есть «самое уязвимое допущение».</p>",
+            mix:
+              "<p><strong>Profit = Revenue − Cost.</strong> Опрос о желаниях обещает лишь спрос (possible revenue); прибыль есть, только если выручка покроет издержки.</p>" +
+              "<p><strong>Пример:</strong> «70% хотят ночную доставку → смена принесёт прибыль» — necessary assumption: выручка от реальных заказов покроет ночные зарплаты и логистику. Desire ≠ orders ≠ profit.</p>",
+            en:
+              "<p><strong>The formula:</strong> Profit = Revenue − Cost. A poll about wants promises demand only — a possible revenue; profit exists only if revenue covers the costs.</p>" +
+              "<p><strong>Example:</strong> '70% of shoppers want night delivery, so the night shift will pay off at once' — the necessary (and most vulnerable) assumption is that revenue from real night orders covers night wages and logistics. A desire is not an order and not a profit.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "6. Если вопрос просит ОСЛАБИТЬ (Weaken)",
+            mix: "6. Если вопрос просит ОСЛАБИТЬ (Weaken-шаблон)",
+            en: "6. When the Question Asks You to Weaken"
+          },
+          content: {
+            ru:
+              "<p><strong>Шаблон weaken.</strong> Вопрос «какой факт сильнее всего ОСЛАБИТ прогноз/вывод?» — это не поиск допущения в лоб, а два шага:</p>" +
+              "<ol>" +
+              "<li>Найди допущение, на котором держится прогноз (обычно: «источники X будут единственными» или «доля останется прежней»).</li>" +
+              "<li>Выбери факт, который <strong>ломает это допущение</strong> или открывает альтернативный канал.</li>" +
+              "</ol>" +
+              "<p><strong>Пример (театр Smithtown):</strong> все нынешние зрители живут в городе, население не растёт → расширение (мест и расходов ×2) принесёт убыток. Скрытое допущение: зрители будут приходить только из Смиттауна. <strong>Ослабляет — C:</strong> большая сцена привлечёт гастролирующие спектакли из соседних городов → доходы могут вырасти сильнее расходов. A (новый кинотеатр рядом) — только усиливает убыточность; B и D — не решают проблему числа зрителей.</p>",
+            mix:
+              "<p><strong>Шаблон weaken:</strong> (1) найди assumption, на котором держится прогноз; (2) выбери факт, который его ломает или открывает альтернативу.</p>" +
+              "<p><strong>Пример (театр Smithtown):</strong> прогноз «убыток» держится на допущении «зрители только из города». C — гастроли из соседних городов — ломает его (destroys the forecast). A только усиливает вывод; B, D — не про число зрителей.</p>",
+            en:
+              "<p><strong>The weaken template:</strong> (1) find the assumption the forecast rests on; (2) pick the fact that breaks it or opens an alternative channel.</p>" +
+              "<p><strong>Example (Smithtown theatre):</strong> 'all current audiences live in town and the population is not growing, so doubling the venue and costs means a loss' rests on the assumption that audiences come only from town. Option C — the bigger stage attracts touring shows from neighbouring cities — breaks it, so revenues may outgrow costs. A (a new cinema nearby) only strengthens the loss; B and D say nothing about the number of spectators.</p>"
+          }
         }
       ]
     },
@@ -248,7 +362,7 @@
         mix: "Неделя 2: Evaluating Evidence — Strengthen / Weaken / Evaluate",
         en: "Week 2: Evaluating Evidence — Strengthen, Weaken & Fair Tests"
       },
-      readTime: "7 мин",
+      readTime: "10 мин",
       summary: {
         ru: "Как отличать честный эксперимент от манипуляции (Stella Cottrell и Manhattan CR) и отвечать на вопросы «Что сильнее всего ослабит/усилит аргумент?».",
         mix: "Принцип одной переменной (Fair Test), Two-Paths Test для Evaluate и ловушка «прошлого результата».",
@@ -313,9 +427,9 @@
         {
           type: "trap",
           title: {
-            ru: "3. Три частые ловушки в выборе ответа",
-            mix: "3. Ловушки: цифры без базы, популярность и «пересчёт того же»",
-            en: "3. Three Classic Evidence Traps"
+            ru: "3. Четыре частые ловушки в выборе ответа",
+            mix: "3. Ловушки: цифры без базы, популярность, «пересчёт того же» и общее преимущество",
+            en: "3. Four Classic Evidence Traps"
           },
           content: {
             ru:
@@ -323,19 +437,94 @@
               "<li><strong>«Так делают многие» ≠ «Это эффективно»:</strong> то, что 80% школ купили планшеты, не доказывает, что планшеты повышают оценки.</li>" +
               "<li><strong>Рост без контрольной группы:</strong> «Участники курса сдали тест на 15% лучше, чем в начале года» — а на сколько процентов за это же время выросли баллы у тех, кто <em>не</em> ходил на курс?</li>" +
               "<li><strong>Удар не по тому звену:</strong> в вопросе «Что ослабит аргумент?» один из вариантов обычно <em>усиливает</em> его (проверь направление стрелки!).</li>" +
+              "<li><strong>Преимущество, которое есть у всех:</strong> «в нашей клинике работают только сертифицированные врачи → она надёжнее всех конкурентов» — слабое доказательство, если у конкурентов сертифицированные врачи тоже. Преимущество засчитывается, только если оно <strong>отличает</strong> (differentiates) от конкурентов, а не просто присутствует.</li>" +
               "</ul>",
             mix:
               "<ul>" +
               "<li><strong>Popularity ≠ Effectiveness:</strong> «многие используют» не доказывает пользу.</li>" +
               "<li><strong>No Baseline / Control:</strong> прогресс группы без сравнения с контрольной группой за то же время.</li>" +
               "<li><strong>Wrong Direction:</strong> в задаче на <em>Weaken</em> часто подсовывают вариант, который на самом деле <em>Strengthen</em>.</li>" +
+              "<li><strong>Общее преимущество:</strong> «only certified doctors → more reliable than rivals» слабое, если у конкурентов они тоже. Advantage должен <strong>отличать</strong> (differentiate), а не просто присутствовать у всех.</li>" +
               "</ul>",
             en:
               "<ul>" +
               "<li><strong>Popularity ≠ Effectiveness:</strong> widespread adoption never proves a method works.</li>" +
               "<li><strong>Missing Baseline:</strong> improvement over time means nothing without comparing against a control group.</li>" +
               "<li><strong>Wrong Direction:</strong> Weaken questions always include a strong Strengthen distractor (and vice versa).</li>" +
+              "<li><strong>A shared advantage:</strong> 'only certified doctors, so we are more reliable than every rival' fails when competitors also hire certified doctors. An advantage counts only when it <em>differentiates</em> you from them, not merely when it is present.</li>" +
               "</ul>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "4. Тип «объясни парадокс / расхождение»",
+            mix: "4. Тип «объясни парадокс / расхождение» (Resolve the Paradox)",
+            en: "4. The Paradox / Discrepancy Question Type"
+          },
+          content: {
+            ru:
+              "<p><strong>Признак типа:</strong> текст даёт два факта, которые выглядят противоречием («2D-коды вмещают в десять раз больше информации и печатаются не дороже — и всё же большинство складов использует 1D»), а вопрос спрашивает: «что ЛУЧШЕ всего объясняет это расхождение?» (<em>best explains the discrepancy</em>). Это четвёртый тип наряду со Strengthen / Weaken / Evaluate.</p>" +
+              "<p><strong>Алгоритм из 3 шагов:</strong></p>" +
+              "<ol>" +
+              "<li>Найди <strong>скрытый фактор</strong>, который совместим сразу с ОБЕИМИ фактами парадокса.</li>" +
+              "<li>Проверь вариант: объясняет ли он <strong>обе стороны</strong>? Если усиливает только одну — ловушка.</li>" +
+              "<li>Отбрось варианты, которые делают парадокс ещё сильнее или не относятся к делу.</li>" +
+              "</ol>" +
+              "<p><strong>Разбор (QR-коды):</strong> A) «некоторые потребители сканируют 2D камерой смартфона» и B) «печать 2D даже дешевле» — наоборот, делают 2D привлекательнее и только усиливают парадокс; D) «продажи смартфонов росли» — не про склады. Верный ход — C: 1D остаётся читаемым, когда поцарапан или испачкан, а повреждённый 2D часто не сканируется — скрытый фактор, совместимый с обоими фактами.</p>",
+            mix:
+              "<p><strong>Признак типа:</strong> два факта выглядят противоречием («2D-коды вместительнее и не дороже — и всё же warehouses используют 1D»), вопрос: «what BEST explains the discrepancy?»</p>" +
+              "<p><strong>Алгоритм:</strong> (1) найди hidden factor, совместимый с обаими фактами; (2) верный вариант объясняет ОБЕ стороны, ловушка усиливает только одну; (3) отбрасывай «усиливающих парадокс» и out of scope.</p>" +
+              "<p><strong>Разбор (QR):</strong> A, B делают 2D ещё привлекательнее — усиливают парадокс; D — не про склады. Верно C: 1D читается при повреждениях, повреждённый 2D — нет. Это explains both facts.</p>",
+            en:
+              "<p><strong>The sign:</strong> the passage gives two facts that look contradictory ('2D codes hold ten times more information and cost no more to print — yet most warehouses still use 1D'), and the question asks what BEST explains the discrepancy. This is a fourth type alongside Strengthen / Weaken / Evaluate.</p>" +
+              "<p><strong>Three-step algorithm:</strong></p>" +
+              "<ol>" +
+              "<li>Find the <strong>hidden factor</strong> compatible with BOTH facts at once.</li>" +
+              "<li>Check that the option explains <em>both sides</em> of the paradox; an option that only strengthens one side is a trap.</li>" +
+              "<li>Drop options that deepen the paradox or are out of scope.</li>" +
+              "</ol>" +
+              "<p><strong>Worked case (QR codes):</strong> A ('some consumers scan 2D with a phone') and B ('2D is even cheaper to print') make 2D more attractive — they deepen the paradox; D (smartphone sales) is about something else. C is right: a scratched or dirty 1D stays readable while a damaged 2D often fails to scan — a factor compatible with both facts.</p>"
+          }
+        },
+        {
+          type: "theory",
+          title: {
+            ru: "5. Статистическая значимость (p-value) и аккуратный вывод",
+            mix: "5. Статистическая значимость (p-value) и аккуратный вывод",
+            en: "5. Statistical Significance (p-value) and the Careful Conclusion"
+          },
+          content: {
+            ru:
+              "<p><strong>Правило p-value.</strong> В отчётах встречается «разница <em>не является статистически значимой</em> ($p = 0.42$)». $p$ — вероятность увидеть такую разницу, если на самом деле её нет (чистая случайность). Порог значимости — $0.05$: $p < 0.05$ → разница скорее настоящая; $p \\ge 0.05$ → разница <strong>может быть случайным колебанием выборки</strong>.</p>" +
+              "<p><strong>Правило аккуратного вывода.</strong> Когда просят «самый аккуратный вывод» (<em>most careful conclusion</em>), выбирай формулировку, которая не усиливает данные: «наблюдаемый перевес вполне может быть случайным» — да; «доказанно бесполезно» / «внедрить во все школы» — нет (данные не тянут категоричность). И помни: $p = 0.42$ — это НЕ «на 42% лучше».</p>" +
+              "<p><strong>Пример:</strong> «средний балл вырос на 4%, но разница со стандартным классом не статистически значима ($p = 0.42$)» → верный вывод: «наблюдаемый перевес в 4% вполне может быть случайным колебанием выборки».</p>",
+            mix:
+              "<p><strong>p-value rule.</strong> «Not statistically significant ($p = 0.42$)» значит: при $p \\ge 0.05$ наблюдаемая разница легко объясняется случайностью. $p < 0.05$ → разница, скорее всего, настоящая.</p>" +
+              "<p><strong>Careful conclusion.</strong> Для «most careful conclusion» выбирай не-категоричную формулировку: «the 4% gap may well be random fluctuation» — да; «proved useless / roll out nationwide» — нет. И $p = 0.42$ ≠ «42% better».</p>",
+            en:
+              "<p><strong>The p-value rule.</strong> 'The difference is not statistically significant ($p = 0.42$)' means the observed gap could easily be sampling noise: the significance threshold is $0.05$ — $p < 0.05$ suggests a real difference, $p \\ge 0.05$ leaves it explainable by chance.</p>" +
+              "<p><strong>The careful-conclusion rule.</strong> For 'the most careful / most accurate conclusion', pick the wording that does not overstate the data: 'the 4% gap may well be a random fluctuation' — yes; 'proved useless' or 'roll out nationwide' — no. And $p = 0.42$ does NOT mean '42% better'.</p>"
+          }
+        },
+        {
+          type: "theory",
+          title: {
+            ru: "6. Прибыль, объём продаж и маржа",
+            mix: "6. Прибыль, объём продаж и маржа (Volume ≠ Profit)",
+            en: "6. Profit, Sales Volume and Margin"
+          },
+          content: {
+            ru:
+              "<p><strong>Три разных числа:</strong> <em>sales volume</em> (объём в штуках), <em>маржа</em> (прибыль с единицы: цена минус себестоимость) и <em>прибыль</em> (маржа × количество). Наибольший объём в штуках ≠ наибольший вклад в прибыль.</p>" +
+              "<p><strong>Пример:</strong> организация хочет, чтобы бойкот лампочек нанес наибольший ущерб прибыли — потому что лампочки дают компании наибольший объём продаж в штуках. Изъян: лампочки могут быть дешёвыми с мизерной маржой, а основную прибыль приносить другой товар с меньшим объёмом, но большей маржой.</p>" +
+              "<p><strong>Проверка:</strong> в вопросах Evaluate/Weaken ищи вариант, который бьёт именно в разрыв между «объёмом в штуках» и «прибылью».</p>",
+            mix:
+              "<p><strong>Sales volume ≠ profit.</strong> Объём в штуках, маржа с единицы и прибыль — три разных числа. Наибольший sales volume ≠ наибольший вклад в прибыль: дешёвый товар с мизерной margin может уступать другому — с меньшей продажей, но большей маржой.</p>" +
+              "<p><strong>Пример:</strong> бойкот лампочек (наибольший объём в штуках) не обязательно максимальный удар по прибыли. В Evaluate/Weaken ищи вариант, который бьёт в разрыв 'volume vs profit'.</p>",
+            en:
+              "<p><strong>Three different numbers:</strong> sales volume (units sold), margin (profit per unit: price minus cost) and total profit (margin × volume). The highest unit volume is NOT the biggest contribution to profit.</p>" +
+              "<p><strong>Example:</strong> a group claims boycotting light bulbs hurts the company's profit most, because bulbs have the highest sales volume in units. The flaw: bulbs may be cheap items with a tiny margin, while another product with fewer units but a higher margin carries the profit. In Evaluate/Weaken items, look for the option that hits the volume-vs-profit gap.</p>"
           }
         }
       ]
@@ -349,11 +538,11 @@
         mix: "Неделя 2: Progressions (AP, GP и $S_\\infty$)",
         en: "Week 2: Arithmetic & Geometric Progressions (AP, GP & $S_\\infty$)"
       },
-      readTime: "7 мин",
+      readTime: "8 мин",
       summary: {
-        ru: "Все формулы AP и GP из A-Level и пробника Cardiff, трюк с прыжком между далёкими членами и 3 примера с полным решением.",
-        mix: "Формулы AP/GP, $S_\\infty = \\frac{a}{1-r}$, правило $a_n = S_n - S_{n-1}$ и разбор типовых задач.",
-        en: "Core AP & GP formulas, sum to infinity, the $S_n - S_{n-1}$ shortcut, and three worked non-calculator examples."
+        ru: "Все формулы AP и GP из A-Level и пробника Cardiff, трюк с прыжком между далёкими членами (AP и GP), свойство среднего члена, счёт кратных и 4 примера с полным решением.",
+        mix: "Формулы AP/GP, $S_\\infty = \\frac{b_1}{1-r}$, свойство среднего члена $b_2^2 = b_1 b_3$, правило $a_n = S_n - S_{n-1}$ и 4 разобранных примера.",
+        en: "Core AP & GP formulas, sum to infinity, the middle-term property, the $S_n - S_{n-1}$ shortcut, and four worked non-calculator examples."
       },
       sections: [
         {
@@ -369,49 +558,61 @@
               "<ul>" +
               "<li>$n$-й член: $a_n = a_1 + (n - 1)d$</li>" +
               "<li>Сумма $n$ членов: $S_n = \\frac{2a_1 + (n - 1)d}{2} \\cdot n = \\frac{a_1 + a_n}{2} \\cdot n$</li>" +
+              "<li><strong>Счёт кратных = счёт членов AP:</strong> числа от $a$ до $b$, делящиеся на $k$, образуют AP с разностью $k$; количество $= \\frac{\\text{последнее} - \\text{первое}}{k} + 1$ <em>(правило $+1$: включаем обе границы)</em>. <em>Пример:</em> от $10$ до $100$ делятся на $3$ числа $12, 15, \\dots, 99$ — это $\\frac{99 - 12}{3} + 1 = 30$ чисел.</li>" +
               "</ul>" +
               "<p><strong>Геометрическая прогрессия (GP — умножаем на одно и то же число $r$):</strong></p>" +
               "<ul>" +
               "<li>$n$-й член: $b_n = b_1 \\cdot r^{n - 1}$</li>" +
               "<li>Сумма $n$ членов: $S_n = b_1 \\cdot \\frac{r^n - 1}{r - 1}$</li>" +
               "<li><strong>Бесконечная убывающая сумма (при $|r| < 1$):</strong> $S_\\infty = \\frac{b_1}{1 - r}$</li>" +
+              "<li><strong>Свойство среднего члена (GP):</strong> квадрат среднего члена равен произведению соседних: $b_2^2 = b_1 \\cdot b_3$ (и вообще $b_k^2 = b_{k-1} \\cdot b_{k+1}$). <em>Пример:</em> если $k-1$, $k+3$, $3k+1$ — три последовательных члена GP, то $(k+3)^2 = (k-1)(3k+1) \\implies k^2 - 4k - 5 = 0 \\implies k = 5$ (корень $k = -1$ отбрасываем: члены $-2, 2, -2$ не положительны).</li>" +
               "</ul>" +
               "<p><strong>Универсальный шаблон прогрессий (три приёма в одном месте):</strong> (1) член через сумму: $a_1 = S_1$, а при $n \\ge 2$ — $a_n = S_n - S_{n-1}$; (2) бесконечная сумма GP: $S_\\infty = \\frac{b_1}{1-r}$, только при $|r| < 1$; (3) телескопическая разность: $\\frac{1}{n(n+1)} = \\frac{1}{n} - \\frac{1}{n+1}$ — при суммировании соседние члены взаимно уничтожаются.</p>",
             mix:
               "<p><strong>AP (Arithmetic):</strong> $a_n = a_1 + (n - 1)d$; $\\quad S_n = \\frac{2a_1 + (n - 1)d}{2} \\cdot n = \\frac{a_1 + a_n}{2} \\cdot n$.</p>" +
               "<p><strong>GP (Geometric):</strong> $b_n = b_1 r^{n-1}$; $\\quad S_n = \\frac{b_1(r^n - 1)}{r - 1}$; $\\quad S_\\infty = \\frac{b_1}{1 - r}$ при $|r| < 1$.</p>" +
+              "<p><strong>Счёт кратных:</strong> кратные $k$ от $a$ до $b$ — это AP с разностью $k$: количество $= \\frac{\\text{последнее} - \\text{первое}}{k} + 1$ (правило $+1$ для включительных границ!). От $10$ до $100$ кратно $3$: $12, \\dots, 99$ → $\\frac{99 - 12}{3} + 1 = 30$.</p>" +
+              "<p><strong>Mean-term property (GP):</strong> $b_2^2 = b_1 \\cdot b_3$ — квадрат среднего равен произведению соседних. Пример: $k-1$, $k+3$, $3k+1$ — члены GP → $(k+3)^2 = (k-1)(3k+1) \\implies k = 5$ ($k = -1$ отбрасываем: члены не положительны).</p>" +
               "<p><strong>Универсальный шаблон (три приёма):</strong> (1) $a_1 = S_1$, при $n \\ge 2$ — $a_n = S_n - S_{n-1}$; (2) $S_\\infty = \\frac{b_1}{1-r}$ только при $|r| < 1$; (3) телескопическая разность: $\\frac{1}{n(n+1)} = \\frac{1}{n} - \\frac{1}{n+1}$ — соседние члены сокращаются.</p>",
             en:
-              "<p><strong>Arithmetic Progression (AP):</strong> $a_n = a_1 + (n - 1)d$; $\\quad S_n = \\frac{n}{2}[2a_1 + (n - 1)d] = \\frac{n}{2}(a_1 + l)$.</p>" +
+              "<p><strong>Arithmetic Progression (AP):</strong> $a_n = a_1 + (n - 1)d$; $\\quad S_n = \\frac{n}{2}[2a_1 + (n - 1)d] = \\frac{n}{2}(a_1 + a_n)$.</p>" +
               "<p><strong>Geometric Progression (GP):</strong> $b_n = b_1 r^{n-1}$; $\\quad S_n = \\frac{b_1(r^n - 1)}{r - 1}$; $\\quad S_\\infty = \\frac{b_1}{1 - r}$ for $|r| < 1$.</p>" +
+              "<p><strong>Counting multiples:</strong> multiples of $k$ from $a$ to $b$ form an AP with difference $k$; the count is $\\frac{\\text{last} - \\text{first}}{k} + 1$ (the $+1$ rule for inclusive endpoints!). From $10$ to $100$: $12, \\dots, 99$ → $\\frac{99 - 12}{3} + 1 = 30$ numbers.</p>" +
+              "<p><strong>Middle-term property (GP):</strong> $b_2^2 = b_1 \\cdot b_3$ — the square of a middle term equals the product of its neighbours. Example: if $k-1$, $k+3$, $3k+1$ are consecutive GP terms, then $(k+3)^2 = (k-1)(3k+1) \\implies k = 5$ (reject $k = -1$: the terms would not all be positive).</p>" +
               "<p><strong>Universal progressions template (the three techniques in one place):</strong> (1) term from a partial sum: $a_1 = S_1$ and, for $n \\ge 2$, $a_n = S_n - S_{n-1}$; (2) infinite GP sum: $S_\\infty = \\frac{b_1}{1-r}$, only for $|r| < 1$; (3) telescoping difference: $\\frac{1}{n(n+1)} = \\frac{1}{n} - \\frac{1}{n+1}$ — adjacent terms cancel when summed.</p>"
           }
         },
         {
           type: "algorithm",
           title: {
-            ru: "2. Три приёма с разобранными примерами",
-            mix: "2. Три приёма и 3 разобранных примера",
-            en: "2. Three Fast Shortcuts with Worked Examples"
+            ru: "2. Четыре приёма с разобранными примерами",
+            mix: "2. Четыре приёма и 4 разобранных примера",
+            en: "2. Four Fast Shortcuts with Worked Examples"
           },
           content: {
             ru:
-              "<p><strong>Приём 1 — Прыжок между далёкими членами AP:</strong> чтобы найти $d$, не нужно $a_1$! Используй $d = \\frac{a_m - a_k}{m - k}$.<br>" +
-              "<em>Пример:</em> Дано $a_3 = 11$ и $a_8 = 31$. Тогда $d = \\frac{31 - 11}{8 - 3} = \\frac{20}{5} = 4$. А $a_1 = 11 - 2 \\cdot 4 = 3$.</p>" +
+              "<p><strong>Приём 1 — Прыжок между далёкими членами (AP и GP):</strong> чтобы найти $d$, не нужно $a_1$! В AP: $d = \\frac{a_m - a_k}{m - k}$; в GP тот же прыжок: $r^{m-k} = \\frac{b_m}{b_k}$.<br>" +
+              "<em>Пример AP:</em> Дано $a_3 = 11$ и $a_8 = 31$. Тогда $d = \\frac{31 - 11}{8 - 3} = \\frac{20}{5} = 4$. А $a_1 = 11 - 2 \\cdot 4 = 3$.<br>" +
+              "<em>Пример GP:</em> Дано $b_2 = 6$ и $b_5 = 48$. Тогда $r^3 = \\frac{48}{6} = 8 \\implies r = 2$, а $b_1 = \\frac{b_2}{r} = \\frac{6}{2} = 3$.</p>" +
               "<p><strong>Приём 2 — Найти член по формуле суммы:</strong> $a_n = S_n - S_{n-1}$.<br>" +
               "<em>Пример (из A-Level Notes):</em> Сумма первых $n$ членов равна $S_n = 3n^2 + 2n$. Найти 5-й член $a_5$.<br>" +
               "Считаем: $S_5 = 3(25) + 10 = 85$, а $S_4 = 3(16) + 8 = 56$. Значит $a_5 = 85 - 56 = 29$! <em>Никаких систем уравнений!</em></p>" +
               "<p><strong>Приём 3 — Смешанная задача (AP с условием отношения):</strong><br>" +
               "<em>Пример:</em> В AP $a_6 : a_{16} = 4 : 9$, а $a_1 \\cdot a_3 = 135$ ($a_1, d > 0$). Найти $d$.<br>" +
-              "$9(a_1 + 5d) = 4(a_1 + 15d) \\implies 5a_1 = 15d \\implies a_1 = 3d$. Подставляем в $a_1(a_1 + 2d) = 135$: $3d(5d) = 135 \\implies 15d^2 = 135 \\implies d^2 = 9 \\implies d = 3$.</p>",
+              "$9(a_1 + 5d) = 4(a_1 + 15d) \\implies 5a_1 = 15d \\implies a_1 = 3d$. Подставляем в $a_1(a_1 + 2d) = 135$: $3d(5d) = 135 \\implies 15d^2 = 135 \\implies d^2 = 9 \\implies d = 3$.</p>" +
+              "<p><strong>Приём 4 — Найти количество членов $n$ через квадратное уравнение:</strong> когда даны отношение членов и условие на сумму, вырази всё через $a_1$ и $d$; $n$ придёт из квадратного уравнения.<br>" +
+              "<em>Пример (пробник):</em> Третий член AP в 3 раза больше второго, а сумма всех членов в 40 раз больше третьего. Найдите $n$.<br>" +
+              "Из $a_3 = 3a_2$: $a_1 + 2d = 3(a_1 + d) \\implies d = -2a_1$, значит $a_3 = a_1 + 2d = -3a_1$. Сумма: $S_n = \\frac{2a_1 + (n-1)d}{2} \\cdot n = a_1(2 - n)n$. Условие $S_n = 40 \\cdot a_3$: $a_1(2-n)n = -120a_1 \\implies n^2 - 2n - 120 = 0 \\implies (n-12)(n+10) = 0$. Корень $n = -10$ отбрасываем ($n > 0$) — <strong>ответ: $n = 12$</strong>.</p>",
             mix:
-              "<p><strong>1. Прыжок в AP:</strong> $d = \\frac{a_m - a_k}{m - k}$ (например, $a_3=11, a_8=31 \\implies d = \\frac{31-11}{5} = 4$).</p>" +
+              "<p><strong>1. Прыжок в AP и GP:</strong> $d = \\frac{a_m - a_k}{m - k}$ (например, $a_3=11, a_8=31 \\implies d = 4$); в GP — $r^{m-k} = \\frac{b_m}{b_k}$ ($b_2=6, b_5=48 \\implies r^3 = 8 \\implies r = 2 \\implies b_1 = 3$).</p>" +
               "<p><strong>2. $a_n = S_n - S_{n-1}$:</strong> если $S_n = 3n^2 + 2n$, то $a_5 = S_5 - S_4 = 85 - 56 = 29$.</p>" +
-              "<p><strong>3. Отношение в AP:</strong> $a_6 / a_{16} = 4/9 \\implies 9(a_1+5d) = 4(a_1+15d) \\implies a_1 = 3d$.</p>",
+              "<p><strong>3. Отношение в AP:</strong> $a_6 / a_{16} = 4/9 \\implies 9(a_1+5d) = 4(a_1+15d) \\implies a_1 = 3d$.</p>" +
+              "<p><strong>4. Найти $n$ через квадратное уравнение:</strong> $a_3 = 3a_2 \\implies d = -2a_1$, $a_3 = -3a_1$; $S_n = a_1(2-n)n = 40a_3 \\implies n^2 - 2n - 120 = 0 \\implies (n-12)(n+10) = 0 \\implies n = 12$ (корень $-10$ не подходит).</p>",
             en:
-              "<p><strong>1. Direct step in AP:</strong> $d = \\frac{a_m - a_k}{m - k}$ (e.g., $a_3=11, a_8=31 \\implies d = 4$).</p>" +
+              "<p><strong>1. Direct step in AP and GP:</strong> $d = \\frac{a_m - a_k}{m - k}$ (e.g., $a_3=11, a_8=31 \\implies d = 4$); in a GP use $r^{m-k} = \\frac{b_m}{b_k}$ ($b_2=6$, $b_5=48 \\implies r^3 = 8 \\implies r = 2 \\implies b_1 = 3$).</p>" +
               "<p><strong>2. Term from sum:</strong> $a_n = S_n - S_{n-1}$. If $S_n = 3n^2 + 2n$, then $a_5 = S_5 - S_4 = 85 - 56 = 29$.</p>" +
-              "<p><strong>3. Ratio equations:</strong> if $a_6 : a_{16} = 4 : 9$, write $9(a_1+5d) = 4(a_1+15d) \\implies a_1 = 3d$ and substitute into the second equation.</p>"
+              "<p><strong>3. Ratio equations:</strong> if $a_6 : a_{16} = 4 : 9$, write $9(a_1+5d) = 4(a_1+15d) \\implies a_1 = 3d$ and substitute into the second equation.</p>" +
+              "<p><strong>4. Finding $n$ via a quadratic:</strong> if $a_3 = 3a_2$ and $S_n = 40a_3$, then $d = -2a_1$, so $a_3 = -3a_1$ and $S_n = a_1(2-n)n$; then $n^2 - 2n - 120 = 0 \\implies (n-12)(n+10) = 0 \\implies n = 12$ (reject $-10$: $n$ must be positive).</p>"
           }
         },
         {
@@ -427,21 +628,21 @@
               "<li><strong>Сдвиг индекса на 1:</strong> в формулах стоит $(n - 1)$, а не $n$! Для 6-го члена пиши $a_1 + 5d$ и $b_1 \\cdot r^5$.</li>" +
               "<li><strong>Порядок степени в GP:</strong> $b_1 \\cdot r^{n-1}$, а не $(b_1 r)^{n-1}$!</li>" +
               "<li><strong>Убывающая AP:</strong> если числа уменьшаются, $d$ строго <strong>отрицательное</strong>!</li>" +
-              "<li><strong>Условие сходимости $S_\\infty$:</strong> формула $\\frac{b_1}{1-r}$ работает <em>только</em> при $-1 < r < 1$ ($r \\neq 0$). И не забудь два знака в задаче на $r^2 = \\frac{1}{9}$ (проверь, положительные ли члены прогрессии!).</li>" +
+              "<li><strong>Условие сходимости $S_\\infty$ и два знака:</strong> формула $\\frac{b_1}{1-r}$ работает <em>только</em> при $-1 < r < 1$ ($r \\neq 0$). Если дано $r^2 = \\frac{1}{9}$, то $r = \\frac{1}{3}$ ИЛИ $r = -\\frac{1}{3}$ — оба годятся по модулю; знак диктует условие. <em>Контраст ($b_1 = 54$):</em> при $r = \\frac{1}{3}$ сумма $S_\\infty = \\frac{54}{1 - 1/3} = 81$, а при $r = -\\frac{1}{3}$ — $\\frac{54}{1 + 1/3} = 40.5$: два разных ответа! При $r < 0$ знаки чередуются ($2, -4, 8, \\dots$), и формула суммы всё равно работает: $S_6 = \\frac{2 \\cdot ((-2)^6 - 1)}{-2 - 1} = \\frac{2 \\cdot 63}{-3} = -42$.</li>" +
               "</ul>",
             mix:
               "<ul>" +
               "<li>В $a_n$ и $b_n$ всегда $(n-1)$, а не $n$.</li>" +
               "<li>$b_1 r^{n-1} \\neq (b_1 r)^{n-1}$.</li>" +
               "<li>В убывающей AP разность $d < 0$.</li>" +
-              "<li>$S_\\infty$ существует только при $|r| < 1$. При $r^2 = \\frac{1}{4}$ проверяй, сказано ли «all terms positive» ($r = +1/2$ или $-1/2$).</li>" +
+              "<li>$S_\\infty$ существует только при $|r| < 1$. При $r^2 = \\frac{1}{9}$ проверяй условие «all terms positive»: $r = +1/3$ или $-1/3$ — разные ответы (при $b_1 = 54$: $81$ против $40.5$). При $r < 0$ знаки чередуются: $2, -4, 8, \\dots$ → $S_6 = -42$.</li>" +
               "</ul>",
             en:
               "<ul>" +
               "<li>Always use $(n-1)$, never $n$, in $a_1 + (n-1)d$ and $b_1 r^{n-1}$.</li>" +
               "<li>$b_1 r^{n-1}$ is NOT $(b_1 r)^{n-1}$.</li>" +
               "<li>For decreasing APs, $d$ is negative.</li>" +
-              "<li>$S_\\infty = \\frac{b_1}{1-r}$ is valid ONLY when $|r| < 1$. And watch for TWO signs: if a problem gives $r^2 = \\frac{1}{9}$, then $r = \\frac{1}{3}$ or $r = -\\frac{1}{3}$ — both fit $|r| < 1$, so check whether the problem says all terms are positive.</li>" +
+              "<li>$S_\\infty = \\frac{b_1}{1-r}$ is valid ONLY when $|r| < 1$. And watch for TWO signs: if a problem gives $r^2 = \\frac{1}{9}$, then $r = \\frac{1}{3}$ or $r = -\\frac{1}{3}$ — both fit $|r| < 1$, so check whether the problem says all terms are positive: with $b_1 = 54$ the two signs give $S_\\infty = 81$ versus $40.5$. With $r < 0$ the terms alternate ($2, -4, 8, \\dots$) and the sum formula still works: $S_6 = \\frac{2 \\cdot ((-2)^6 - 1)}{-2 - 1} = -42$.</li>" +
               "</ul>"
           }
         }
@@ -478,6 +679,7 @@
               "<li>$\\log_b(x^n) = n\\log_b x$</li>" +
               "<li><strong>Степень в основании (супер-полезно!):</strong> $\\log_{b^k}(x) = \\frac{1}{k}\\log_b x$</li>" +
               "<li><strong>Переход к новому основанию:</strong> $\\log_a N = \\frac{\\log_c N}{\\log_c a}$, откуда $\\log_a b \\cdot \\log_b a = 1$</li>" +
+              "<li><strong>Цепочка логарифмов:</strong> $\\log_a b \\cdot \\log_b c = \\log_a c$ — промежуточные основания сокращаются. Вывод через смену основания: $\\log_a b \\cdot \\log_b c = \\frac{\\log b}{\\log a} \\cdot \\frac{\\log c}{\\log b} = \\frac{\\log c}{\\log a} = \\log_a c$. Пример: $\\log_2 3 \\cdot \\log_3 4 = \\log_2 4 = 2$.</li>" +
               "<li><strong>Основное тождество:</strong> $b^{\\log_b m} = m$</li>" +
               "</ul>",
             mix:
@@ -485,6 +687,7 @@
               "<li>$\\log_b x = y \\iff b^y = x$ ($x > 0, b > 0, b \\neq 1$).</li>" +
               "<li>$\\log_b(xy) = \\log_b x + \\log_b y$; $\\quad \\log_b(x/y) = \\log_b x - \\log_b y$.</li>" +
               "<li>$\\log_{b^k}(x^m) = \\frac{m}{k}\\log_b x$.</li>" +
+              "<li><strong>Chain rule:</strong> $\\log_a b \\cdot \\log_b c = \\log_a c$ — промежуточные основания сокращаются. Пример: $\\log_2 3 \\cdot \\log_3 4 = \\log_2 4 = 2$.</li>" +
               "<li>$b^{\\log_b m} = m$; $\\quad \\log_a b = \\frac{1}{\\log_b a}$.</li>" +
               "</ul>",
             en:
@@ -492,6 +695,7 @@
               "<li>Definition: $\\log_b x = y \\iff b^y = x$ (requires $x > 0$, $b > 0$, $b \\neq 1$).</li>" +
               "<li>Product & Quotient: $\\log_b(xy) = \\log_b x + \\log_b y$, $\\quad \\log_b(x/y) = \\log_b x - \\log_b y$.</li>" +
               "<li>Powers: $\\log_{b^k}(x^m) = \\frac{m}{k}\\log_b x$.</li>" +
+              "<li><strong>Chain rule:</strong> $\\log_a b \\cdot \\log_b c = \\log_a c$ — derive it by change of base: $\\frac{\\log b}{\\log a} \\cdot \\frac{\\log c}{\\log b} = \\frac{\\log c}{\\log a}$. Example: $\\log_2 3 \\cdot \\log_3 4 = \\log_2 4 = 2$.</li>" +
               "<li>Inverse & Base-change: $b^{\\log_b m} = m$, $\\quad \\log_a b = \\frac{1}{\\log_b a}$.</li>" +
               "</ul>"
           }
@@ -508,7 +712,8 @@
               "<p><strong>Пример 1 — Вынос степени из основания:</strong> вычислить $\\log_8(32) + \\log_{27}(9)$.<br>" +
               "Приводим к общим основаниям $2$ и $3$: $\\log_{2^3}(2^5) + \\log_{3^3}(3^2) = \\frac{5}{3} + \\frac{2}{3} = \\frac{7}{3}$.</p>" +
               "<p><strong>Пример 2 — Вложенный логарифм (раскручивай снаружи внутрь!):</strong> решить $\\log_2(\\log_3(x - 1)) = 1$.<br>" +
-              "Шаг 1: $\\log_3(x - 1) = 2^1 = 2$. Шаг 2: $x - 1 = 3^2 = 9 \\implies x = 10$.</p>" +
+              "Шаг 1: $\\log_3(x - 1) = 2^1 = 2$. Шаг 2: $x - 1 = 3^2 = 9 \\implies x = 10$.<br>" +
+              "<em>Другое направление:</em> если вложенный логарифм нужно не раскручивать, а <strong>вычислить</strong> (везде числа), работай <strong>изнутри наружу</strong>: $\\log_2(\\log_3(\\log_4 64))$ — сначала $\\log_4 64 = 3$, затем $\\log_3 3 = 1$, затем $\\log_2 1 = 0$.</p>" +
               "<p><strong>Пример 3 — Показательное уравнение:</strong> решить $3^{x+2} - 3^x = 72$.<br>" +
               "Выносим <strong>меньшую</strong> степень $3^x$ за скобку: $3^x(3^2 - 1) = 72 \\implies 3^x \\cdot 8 = 72 \\implies 3^x = 9 \\implies x = 2$.</p>" +
               "<p><strong>Пример 4 — Квадратная замена:</strong> решить $2^{2x} - 6 \\cdot 2^x + 8 = 0$.<br>" +
@@ -516,10 +721,12 @@
             mix:
               "<p><strong>1. Вынос степени из основания:</strong> $\\log_8(32) = \\log_{2^3}(2^5) = \\frac{5}{3}$.</p>" +
               "<p><strong>2. Вложенные логарифмы (снаружи внутрь):</strong> $\\log_2(\\log_3(x-1)) = 1 \\implies \\log_3(x-1) = 2 \\implies x - 1 = 9 \\implies x = 10$.</p>" +
+              "<p><em>Вычисление значения — изнутри наружу:</em> $\\log_2(\\log_3(\\log_4 64))$: $\\log_4 64 = 3 \\Rightarrow \\log_3 3 = 1 \\Rightarrow \\log_2 1 = 0$.</p>" +
               "<p><strong>3. Вынос меньшей степени:</strong> $3^{x+2} - 3^x = 72 \\implies 3^x(9 - 1) = 72 \\implies 3^x = 9 \\implies x = 2$.</p>",
             en:
               "<p><strong>1. Power in base:</strong> $\\log_8(32) = \\log_{2^3}(2^5) = \\frac{5}{3}$.</p>" +
               "<p><strong>2. Nested logs (outside-in):</strong> $\\log_2(\\log_3(x-1)) = 1 \\implies \\log_3(x-1) = 2 \\implies x - 1 = 9 \\implies x = 10$.</p>" +
+              "<p><em>Evaluating a nested log — work inside-out:</em> $\\log_2(\\log_3(\\log_4 64))$: first $\\log_4 64 = 3$, then $\\log_3 3 = 1$, then $\\log_2 1 = 0$.</p>" +
               "<p><strong>3. Factor smallest power:</strong> $3^{x+2} - 3^x = 72 \\implies 3^x(3^2 - 1) = 72 \\implies 3^x = 9 \\implies x = 2$.</p>" +
               "<p><strong>4. Quadratic substitution:</strong> solve $2^{2x} - 6 \\cdot 2^x + 8 = 0$.<br>Let $t = 2^x > 0$. Then $t^2 - 6t + 8 = 0 \\implies t = 2$ or $t = 4 \\implies x = 1$ or $x = 2$.</p>"
           }

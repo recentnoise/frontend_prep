@@ -16,11 +16,11 @@
       mix: "Добивка: 3D Vectors, Sine/Cosine Rules & Radians",
       en: "Boost: 3D Vectors, Sine/Cosine Rules & Radians"
     },
-    readTime: "7 мин",
+    readTime: "9 мин",
     summary: {
-      ru: "Полное закрытие геометрии без калькулятора: скалярное произведение и перпендикулярность 3D-векторов, непрямоугольные треугольники и сектора в радианах.",
-      mix: "Полное закрытие геометрии: 3D dot product ($a\\cdot b = 0$), Sine/Cosine Rules и Arcs & Sectors в радианах.",
-      en: "Closing all remaining geometry gaps without a calculator: 3D dot product, sine/cosine rules, and radians/sectors."
+      ru: "Полное закрытие геометрии без калькулятора: скалярное произведение и перпендикулярность 3D-векторов, расстояние между точками и угол между векторами, теоремы синусов/косинусов с полными разборами и сектора в радианах.",
+      mix: "Полное закрытие геометрии: 3D dot product ($a\\cdot b = 0$), расстояние и угол по векторам, Sine/Cosine Rules с полными разборами и Arcs & Sectors в радианах.",
+      en: "Closing all remaining geometry gaps without a calculator: 3D dot product, distance and angle via vectors, sine/cosine rules with full worked solutions, and radians/sectors."
     },
     sections: [
       {
@@ -39,7 +39,11 @@
               "<li><strong>Главный критерий перпендикулярности ($\\theta = 90^\\circ$):</strong> $\\vec{a} \\perp \\vec{b} \\iff \\vec{a} \\cdot \\vec{b} = 0$.</li>" +
               "</ul>" +
               "<p><strong>Пример (как №26):</strong> При каких $k$ векторы $\\vec{a} = (k, 2, -1)$ и $\\vec{b} = (k, k, 3)$ перпендикулярны?<br>" +
-              "Считаем $\\vec{a} \\cdot \\vec{b} = k^2 + 2k - 3 = 0 \\implies (k+3)(k-1) = 0 \\implies k = -3$ или $k = 1$.</p>",
+              "Считаем $\\vec{a} \\cdot \\vec{b} = k^2 + 2k - 3 = 0 \\implies (k+3)(k-1) = 0 \\implies k = -3$ или $k = 1$.</p>" +
+              "<p><strong>Пример (две точки → расстояние, как №10 пробника):</strong> Точки $A(1, -2, 3)$ и $B(3, 4, 0)$. Найдите длину $\\overrightarrow{AB}$.<br>" +
+              "Шаг 1 — вектор: $\\overrightarrow{AB} = B - A = (3-1;\\; 4-(-2);\\; 0-3) = (2;\\; 6;\\; -3)$. Шаг 2 — длина: $|\\overrightarrow{AB}| = \\sqrt{2^2 + 6^2 + (-3)^2} = \\sqrt{4 + 36 + 9} = \\sqrt{49} = 7$. Обе формулы склеиваются: сначала вычитание координат, потом корень — частая ошибка считать «расстояние» сразу из координат точек, не построив вектор.</p>" +
+              "<p><strong>Пример (угол между векторами, как №11):</strong> Найдите угол между $\\vec{p} = (1, 1, 0)$ и $\\vec{q} = (0, 1, 1)$.<br>" +
+              "Шаг 1 — формула: $\\cos\\theta = \\frac{\\vec{p} \\cdot \\vec{q}}{|\\vec{p}|\\,|\\vec{q}|} = \\frac{1 \\cdot 0 + 1 \\cdot 1 + 0 \\cdot 1}{\\sqrt{2} \\cdot \\sqrt{2}} = \\frac{1}{2}$. Шаг 2 — обратное чтение таблицы: $\\cos 60^\\circ = \\frac{1}{2} \\Rightarrow \\theta = 60^\\circ$ (а не $30^\\circ$ — это значение синуса; формула всегда даёт КОСИНУС, ищи его по таблице косинусов!).</p>",
           mix: "<p>Для векторов $\\vec{a} = (x_1, y_1, z_1)$ и $\\vec{b} = (x_2, y_2, z_2)$:</p>" +
               "<ul>" +
               "<li><strong>Magnitude:</strong> $|\\vec{a}| = \\sqrt{x_1^2 + y_1^2 + z_1^2}$.</li>" +
@@ -48,7 +52,9 @@
               "<li><strong>Perpendicularity ($\\theta = 90^\\circ$):</strong> $\\vec{a} \\perp \\vec{b} \\iff \\vec{a} \\cdot \\vec{b} = 0$.</li>" +
               "</ul>" +
               "<p><strong>Пример (Mock #26):</strong> При каких $k$ векторы $\\vec{a} = (k, 2, -1)$ и $\\vec{b} = (k, k, 3)$ перпендикулярны?<br>" +
-              "$\\vec{a} \\cdot \\vec{b} = k^2 + 2k - 3 = 0 \\implies (k+3)(k-1) = 0 \\implies k \\in \\{-3, 1\\}$.</p>",
+              "$\\vec{a} \\cdot \\vec{b} = k^2 + 2k - 3 = 0 \\implies (k+3)(k-1) = 0 \\implies k \\in \\{-3, 1\\}$.</p>" +
+              "<p><strong>Пример (две точки → расстояние):</strong> $A(1, -2, 3)$, $B(3, 4, 0)$: $\\overrightarrow{AB} = B - A = (2;\\, 6;\\, -3)$, $|\\overrightarrow{AB}| = \\sqrt{4 + 36 + 9} = 7$.</p>" +
+              "<p><strong>Пример (угол):</strong> $\\vec{p} = (1, 1, 0)$, $\\vec{q} = (0, 1, 1)$: $\\cos\\theta = \\frac{1}{\\sqrt{2} \\cdot \\sqrt{2}} = \\frac{1}{2} \\Rightarrow \\theta = 60^\\circ$ (таблицу читаем ОБРАТНО: $\\cos 60^\\circ = \\frac{1}{2}$, а $30^\\circ$ — это синус!).</p>",
           en: "<p>For vectors $\\vec{a} = (x_1, y_1, z_1)$ and $\\vec{b} = (x_2, y_2, z_2)$:</p>" +
               "<ul>" +
               "<li><strong>Magnitude:</strong> $|\\vec{a}| = \\sqrt{x_1^2 + y_1^2 + z_1^2}$.</li>" +
@@ -57,7 +63,9 @@
               "<li><strong>Perpendicularity ($\\theta = 90^\\circ$):</strong> $\\vec{a} \\perp \\vec{b} \\iff \\vec{a} \\cdot \\vec{b} = 0$.</li>" +
               "</ul>" +
               "<p><strong>Example:</strong> Find $k$ if $\\vec{a} = (k, 2, -1)$ and $\\vec{b} = (k, k, 3)$ are perpendicular.<br>" +
-              "$\\vec{a} \\cdot \\vec{b} = k^2 + 2k - 3 = 0 \\implies (k+3)(k-1) = 0 \\implies k = -3$ or $k = 1$.</p>"
+              "$\\vec{a} \\cdot \\vec{b} = k^2 + 2k - 3 = 0 \\implies (k+3)(k-1) = 0 \\implies k = -3$ or $k = 1$.</p>" +
+              "<p><strong>Example (two points → distance):</strong> $A(1, -2, 3)$ and $B(3, 4, 0)$: step 1 — $\\overrightarrow{AB} = B - A = (2, 6, -3)$; step 2 — $|\\overrightarrow{AB}| = \\sqrt{2^2 + 6^2 + (-3)^2} = \\sqrt{49} = 7$.</p>" +
+              "<p><strong>Example (angle between vectors):</strong> $\\vec{p} = (1, 1, 0)$ and $\\vec{q} = (0, 1, 1)$. Step 1 — $\\cos\\theta = \\frac{\\vec{p} \\cdot \\vec{q}}{|\\vec{p}|\\,|\\vec{q}|} = \\frac{1 \\cdot 0 + 1 \\cdot 1 + 0 \\cdot 1}{\\sqrt{2} \\cdot \\sqrt{2}} = \\frac{1}{2}$; step 2 — read the table backwards: $\\cos 60^\\circ = \\frac{1}{2}$, so $\\theta = 60^\\circ$ (not $30^\\circ$ — that is the sine value; the formula always yields the COSINE).</p>"
         }
       },
       {
@@ -107,11 +115,35 @@
         }
       },
       {
+        type: "algorithm",
+        title: {
+          ru: "3. Теоремы синусов и косинусов: два полных разбора",
+          mix: "3. Sine/Cosine Rules: два полных разбора",
+          en: "3. Sine and Cosine Rules: Two Full Worked Solutions"
+        },
+        content: {
+          ru: "<p><strong>Разбор 1 (теорема косинусов):</strong> В треугольнике $ABC$ даны $AB = 5$, $AC = 8$ и угол $\\angle A = 60^\\circ$. Найдите $BC$. Сторона $BC$ лежит напротив угла $A$, поэтому:</p>" +
+              "$$BC^2 = AB^2 + AC^2 - 2 \\cdot AB \\cdot AC \\cdot \\cos A$$" +
+              "<p>Считаем по шагам: $BC^2 = 25 + 64 - 2 \\cdot 5 \\cdot 8 \\cdot \\frac{1}{2} = 89 - 40 = 49 \\Rightarrow BC = 7$.</p>" +
+              "<p><strong>Разбор 2 (теорема синусов — самая длинная арифметика банка):</strong> В треугольнике $ABC$ угол $\\angle A = 30^\\circ$, угол $\\angle B = 45^\\circ$, сторона $BC = 6\\sqrt{2}$. Найдите $AC$. Сторона $BC$ лежит напротив угла $A$, а сторона $AC$ — напротив угла $B$:</p>" +
+              "$$\\frac{AC}{\\sin B} = \\frac{BC}{\\sin A}$$" +
+              "<p>Подставляем табличные значения: $\\frac{AC}{\\sqrt{2}/2} = \\frac{6\\sqrt{2}}{1/2} = 12\\sqrt{2}$. Умножаем обе части на $\\frac{\\sqrt{2}}{2}$: $AC = 12\\sqrt{2} \\cdot \\frac{\\sqrt{2}}{2} = 12 \\cdot \\frac{2}{2} = 12$. Запомни: деление на $\\sin 30^\\circ = \\frac{1}{2}$ — это то же самое, что умножение на $2$.</p>",
+          mix: "<p><strong>Cosine Rule:</strong> $AB = 5$, $AC = 8$, $\\angle A = 60^\\circ$ $\\Rightarrow BC^2 = 25 + 64 - 2 \\cdot 5 \\cdot 8 \\cdot \\frac{1}{2} = 49 \\Rightarrow BC = 7$.</p>" +
+              "<p><strong>Sine Rule:</strong> $\\angle A = 30^\\circ$, $\\angle B = 45^\\circ$, $BC = 6\\sqrt{2}$ $\\Rightarrow \\frac{AC}{\\sin 45^\\circ} = \\frac{6\\sqrt{2}}{\\sin 30^\\circ} = 12\\sqrt{2} \\Rightarrow AC = 12\\sqrt{2} \\cdot \\frac{\\sqrt{2}}{2} = 12$.</p>",
+          en: "<p><strong>Worked solution 1 (Cosine Rule):</strong> in triangle $ABC$, $AB = 5$, $AC = 8$ and $\\angle A = 60^\\circ$. Side $BC$ lies opposite angle $A$, so:</p>" +
+              "$$BC^2 = AB^2 + AC^2 - 2 \\cdot AB \\cdot AC \\cdot \\cos A$$" +
+              "<p>Step by step: $BC^2 = 25 + 64 - 2 \\cdot 5 \\cdot 8 \\cdot \\frac{1}{2} = 89 - 40 = 49$, hence $BC = 7$.</p>" +
+              "<p><strong>Worked solution 2 (Sine Rule — the longest arithmetic in the bank):</strong> $\\angle A = 30^\\circ$, $\\angle B = 45^\\circ$ and $BC = 6\\sqrt{2}$. Side $BC$ is opposite $\\angle A$ and side $AC$ is opposite $\\angle B$, so:</p>" +
+              "$$\\frac{AC}{\\sin B} = \\frac{BC}{\\sin A}$$" +
+              "<p>Substituting the table values: $\\frac{AC}{\\sqrt{2}/2} = \\frac{6\\sqrt{2}}{1/2} = 12\\sqrt{2}$; multiplying both sides by $\\frac{\\sqrt{2}}{2}$ gives $AC = 12\\sqrt{2} \\cdot \\frac{\\sqrt{2}}{2} = 12$. Remember: dividing by $\\sin 30^\\circ = \\frac{1}{2}$ is the same as multiplying by $2$.</p>"
+        }
+      },
+      {
         type: "trap",
         title: {
-          ru: "3. Три частые ловушки",
-          mix: "3. Три частые ловушки",
-          en: "3. Three Common Traps"
+          ru: "4. Три частые ловушки",
+          mix: "4. Три частые ловушки",
+          en: "4. Three Common Traps"
         },
         content: {
           ru: "<ol>" +

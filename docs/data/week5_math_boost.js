@@ -1,5 +1,5 @@
 /* ============================================================
-   data/week5_math_boost.js — Боевой буст по математике (22 вопроса + конспект)
+   data/week5_math_boost.js — Боевой буст по математике (21 вопрос + конспект; дубль log_2(x−1)+log_2(x+1)=3 = w2-q-m-10 удалён)
 
    Локализация: каждое локализуемое поле — объект { ru, mix, en }.
      ru  — всё по-русски (английские маркеры с переводом в скобках);
@@ -458,36 +458,6 @@
       }
     },
     {
-      id: "w5m-q-11",
-      subject: "Math",
-      topic: "Logs & Powers",
-      difficulty: "medium",
-      isMock: true,
-      question: {
-        ru: "Решите уравнение: $\\log_2(x - 1) + \\log_2(x + 1) = 3$.",
-        mix: "Solve: $\\log_2(x - 1) + \\log_2(x + 1) = 3$.",
-        en: "Solve: $\\log_2(x - 1) + \\log_2(x + 1) = 3$."
-      },
-      options: {
-        ru: ["A) $-3$ и $3$", "B) только $3$", "C) только $2$", "D) только $4$", "E) $\\sqrt{10}$"],
-        mix: ["A) $-3$ and $3$", "B) $3$ only", "C) $2$ only", "D) $4$ only", "E) $\\sqrt{10}$"],
-        en: ["A) $-3$ and $3$", "B) $3$ only", "C) $2$ only", "D) $4$ only", "E) $\\sqrt{10}$"]
-      },
-      correctIndex: 1,
-      explanation: {
-        correct: {
-          ru: "B — ОДЗ (domain): $x > 1$. Объединяем логарифмы: $\\log_2(x^2 - 1) = 3 \\implies x^2 - 1 = 8 \\implies x^2 = 9 \\implies x = \\pm 3$. Корень $-3$ отбрасывается по ОДЗ! Остаётся $3$.",
-          mix: "B — domain: $x > 1$; объединяем: $\\log_2(x^2 - 1) = 3 \\implies x^2 - 1 = 8 \\implies x^2 = 9 \\implies x = \\pm 3$; корень $-3$ отбрасывается по domain, остаётся $3$ only.",
-          en: "B — the domain requires $x > 1$; combining the logarithms gives $\\log_2(x^2 - 1) = 3 \\implies x^2 - 1 = 8 \\implies x^2 = 9 \\implies x = \\pm 3$, and $-3$ is rejected by the domain, leaving $3$ only."
-        },
-        distractors: {
-          ru: ["A — забыли отбросить отрицательный корень по ОДЗ $\\log_2(x-1)$!"],
-          mix: ["A — забыли отбросить отрицательный корень по domain $\\log_2(x-1)$!"],
-          en: ["A — the negative root was not rejected by the domain of $\\log_2(x-1)$."]
-        }
-      }
-    },
-    {
       id: "w5m-q-12",
       subject: "Math",
       topic: "Logs & Powers",
@@ -615,7 +585,7 @@
       difficulty: "medium",
       isMock: true,
       question: {
-        ru: "В треугольнике $ABC$ угол $\\angle C = 90^\\circ$, угол $\\angle A = 30^\\circ$, меньший катет $BC = 5$ см. Найдите периметр треугольника $ABC$.",
+        ru: "В треугольнике $ABC$ $\\angle C = 90^\\circ$, $\\angle A = 30^\\circ$, меньший катет $BC = 5$ см. Найдите периметр треугольника $ABC$.",
         mix: "In triangle $ABC$, $\\angle C = 90^\\circ$, $\\angle A = 30^\\circ$, and the shorter leg $BC = 5\\text{ cm}$. Find the perimeter of triangle $ABC$.",
         en: "In triangle $ABC$, $\\angle C = 90^\\circ$, $\\angle A = 30^\\circ$, and the shorter leg $BC = 5\\text{ cm}$. Find the perimeter of triangle $ABC$."
       },
@@ -716,9 +686,9 @@
         en: "In right triangle $ABC$ ($\\angle C = 90^\\circ$), the altitude $CH = 6\\text{ cm}$ divides hypotenuse $AB$ into segments $AH$ and $HB$. If $HB = 9\\text{ cm}$, find the length of $AB$."
       },
       options: {
-        ru: ["A) 12 см", "B) 13 см", "C) 15 см", "D) 18 см", "E) 10 см"],
-        mix: ["A) 12 cm", "B) 13 cm", "C) 15 cm", "D) 18 cm", "E) 10 cm"],
-        en: ["A) 12 cm", "B) 13 cm", "C) 15 cm", "D) 18 cm", "E) 10 cm"]
+        ru: ["A) 4 см", "B) 13 см", "C) 15 см", "D) 18 см", "E) 10 см"],
+        mix: ["A) 4 cm", "B) 13 cm", "C) 15 cm", "D) 18 cm", "E) 10 cm"],
+        en: ["A) 4 cm", "B) 13 cm", "C) 15 cm", "D) 18 cm", "E) 10 cm"]
       },
       correctIndex: 1,
       explanation: {
@@ -728,9 +698,9 @@
           en: "B — $CH^2 = AH \\cdot HB \\implies 36 = AH \\cdot 9 \\implies AH = 4$ cm, so the whole hypotenuse is $AB = AH + HB = 4 + 9 = 13$ cm."
         },
         distractors: {
-          ru: ["A, C — забыли сложить $AH$ и $HB$, или нашли только $AH = 4$."],
-          mix: ["A, C — забыли сложить $AH$ и $HB$, или нашли только $AH = 4$."],
-          en: ["A, C — $AH$ and $HB$ were not added together, or only $AH = 4$ was found."]
+          ru: ["A — нашли только $AH = 4$ и не прибавили $HB$.", "C — сложили высоту с $HB$: $CH + HB = 15$ вместо $AH + HB$."],
+          mix: ["A — нашли только $AH = 4$, забыли прибавить $HB$.", "C — сложили $CH + HB = 15$ вместо $AH + HB$."],
+          en: ["A — only $AH = 4$ was found, without adding $HB$.", "C — $CH + HB = 15$ was added instead of $AH + HB$."]
         }
       }
     },
@@ -856,14 +826,29 @@
       correctIndex: 2,
       explanation: {
         correct: {
-          ru: "C — прибыль с номера $(18000 + 1000x) - 2000 = 16000 + 1000x$. Занятых номеров $50 - 2x$. $\\Pi(x) = 2000(16+x)(25-x)$. Корни (roots) $-16$ и $25$, вершина параболы при $x = \\frac{-16+25}{2} = 4.5$. Цена: $18{,}000 + 1{,}000 \\times 4.5 = 22{,}500$ тенге.",
-          mix: "C — profit с номера $(18000 + 1000x) - 2000 = 16000 + 1000x$; занятых номеров $50 - 2x$; $\\Pi(x) = 2000(16+x)(25-x)$, roots $-16$ и $25$, вершина при $x = 4.5$; цена $18{,}000 + 1{,}000 \\times 4.5 = 22{,}500$ тенге.",
-          en: "C — the profit per occupied room is $(18000 + 1000x) - 2000 = 16000 + 1000x$ and $50 - 2x$ rooms are occupied, so $\\Pi(x) = 2000(16+x)(25-x)$; its roots are $-16$ and $25$ and the vertex lies at $x = 4.5$, giving the price $18{,}000 + 1{,}000 \\times 4.5 = 22{,}500$ tenge."
+          ru: "C — прибыль с номера $(18000 + 1000x) - 2000 = 16000 + 1000x$. Занятых номеров $50 - 2x$. $\\Pi(x) = 2000(16+x)(25-x)$. Корни (roots) $-16$ и $25$, вершина параболы при $x = \\frac{-16+25}{2} = 4.5$. Дробный шаг допустим: цена вырастет на $4{,}500$ тенге, а число занятых номеров $50 - 2 \\cdot 4.5 = 41$ — целое. Цена: $18{,}000 + 1{,}000 \\times 4.5 = 22{,}500$ тенге.",
+          mix: "C — profit с номера $(18000 + 1000x) - 2000 = 16000 + 1000x$; занятых номеров $50 - 2x$; $\\Pi(x) = 2000(16+x)(25-x)$, roots $-16$ и $25$, вершина при $x = 4.5$; дробный шаг допустим (номеров $50 - 2 \\cdot 4.5 = 41$ — целое); цена $18{,}000 + 1{,}000 \\times 4.5 = 22{,}500$ тенге.",
+          en: "C — the profit per occupied room is $(18000 + 1000x) - 2000 = 16000 + 1000x$ and $50 - 2x$ rooms are occupied, so $\\Pi(x) = 2000(16+x)(25-x)$; its roots are $-16$ and $25$ and the vertex lies at $x = 4.5$. A fractional step is fine: the price rises by $4{,}500$ tenge and the occupied-room count $50 - 2(4.5) = 41$ is a whole number. Price: $18{,}000 + 1{,}000 \\times 4.5 = 22{,}500$ tenge."
         },
         distractors: {
-          ru: ["A, B, D, E — забыли вычесть себестоимость (cost) 2 000 или округлили шаг $x$."],
-          mix: ["A, B, D, E — забыли вычесть cost 2 000 или округлили шаг $x$."],
-          en: ["A, B, D, E — the 2,000 tenge cost per room was not deducted, or the step in $x$ was rounded."]
+          ru: [
+            "B — округлили шаг вниз до $x = 4$: прибыль $840{,}000$ вместо $840{,}500$ тенге.",
+            "D — округлили шаг вверх до $x = 5$: та же потеря.",
+            "A — забыли вычесть себестоимость (cost) $2{,}000$: вершина сместилась бы к $x = 3.5$, а ответ ещё и округлили вниз до $21{,}000$.",
+            "E — приняли ноль параболы $x = 25$ (все номера пусты, прибыль ноль) за цену."
+          ],
+          mix: [
+            "B — округлили шаг вниз до $x = 4$: прибыль $840{,}000$ вместо $840{,}500$.",
+            "D — округлили шаг вверх до $x = 5$: та же потеря.",
+            "A — забыли вычесть cost $2{,}000$ (вершина сместилась бы к $x = 3.5$) и округлили вниз до $21{,}000$.",
+            "E — приняли ноль параболы $x = 25$ (все номера пусты) за цену."
+          ],
+          en: [
+            "B — rounded the step down to $x = 4$: profit $840{,}000$ instead of $840{,}500$ tenge.",
+            "D — rounded the step up to $x = 5$: the same loss.",
+            "A — forgot the $2{,}000$-tenge cost (the vertex would shift to $x = 3.5$) and rounded down to $21{,}000$.",
+            "E — took the parabola's zero $x = 25$ (all rooms empty, zero profit) as the price."
+          ]
         }
       }
     },

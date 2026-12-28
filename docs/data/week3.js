@@ -16,7 +16,7 @@
         mix: "Неделя 3: Корреляция ≠ Причинность (Causal Flaws)",
         en: "Week 3: Correlation ≠ Causation and Reverse Causation"
       },
-      readTime: "7 мин",
+      readTime: "8 мин",
       summary: {
         ru: "Три главные ошибки в причинно-следственных связях: совпадение во времени (post hoc), перевёрнутая стрелка и скрытая третья переменная.",
         mix: "Три главные ошибки в причинно-следственных связях: post hoc, reverse causation и third factor.",
@@ -74,16 +74,19 @@
           content: {
             ru: "<p><strong>Пример 1 (Обратная причинность):</strong> «Сотрудники, посещающие утреннюю йогу в офисе, реже жалуются на стресс. Значит, йога снижает стресс».</p>" +
                 "<p><em>Разбор:</em> Возможно, на йогу приходят именно те сотрудники, у которых изначально меньше авралов и ниже стресс (стрелка направлена в обратную сторону).</p>" +
+                "<p><strong>Разбор вариантов (A–D):</strong> A) «Post hoc» — ловушка: здесь нет утверждения «после ⇒ вследствие», сравниваются две группы; B) «Reverse causation / самоотбор» — <strong>верно</strong>: на йогу с большей вероятностью записываются менее загруженные сотрудники, и стресс у них от природы ниже; C) «Малая выборка» — ловушка: число сотрудников не при чём, дело в направлении стрелки; D) «Wrong level of analysis» — ловушка: вывод делается о группах сотрудников, а не об одном случае.</p>" +
                 "<p><strong>Пример 2 (Третья переменная):</strong> «В районах с большим числом кофеен выше зарплаты. Значит, открытие кофеен повышает доходы жителей».</p>" +
                 "<p><em>Разбор:</em> Богатые районы с дорогими офисами привлекают и высокооплачиваемых специалистов, и сети кофеен. Общий фактор — экономический уровень района.</p>" +
                 "<p><strong>Алгоритм:</strong> увидел связку «A и B растут вместе → A вызывает B» — сразу ищи в ответах либо <strong>B вызывает A</strong>, либо <strong>фактор C, вызывающий оба</strong>.</p>",
             mix: "<p><strong>Пример 1 (Reverse causation):</strong> «Employees who attend office yoga report lower stress → yoga reduces stress».</p>" +
                 "<p><em>Разбор:</em> Возможно, сотрудники с меньшей нагрузкой просто имеют время и силы ходить на занятия.</p>" +
+                "<p><strong>Разбор вариантов (A–D):</strong> A) Post hoc — ловушка (две группы, а не порядок событий); B) Reverse causation / self-selection — <strong>верно</strong>: менее загруженные сотрудники сами идут на йогу; C) малая выборка — ловушка; D) wrong level — ловушка (данные о группах).</p>" +
                 "<p><strong>Пример 2 (Third factor):</strong> «Cities with more coffee shops have higher average incomes → coffee shops boost incomes».</p>" +
                 "<p><em>Разбор:</em> Wealthier cities attract both high-paying jobs and cafés — экономическое благополучие является третьей переменной.</p>" +
                 "<p><strong>Алгоритм:</strong> увидел связку «A и B растут вместе → A вызывает B» — ищи либо <strong>B → A</strong>, либо <strong>C → (A и B)</strong>.</p>",
             en: "<p><strong>Example 1 (Reverse causation):</strong> 'Employees attending workplace yoga report lower stress, so yoga reduces stress.'</p>" +
                 "<p><em>Analysis:</em> Less stressed employees with lighter workloads may simply have more time and energy to attend yoga.</p>" +
+                "<p><strong>Option breakdown (A–D):</strong> A) 'post hoc' — a trap: two groups are compared, not a time sequence; B) 'reverse causation / self-selection' — <strong>right</strong>: less busy employees choose yoga and already have lower stress; C) 'small sample' — a trap: the number of employees is irrelevant; D) 'wrong level of analysis' — a trap: the claim is about groups, not a single case.</p>" +
                 "<p><strong>Example 2 (Third variable):</strong> 'Cities with more cafés have higher household incomes, so opening cafés raises incomes.'</p>" +
                 "<p><em>Analysis:</em> Economic prosperity attracts both higher-paying employers and more cafés.</p>" +
                 "<p><strong>Checklist:</strong> whenever an argument jumps from correlation to causation, check for <strong>B → A</strong> or a common cause <strong>C → (A and B)</strong>.</p>"
@@ -100,7 +103,7 @@
         mix: "Неделя 3: Смещение выборки (Sampling Bias) и Control Group",
         en: "Week 3: Sampling Bias and Control Groups"
       },
-      readTime: "6 мин",
+      readTime: "8 мин",
       summary: {
         ru: "Почему огромное исследование по желанию участников хуже маленькой случайной лотереи, и зачем нужна контрольная группа.",
         mix: "Почему большое исследование с self-selection хуже маленькой лотереи (RCT), и зачем нужна control group.",
@@ -110,22 +113,25 @@
         {
           type: "theory",
           title: {
-            ru: "1. Две главные ошибки в исследованиях",
-            mix: "1. Две главные ошибки: Selection Bias и No Control Group",
-            en: "1. Two Major Study Flaws"
+            ru: "1. Три главные ошибки в исследованиях",
+            mix: "1. Три главные ошибки: Selection Bias, No Control Group и отбор по показателю",
+            en: "1. Three Major Study Flaws"
           },
           content: {
             ru: "<ol>" +
                 "<li><strong>Смещение выборки / самоотбор (Selection Bias):</strong> когда люди или школы <em>сами выбирают</em> участвовать в программе, сравниваемые группы изначально не равны. Например, добровольные курсы выбирают самые мотивированные ученики — их оценки выросли бы и без курсов.</li>" +
                 "<li><strong>Отсутствие контрольной группы (No Control Group):</strong> «50 человек с простудой пили травяной чай, и через неделю 42 выздоровели — значит, чай лечит простуду». Мы не знаем, сколько людей выздоровели бы за неделю <strong>сами по себе без чая</strong>!</li>" +
+                "<li><strong>Группы, отобранные по экстремальному показателю:</strong> фонари поставили на 10 <em>самых криминальных</em> улиц и сравнили с 10 тихими. Группы различались <em>до</em> вмешательства: на самых криминальных улицах краж могло упасть и без фонарей (усиленное патрулирование, естественное снижение). Нельзя сравнивать группу, отобранную по уже известному экстремальному показателю, с «спокойной» группой без случайного распределения.</li>" +
                 "</ol>",
             mix: "<ol>" +
                 "<li><strong>Selection Bias / Self-selection:</strong> если участники сами записываются на программу, группы изначально не равны (добровольцы более мотивированы).</li>" +
                 "<li><strong>Missing Control Group:</strong> «50 человек с болью в спине делали растяжку, 42 стало легче через 3 недели». Мы не знаем, сколько человек поправились бы <strong>без всякой растяжки</strong>.</li>" +
+                "<li><strong>Отбор по экстремальному показателю:</strong> фонари — на 10 самых криминальных улицах vs 10 тихих. Группы были неравны <em>до</em> вмешательства: на криминальных улицах кражи могли упасть сами. Group selected by an extreme indicator cannot be fairly compared with a calm one without random assignment.</li>" +
                 "</ol>",
             en: "<ol>" +
                 "<li><strong>Selection Bias / Self-selection:</strong> when participants choose whether to join a programme, the groups differ from the start (e.g., volunteers are already more motivated or healthier).</li>" +
                 "<li><strong>Missing Control Group:</strong> '50 people with mild knee pain tried a stretch, and 42 improved after three weeks.' Without a control group, we do not know how many would have recovered naturally over three weeks.</li>" +
+                "<li><strong>Groups selected by an extreme indicator:</strong> lamps were installed on the 10 <em>most crime-ridden</em> streets and compared with 10 quiet ones. The groups differed BEFORE the intervention — thefts on the worst streets could fall on their own. A group selected by an already-known extreme indicator cannot be fairly compared with a calm one without random assignment.</li>" +
                 "</ol>"
           }
         },
@@ -151,11 +157,14 @@
           },
           content: {
             ru: "<p><strong>Пример 1 (Больница vs Клиника):</strong> В крупном медцентре осложнения возникают в 14% операций, а в маленькой районной клинике — только в 2%. Вывод «в медцентре опаснее оперироваться» неверен, если медцентр берёт самые тяжёлые экстренные случаи, а клиника — только лёгкие плановые процедуры.</p>" +
-                "<p><strong>Пример 2 (Опрос в журнале):</strong> Журнал провёл опрос читателей и заявил, что «90% населения поддерживают налог на пластик». Ошибка: читатели одного журнала не отражают всё население страны (<em>нерепрезентативная выборка</em>).</p>",
+                "<p><strong>Пример 2 (Опрос в журнале):</strong> Журнал провёл опрос читателей и заявил, что «90% населения поддерживают налог на пластик». Ошибка: читатели одного журнала не отражают всё население страны (<em>нерепрезентативная выборка</em>).</p>" +
+                "<p><strong>Пример 3 (Числовое сравнение долей):</strong> 42 из 50 = $84\\%$, а 52 из 60 ≈ $87\\%$ — обе доли «высокие», но сама по себе большая доля не доказывает эффективность. Сравнивай так: (1) переведи обе группы в <strong>проценты</strong>; (2) сверь с <strong>базой</strong> — сколько поправилось бы само, без растяжки или имбиря (лёгкие боли и простуды часто проходят за те же недели); (3) учти <strong>тяжесть случаев</strong>: 14% против 2% — не «в 7 раз хуже», если знаменатели и тяжесть разные. Вывод: $84\\%$ — это много, но не доказательство.</p>",
             mix: "<p><strong>Пример 1 (Medical centre vs Clinic):</strong> В крупном центре 14% осложнений, в маленькой клинике 2%. Объяснение: центр берёт тяжёлых пациентов (<em>high-risk cases</em>), а не хуже лечит.</p>" +
-                "<p><strong>Пример 2 (Magazine poll):</strong> Опрос читателей эко-журнала нельзя переносить на всё население страны (<em>unrepresentative sample</em>).</p>",
+                "<p><strong>Пример 2 (Magazine poll):</strong> Опрос читателей эко-журнала нельзя переносить на всё население страны (<em>unrepresentative sample</em>).</p>" +
+                "<p><strong>Пример 3 (Числовое сравнение долей):</strong> 42 из 50 = $84\\%$, 52 из 60 ≈ $87\\%$. Алгоритм: (1) переведи в проценты; (2) сверь с baseline (сколько поправилось бы само); (3) учти тяжесть случаев (14% vs 2% — не «в 7 раз хуже» при разных знаменателях). Big share ≠ proof.</p>",
             en: "<p><strong>Example 1 (Hospital vs Clinic):</strong> A regional hospital has a 14% complication rate versus 2% at a small clinic. The hospital is not necessarily less safe if it handles complex, high-risk emergencies while the clinic only performs minor routine procedures.</p>" +
-                "<p><strong>Example 2 (Reader poll):</strong> A magazine survey of its own subscribers cannot be generalised to the entire population because the sample is self-selected and unrepresentative.</p>"
+                "<p><strong>Example 2 (Reader poll):</strong> A magazine survey of its own subscribers cannot be generalised to the entire population because the sample is self-selected and unrepresentative.</p>" +
+                "<p><strong>Example 3 (Comparing shares numerically):</strong> 42 out of 50 = $84\\%$, and 52 out of 60 ≈ $87\\%$ — both shares look high, but a big share alone proves nothing. The algorithm: (1) convert both groups to <strong>percentages</strong>; (2) check them against a <strong>baseline</strong> — how many would have recovered on their own (mild aches and colds often pass within the same weeks); (3) account for <strong>case severity</strong>: 14% versus 2% is not 'seven times worse' when the denominators and the severity differ. So $84\\%$ is a lot, but not proof.</p>"
           }
         }
       ]
@@ -187,17 +196,17 @@
             ru: "<ol>" +
                 "<li><strong>Круги Эйлера:</strong> если <em>«Все A являются B»</em> (круг A полностью внутри круга B) и <em>«Некоторые B являются C»</em> (круг C задевает круг B), то круг C <strong>НЕ обязан</strong> пересекать круг A! Вывод «Некоторые A являются C» — <strong>НЕВЕРЕН</strong>.</li>" +
                 "<li><strong>Опровержение правила «Если A, то B»:</strong> правило <em>«Если прозвучит сирена (A), все выходят из здания (B)»</em> нарушается ровно в <strong>одном</strong> случае — когда <strong>A произошло, а B не выполнено</strong> (сирена прозвучала, но кто-то остался внутри). Если сирены не было, правило не нарушено, что бы люди ни делали!</li>" +
-                "<li><strong>Минимальное пересечение множеств:</strong> если всего $N$ человек, минимум $a$ занимаются первым делом и минимум $b$ — вторым, то обоими делами гарантированно занимаются минимум:<br>$$\\text{Min}(A \\cap B) = a + b - N$$</li>" +
+                "<li><strong>Минимальное пересечение множеств:</strong> если всего $N$ человек, минимум $a$ занимаются первым делом и минимум $b$ — вторым, то обоими делами гарантированно занимаются минимум:<br>$$\\text{Min}(A \\cap B) = \\max(0,\\; a + b - N)$$<br>Отсечка $\\max(0, \\ldots)$ нужна при $a + b < N$: отрицательного «минимума» не бывает — пересечение просто может быть пустым.</li>" +
                 "</ol>",
             mix: "<ol>" +
                 "<li><strong>Круги Эйлера:</strong> если <em>All A are B</em> и <em>Some B are C</em>, круг C <strong>НЕ обязан</strong> касаться A. Вывод <em>Some A are C</em> — неверен.</li>" +
                 "<li><strong>Правило «If A, then B»:</strong> нарушается ТОЛЬКО когда <strong>A = True и B = False</strong>. Если A не произошло, правило не нарушено.</li>" +
-                "<li><strong>Минимальное пересечение:</strong> $$\\text{Min}(A \\cap B) = |A| + |B| - \\text{Total}$$</li>" +
+                "<li><strong>Минимальное пересечение:</strong> $$\\text{Min}(A \\cap B) = \\max(0,\\; |A| + |B| - \\text{Total})$$ — если сумма меньше Total, пересечение может быть пустым (0).</li>" +
                 "</ol>",
             en: "<ol>" +
                 "<li><strong>Venn Diagrams:</strong> if <em>All A are B</em> and <em>Some B are C</em>, circle C does <strong>NOT</strong> have to overlap circle A. Therefore, <em>'Some A are C'</em> does not follow.</li>" +
                 "<li><strong>Conditional Rule ('If A, then B'):</strong> the rule is broken in ONLY one situation: when <strong>A occurs and B does not occur</strong>.</li>" +
-                "<li><strong>Minimum Overlap:</strong> given total size $N$ with at least $a$ in group A and at least $b$ in group B, the minimum number in both is:<br>$$\\text{Min}(A \\cap B) = a + b - N$$</li>" +
+                "<li><strong>Minimum Overlap:</strong> given total size $N$ with at least $a$ in group A and at least $b$ in group B, the minimum number in both is:<br>$$\\text{Min}(A \\cap B) = \\max(0,\\; a + b - N)$$<br>The $\\max(0, \\ldots)$ clamp matters when $a + b < N$: a negative 'minimum' only means the overlap may be empty.</li>" +
                 "</ol>"
           }
         },
@@ -241,7 +250,7 @@
         mix: "Неделя 3: Logic Grids и «Рыцари и лжецы» (Knights & Knaves)",
         en: "Week 3: Logic Grids and Truth-Tellers vs Liars"
       },
-      readTime: "6 мин",
+      readTime: "9 мин",
       summary: {
         ru: "Как решать головоломки на правду/ложь и рассадку без путаницы в голове за 60 секунд.",
         mix: "Быстрый перебор гипотез в Knights & Knaves и мини-таблицы для Logic Grids.",
@@ -257,16 +266,16 @@
           },
           content: {
             ru: "<ol>" +
-                "<li><strong>Правда и ложь:</strong> каждый человек либо всегда говорит правду (П), либо всегда врёт (Л). Если человек Л говорит: «И Амир, и Дана оба врут», значит на самом деле <strong>хотя бы один</strong> из них говорит правду (не обязательно оба!).</li>" +
-                "<li><strong>Распределение / порядок (Logic Grid):</strong> 4–5 человек и 4–5 предметов или мест на полке с условиями «ни то, ни другое», «выше, чем…», «не рядом с…».</li>" +
+                "<li><strong>Правда и ложь:</strong> каждый человек либо всегда говорит правду (П), либо всегда врёт (Л). Если человек Л говорит: «И Амир, и Дана оба врут», значит на самом деле <strong>хотя бы один</strong> из них говорит правду (не обязательно оба!). <strong>Поиск противоречащей пары:</strong> если по условию правду говорит <strong>ровно один</strong>, а трое лгут, сначала найди два высказывания, которые не могут быть ложными одновременно (например, «Это сделал Ерлан» и «Бекжан лжёт»). В такой паре правдив ровно один — значит, при условии «ровно одна правда» <strong>все остальные гарантированно лгут</strong>, и их ложь можно читать напрямую.</li>" +
+                "<li><strong>Распределение / порядок (Logic Grid):</strong> 4–5 человек и 4–5 предметов или мест на полке с условиями «ни то, ни другое», «выше, чем…», «не рядом с…». Порядок решается цепочкой $A > B > C$ с якорями позиций — правило и пример в разделе 4.</li>" +
                 "</ol>",
             mix: "<ol>" +
-                "<li><strong>Knights & Knaves (Правда и ложь):</strong> отрицание фразы «A and B are both lying» означает «хотя бы один из них говорит правду» (не обязательно оба!).</li>" +
-                "<li><strong>Logic Grids & Ordering:</strong> задачи с условиями <em>neither ... nor ...</em> и порядком объектов.</li>" +
+                "<li><strong>Knights & Knaves (Правда и ложь):</strong> отрицание фразы «A and B are both lying» означает «хотя бы один из них говорит правду» (не обязательно оба!). <strong>Contradictory pair:</strong> если <em>exactly one</em> говорит правду, а трое лгут — сначала найди пару высказываний, которые не могут быть ложными вместе («Erlan did it» vs «Bekzhan is lying»): правда гарантированно внутри пары, значит <strong>остальные точно лгут</strong>.</li>" +
+                "<li><strong>Logic Grids & Ordering:</strong> задачи с условиями <em>neither ... nor ...</em> и порядком объектов. Порядок — цепочкой $A > B > C$ с якорями позиций (правило и пример — в разделе 4).</li>" +
                 "</ol>",
             en: "<ol>" +
-                "<li><strong>Truth-Tellers and Liars:</strong> every speaker either always tells the truth or always lies. Note that the negation of 'Both A and B are lying' is 'At least one of A or B is telling the truth'.</li>" +
-                "<li><strong>Logic Grids & Ordering:</strong> matching 4–5 people to items or positions using <em>neither... nor...</em> clues.</li>" +
+                "<li><strong>Truth-Tellers and Liars:</strong> every speaker either always tells the truth or always lies. Note that the negation of 'Both A and B are lying' is 'At least one of A or B is telling the truth'. <strong>Contradictory-pair rule:</strong> when exactly one person tells the truth and three lie, first look for two statements that cannot both be false (for example 'Erlan did it' versus 'Bekzhan is lying'). The single truth-teller is inside that pair, so everyone else is <strong>guaranteed to be lying</strong> — and their lies can be read directly.</li>" +
+                "<li><strong>Logic Grids & Ordering:</strong> matching 4–5 people to items or positions using <em>neither... nor...</em> clues. Ordering is solved as a chain $A > B > C$ with position anchors — rule and example in section 4.</li>" +
                 "</ol>"
           }
         },
@@ -303,9 +312,41 @@
             en: "3. Draw a Mini-Grid on Paper"
           },
           content: {
-            ru: "<p>В задачах «Амир заказал не чай и не кофе…» за 5 секунд нарисуй на черновике сетку 4×4, вычеркни невозможные клетки и найди строку с единственным свободным вариантом (например, Белла не пьёт 3 напитка из 4 — значит, у неё точно 4-й). Никогда не решай цепочку в уме.</p>",
-            mix: "<p>Для задач <em>neither ... nor ...</em> сразу нарисуй на полях таблицу 4×4 и ставь минусы. Ищи строку, где остался 1 вариант — она раскрутит всю таблицу.</p>",
-            en: "<p>For matching puzzles, immediately sketch a 4×4 grid with dashes for eliminated options. Start from the person with the most restrictions (e.g., 3 out of 4 drinks ruled out).</p>"
+            ru: "<p>В задачах «Амир заказал не чай и не кофе…» за 5 секунд нарисуй на черновике сетку 4×4, вычеркни невозможные клетки и найди строку с единственным свободным вариантом (например, Белла не пьёт 3 напитка из 4 — значит, у неё точно 4-й). Никогда не решай цепочку в уме.</p>" +
+                "<p><strong>Ловушка шире сеток:</strong> «не решай в уме» касается задач любого типа. Порядковую цепочку выписывай строкой $A > B > C$ с якорями позиций (правило и пример — в разделе 4); пересечение множеств рисуй двумя кругами и считай $\\max(0,\\; A + B - N)$; встречное движение — отрезком времени. Голова путает стрелки именно там, где можно нарисовать.</p>",
+            mix: "<p>Для задач <em>neither ... nor ...</em> сразу нарисуй на полях таблицу 4×4 и ставь минусы. Ищи строку, где остался 1 вариант — она раскрутит всю таблицу.</p>" +
+                "<p><strong>Не только сетки:</strong> цепочки выписывай строкой $A > B > C$ с якорями позиций, пересечения рисуй двумя кругами ($\\max(0,\\; A + B - N)$), встречное движение — отрезком времени. Не решай ничего в уме.</p>",
+            en: "<p>For matching puzzles, immediately sketch a 4×4 grid with dashes for eliminated options. Start from the person with the most restrictions (e.g., 3 out of 4 drinks ruled out).</p>" +
+                "<p><strong>The trap is wider than grids:</strong> never solve chains in your head either — write $A > B > C$ with position anchors on paper, draw two circles for set overlaps and compute $\\max(0,\\; A + B - N)$, and sketch a time segment for meeting problems. Heads tangle the arrows exactly where a drawing would help.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "4. Порядковые цепочки: правило $A > B > C$ и якоря позиций",
+            mix: "4. Порядковые цепочки: $A > B > C$ и якоря позиций (ordering)",
+            en: "4. Ordering Chains: the $A > B > C$ Rule and Position Anchors"
+          },
+          content: {
+            ru: "<p>Задачи «кто выше / раньше / глубже» решаются не сеткой, а <strong>цепочкой на черновике</strong>. Три инструмента:</p>" +
+                "<ol>" +
+                "<li><strong>Цепочка $A > B > C$:</strong> «A раньше B, B раньше C» выписывай строкой $A > B > C$ — каждая стрелка фиксирует строгий порядок. «Сразу перед», «прямо над» — это плотная пара (блок): D сразу перед E $\\implies$ блок DE занимает соседние места.</li>" +
+                "<li><strong>Якорь-позиция:</strong> «самый низкий», «последний ($N$-й)», «самый верхний», «первый» прямо вписывают объект в место. «Не последний», «не первый» — запрещают место и сужают круг кандидатов.</li>" +
+                "<li><strong>Связка цепочки с якорями:</strong> вопрос «кто последний?» отвечай исключением: чьё место уже занято цепочкой или запрещено якорем — тот не последний.</li>" +
+                "</ol>" +
+                "<p><strong>Разобранный пример (финиш — паттерн «цепочка + якорь»):</strong> Пять бегунов финишировали без ничьих. • B финишировал раньше C, но позже A. • D финишировал сразу перед E. • E не был последним. Кто финишировал последним (5-м)?</p>" +
+                "<ol>" +
+                "<li>Цепочка из первого условия: $A > B > C$ — перед C финишировали как минимум A и B, поэтому C — главный кандидат на последнее место.</li>" +
+                "<li>Якорь «E не последний» вычёркивает E. Плотная пара DE: если бы D стал 5-м, E пришлось бы быть 6-м — невозможно; значит, D тоже не последний.</li>" +
+                "<li>A и B по цепочке раньше C — тем более не последние. Остаётся только C: <strong>ответ — C</strong>. Проверка: порядок A, B, D, E, C удовлетворяет всем трём условиям.</li>" +
+                "</ol>" +
+                "<p><strong>Мини-пример (стопка книг — якорь «самый низкий»):</strong> История лежит прямо над Математикой (плотная пара); Биология — в самом низу, место 5 (якорь-позиция); Искусство выше Физики, но ниже Математики (звенья цепочки: Математика $>$ Искусство $>$ Физика). Якорь фиксирует Биологию, плотная пара и цепочка достраивают остальное единственно: 1 История, 2 Математика, 3 Искусство, 4 Физика, 5 Биология.</p>",
+            mix: "<p>Порядковые задачи — это <strong>цепочка на черновике</strong>, а не сетка: «A раньше B, B раньше C» $\\implies A > B > C$; «сразу перед / прямо над» — плотная пара (блок DE); якоря «самый низкий / последний» фиксируют место, «не последний / не первый» запрещают его. Вопрос «кто последний?» отвечай исключением.</p>" +
+                "<p><strong>Пример (финиш):</strong> $A > B > C$; блок DE; E не последний. D не может быть 5-м (тогда E был бы 6-м), A и B раньше C — значит, <strong>последний только C</strong> (порядок A, B, D, E, C проходит проверку).</p>" +
+                "<p><strong>Мини-пример (стопка):</strong> якорь «Биология — место 5» + плотная пара «История прямо над Математикой» + цепочка «Математика $>$ Искусство $>$ Физика» дают единственный порядок: История, Математика, Искусство, Физика, Биология.</p>",
+            en: "<p>Ordering puzzles are solved with a <strong>chain on scrap paper</strong>, not a grid: 'A before B, B before C' $\\implies A > B > C$; 'immediately before / directly above' is a tight pair (a block, like DE); anchors like 'the very bottom / last' fix a position, while 'not last / not first' rule one out. Answer 'who is last?' by elimination.</p>" +
+                "<p><strong>Worked example (a race):</strong> $A > B > C$; the DE block; E was not last. D cannot be 5th (then E would be 6th), and A and B are ahead of C — so <strong>only C can be last</strong> (the order A, B, D, E, C satisfies all three clues).</p>" +
+                "<p><strong>Mini-example (a book stack):</strong> the anchor 'Biology is 5th' plus the tight pair 'History directly above Math' and the chain 'Math $>$ Art $>$ Physics' force the unique order: History, Math, Art, Physics, Biology.</p>"
           }
         }
       ]
@@ -319,11 +360,11 @@
         mix: "Неделя 3: Логарифмические неравенства (ОДЗ!) и модули",
         en: "Week 3: Logarithmic Inequalities (Domain!) and Modulus Equations"
       },
-      readTime: "7 мин",
+      readTime: "9 мин",
       summary: {
-        ru: "Главная ловушка в математике: основание меньше 1 переворачивает знак, проверка ОДЗ и дискриминант в уравнениях с модулем.",
-        mix: "Основание логарифма меньше 1, пересечение с ОДЗ и проверка дискриминанта в |f(x)| = c.",
-        en: "Logarithmic base less than 1 flipping the inequality sign, strict domain checks, and discriminant checks for modulus equations."
+        ru: "Главная ловушка в математике: основание меньше 1 переворачивает знак, проверка ОДЗ и дискриминант в уравнениях с модулем. Плюс контраст с основанием a > 1, метод интервалов для дробных неравенств и счёт целых решений.",
+        mix: "Основание логарифма меньше 1, пересечение с ОДЗ и проверка дискриминанта в |f(x)| = c; контраст с основанием a > 1, метод интервалов и счёт целых.",
+        en: "Logarithmic base less than 1 flipping the inequality sign, strict domain checks, and discriminant checks for modulus equations — plus the base-above-1 contrast, the sign (interval) method for rational inequalities, and counting integer solutions."
       },
       sections: [
         {
@@ -354,9 +395,9 @@
         {
           type: "algorithm",
           title: {
-            ru: "2. Два подробно разобранных примера",
-            mix: "2. Два подробно разобранных примера",
-            en: "2. Two Fully Worked Examples"
+            ru: "2. Три подробно разобранных примера",
+            mix: "2. Три подробно разобранных примера",
+            en: "2. Three Fully Worked Examples"
           },
           content: {
             ru: "<p><strong>Пример 1 (Неравенство с основанием $1/3$):</strong> Решить $\\log_{1/3}(x^2 - 2x) \\ge -1$.</p>" +
@@ -369,11 +410,20 @@
                 "<ul>" +
                 "<li>Случай 1: $x^2 - 5x + 4 = 4 \\implies x^2 - 5x = 0 \\implies x = 0, x = 5$ (сумма $5$).</li>" +
                 "<li>Случай 2: $x^2 - 5x + 4 = -4 \\implies x^2 - 5x + 8 = 0$. Проверяем дискриминант: $\\Delta = 25 - 32 = -7 < 0$ — <strong>корней нет!</strong> Итоговая сумма: $5$.</li>" +
-                "</ul>",
+                "</ul>" +
+                "<p><strong>Пример 3 (контраст: основание $2 > 1$ — знак сохраняется):</strong> Решите $\\log_2(x - 1) \\ge 1$.</p>" +
+                "<ol>" +
+                "<li>ОДЗ: $x - 1 > 0 \\implies x > 1$.</li>" +
+                "<li>Основание $2 > 1$ — знак НЕ переворачивается: $x - 1 \\ge 2^1 = 2 \\implies x \\ge 3$.</li>" +
+                "<li>Пересечение с ОДЗ: $x \\ge 3$ (условие $x > 1$ уже выполнено).</li>" +
+                "</ol>" +
+                "<p><em>Сравните с Примером 1:</em> алгоритм тот же, но при $a < 1$ знак переворачивается, а при $a > 1$ — сохраняется. Первое, что делаешь, — смотришь на основание!</p>",
             mix: "<p><strong>Пример 1:</strong> $\\log_{1/3}(x^2 - 2x) \\ge -1$.</p>" +
                 "<p>ОДЗ: $x < 0$ или $x > 2$. Переворачиваем знак: $x^2 - 2x \\le 3 \\implies -1 \\le x \\le 3$. Пересечение: $-1 \\le x < 0$ или $2 < x \\le 3$.</p>" +
                 "<p><strong>Пример 2:</strong> $|x^2 - 5x + 4| = 4$.</p>" +
-                "<p>1) $x^2 - 5x = 0 \\implies x = 0, 5$. 2) $x^2 - 5x + 8 = 0 \\implies \\Delta = -7 < 0$ (корней нет!). Сумма корней = $5$.</p>",
+                "<p>1) $x^2 - 5x = 0 \\implies x = 0, 5$. 2) $x^2 - 5x + 8 = 0 \\implies \\Delta = -7 < 0$ (корней нет!). Сумма корней = $5$.</p>" +
+                "<p><strong>Пример 3 (контраст, основание $2 > 1$):</strong> $\\log_2(x-1) \\ge 1$. ОДЗ: $x > 1$. Основание $> 1$ — знак сохраняется: $x - 1 \\ge 2 \\implies x \\ge 3$. Пересечение с ОДЗ: $x \\ge 3$.</p>" +
+                "<p><em>Ср. с Примером 1:</em> $a < 1$ — знак переворачивается, $a > 1$ — сохраняется.</p>",
             en: "<p><strong>Example 1:</strong> Solve $\\log_{1/3}(x^2 - 2x) \\ge -1$.</p>" +
                 "<ol>" +
                 "<li>Domain: $x^2 - 2x > 0 \\implies x < 0$ or $x > 2$.</li>" +
@@ -381,7 +431,9 @@
                 "<li>Intersect: <strong>$-1 \\le x < 0$ or $2 < x \\le 3$</strong>.</li>" +
                 "</ol>" +
                 "<p><strong>Example 2:</strong> Sum of real roots of $|x^2 - 5x + 4| = 4$.</p>" +
-                "<p>Case 1: $x^2 - 5x = 0 \\implies x = 0, 5$. Case 2: $x^2 - 5x + 8 = 0$ has $\\Delta = 25 - 32 = -7 < 0$ (no real roots). Total sum = $5$.</p>"
+                "<p>Case 1: $x^2 - 5x = 0 \\implies x = 0, 5$. Case 2: $x^2 - 5x + 8 = 0$ has $\\Delta = 25 - 32 = -7 < 0$ (no real roots). Total sum = $5$.</p>" +
+                "<p><strong>Example 3 (contrast — base $2 > 1$, sign preserved):</strong> Solve $\\log_2(x - 1) \\ge 1$. Domain: $x > 1$. The base is above $1$, so the sign is kept: $x - 1 \\ge 2^1 = 2 \\implies x \\ge 3$. Intersecting with the domain gives $x \\ge 3$.</p>" +
+                "<p><em>Compare with Example 1:</em> the algorithm is identical — a base below $1$ flips the sign, a base above $1$ keeps it. Read the base first!</p>"
           }
         },
         {
@@ -392,9 +444,37 @@
             en: "3. Fast Rules for $|A| < c$ and $|A| > c$"
           },
           content: {
-            ru: "<p>$$|A| < c \\iff -c < A < c$$<br>$$|A| > c \\iff A < -c \\text{ или } A > c$$<br>Никогда не применяй теорему Виета к квадратному уравнению, пока не проверишь $\\Delta \\ge 0$!</p>",
-            mix: "<p>$$|A| < c \\iff -c < A < c$$<br>$$|A| > c \\iff A < -c \\text{ or } A > c$$<br>И всегда проверяй $\\Delta \\ge 0$ перед теоремой Виета!</p>",
-            en: "<p>$$|A| < c \\iff -c < A < c$$<br>$$|A| > c \\iff A < -c \\text{ or } A > c$$<br>Never apply Vieta's sum formula without checking $\\Delta \\ge 0$ first.</p>"
+            ru: "<p>$$|A| < c \\iff -c < A < c$$<br>$$|A| > c \\iff A < -c \\text{ или } A > c$$<br>Никогда не применяй теорему Виета к квадратному уравнению, пока не проверишь $\\Delta \\ge 0$!</p>" +
+                "<p><strong>Счёт целых решений:</strong> если ответ — отрезок $a \\le x \\le b$ (оба конца входят), целых решений ровно $b - a + 1$ — единица считает сами концы! Пример: $-3 \\le x \\le 4 \\Rightarrow 4 - (-3) + 1 = 8$ целых. При строгом неравенстве $a < x < b$ концы отбрасываются: целые идут от $a+1$ до $b-1$; пример: $-1 < x < 4 \\Rightarrow$ целые $0, 1, 2, 3$ — их $4$.</p>",
+            mix: "<p>$$|A| < c \\iff -c < A < c$$<br>$$|A| > c \\iff A < -c \\text{ or } A > c$$<br>И всегда проверяй $\\Delta \\ge 0$ перед теоремой Виета!</p>" +
+                "<p><strong>Счёт целых:</strong> на отрезке $a \\le x \\le b$ целых ровно $b - a + 1$ (единица — сами концы!). При $a < x < b$ концы отбрасываются: $-1 < x < 4 \\Rightarrow$ целые $0, 1, 2, 3$ — это $4$ числа.</p>",
+            en: "<p>$$|A| < c \\iff -c < A < c$$<br>$$|A| > c \\iff A < -c \\text{ or } A > c$$<br>Never apply Vieta's sum formula without checking $\\Delta \\ge 0$ first.</p>" +
+                "<p><strong>Counting integers:</strong> the segment $a \\le x \\le b$ contains exactly $b - a + 1$ integers (the $+1$ counts the endpoints themselves!). With a strict $a < x < b$ the endpoints drop out: $-1 < x < 4$ gives the integers $0, 1, 2, 3$ — four of them.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "4. Метод интервалов: дробные неравенства",
+            mix: "4. Метод интервалов для дробных неравенств",
+            en: "4. Sign (Interval) Method for Rational Inequalities"
+          },
+          content: {
+            ru: "<p><strong>Приём:</strong> в дробном неравенстве знаменатель не умножают «вслепую» — вместо этого ставят критические точки (нули числителя и знаменателя) и определяют знак на каждом интервале.</p>" +
+                "<p><strong>Разобранный пример:</strong> решите $\\frac{x - 3}{x + 2} \\le 0$.</p>" +
+                "<ol>" +
+                "<li><strong>Критические точки:</strong> ноль числителя $x = 3$ и ноль знаменателя $x = -2$.</li>" +
+                "<li><strong>Типы точек:</strong> $x = -2$ — <strong>выколотая</strong> (на ноль делить нельзя!), $x = 3$ — <strong>закрашенная</strong> (нестрогое $\\le 0$, и в этой точке дробь равна нулю).</li>" +
+                "<li><strong>Знаки по интервалам:</strong> при $x < -2$ (проверка $x = -3$): $\\frac{-6}{-1} > 0$; при $-2 < x < 3$ (проверка $x = 0$): $\\frac{-3}{2} < 0$; при $x > 3$ (проверка $x = 4$): $\\frac{1}{6} > 0$. Нас устраивает знак $\\le 0$ — средний интервал.</li>" +
+                "<li><strong>Ответ:</strong> $x \\in (-2;\\, 3]$.</li>" +
+                "</ol>" +
+                "<p><strong>Тот же метод, если числитель квадратный:</strong> $\\frac{x^2 - 9}{x - 1} \\le 0$ — нули $-3$ и $3$ (закрашенные), выкол $1$; знак $\\le 0$ на $(-\\infty; -3] \\cup (1; 3]$. Если сверху дано $x \\ge -4$, целые решения: $-4, -3, 2, 3$ — ровно $4$ числа (счёт по правилу $b - a + 1$ из блока 3).</p>",
+            mix: "<p><strong>Метод интервалов:</strong> критические точки — нули числителя и знаменателя; ноль знаменателя всегда выколот.</p>" +
+                "<p><strong>Пример:</strong> $\\frac{x-3}{x+2} \\le 0$. Точки: $x = 3$ (закрашенная, так как $\\le 0$) и $x = -2$ (выколотая, деление на ноль). Дробь отрицательна ровно на $(-2;\\, 3]$.</p>" +
+                "<p><strong>С квадратом в числителе:</strong> $\\frac{x^2-9}{x-1} \\le 0 \\Rightarrow (-\\infty; -3] \\cup (1; 3]$; при условии $x \\ge -4$ целые решения $-4, -3, 2, 3$ — их $4$.</p>",
+            en: "<p><strong>The method:</strong> critical points are the zeros of the numerator and of the denominator; the denominator's zero is always an open (excluded) point. Test a value in each interval to find where the fraction has the required sign.</p>" +
+                "<p><strong>Worked example:</strong> solve $\\frac{x - 3}{x + 2} \\le 0$. Points: $x = 3$ (filled — the fraction equals zero and the sign is $\\le$) and $x = -2$ (open — division by zero). The fraction is negative exactly on $(-2;\\, 3]$, so the answer is $(-2;\\, 3]$.</p>" +
+                "<p><strong>With a quadratic numerator:</strong> $\\frac{x^2 - 9}{x - 1} \\le 0$ gives $(-\\infty; -3] \\cup (1; 3]$; with the extra condition $x \\ge -4$ the integer solutions are $-4, -3, 2, 3$ — four of them.</p>"
           }
         }
       ]
@@ -484,7 +564,7 @@
     }
   );
 
-  // ================= QUESTIONS (WEEK 3 — 30 вопросов, по 5 на каждую из 6 тем) =================
+  // ================= QUESTIONS (WEEK 3 — 28 вопросов: 20 CT + 5 Inequalities & Modulus + 3 Geometry & Trig; дубли w3-q-m-9/10 удалены — см. w5m-q-16/15) =================
   D.questions.push(
     // --- CT: Causal Flaws (5) ---
     {
@@ -1031,8 +1111,24 @@
           en: "C — $20 - 3 = 17$ study at least one language, so $14 + 12 - 17 = 9$ study both."
         },
         distractors: {
-          ru: ["A — забыли вычесть 3 из общего числа 20 ($14 + 12 - 20 = 6$)."],
-          en: ["A — forgot to subtract the 3 students studying neither ($14 + 12 - 20 = 6$)."]
+          ru: [
+            "A — забыли вычесть 3 из общего числа 20 ($14 + 12 - 20 = 6$).",
+            "B — $20 - 12 = 8$: это все, кто не изучает китайский, то есть «только английский» (5) плюс «ни одного» (3).",
+            "D — $20 - 9 = 11$: это дополнение — школьники, не изучающие оба языка сразу, а не изучающие оба.",
+            "E — это просто число тех, кто не изучает ни одного языка, из условия."
+          ],
+          mix: [
+            "A — забыли вычесть 3 из общего числа 20 ($14 + 12 - 20 = 6$).",
+            "B — $20 - 12 = 8$: это «только английский» (5) плюс «ни одного языка» (3), а не оба языка.",
+            "D — $20 - 9 = 11$: это дополнение (не изучают оба сразу), а не пересечение.",
+            "E — просто число тех, кто не изучает ни одного языка."
+          ],
+          en: [
+            "A — forgot to subtract the 3 students studying neither ($14 + 12 - 20 = 6$).",
+            "B — $20 - 12 = 8$: everyone who does not study Chinese, that is 'English only' (5) plus 'neither' (3).",
+            "D — $20 - 9 = 11$: the complement — students who do not study both languages at once, not both.",
+            "E — that is just the number studying neither language, taken straight from the question."
+          ]
         }
       }
     },

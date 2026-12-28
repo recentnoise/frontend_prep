@@ -1,6 +1,6 @@
 /* ============================================================
    data/grant_math_lifehacks.js — Матрица лайфхаков + усиление Math (на 100% и грант)
-   4 урока-шпаргалки со схемами "Увидел -> Делай" + 22 задачи с подробными разборами (ru / mix / en)
+   4 урока-шпаргалки со схемами "Увидел -> Делай" + 20 задач с подробными разборами (ru / mix / en; дубли gml-q-11 и gml-q-14 удалены — см. w2-q-m-2 и w2-q-m-10)
    ============================================================ */
 (function () {
   const D = window.CARDIFF_DATA;
@@ -107,39 +107,54 @@
     "subject": "Math",
     "topic": "Coordinate & Quadratics",
     "title": {
-      "ru": "Координаты, параболы и окружности: вся геометрия на плоскости за 5 минут",
-      "mix": "Coordinate Geometry, Quadratics & Circles in 5 Minutes",
-      "en": "Coordinate Geometry, Quadratics & Circles in 5 Minutes"
+      "ru": "Параметр $k$, полный квадрат и теорема Виета: разбор с примерами",
+      "mix": "Параметр $k$: дискриминант, Vieta и ЛОВУШКИ — полный разбор с примерами",
+      "en": "Parameter $k$: the Discriminant, Vieta & Traps — Fully Worked"
     },
     "summary": {
-      "ru": "Четыре формулы для прямых и окружностей плюс полный разбор дискриминанта с параметром k и выделения полного квадрата.",
-      "mix": "All straight-line and circle formulas plus discriminant-with-parameter tricks and completing the square.",
-      "en": "All straight-line and circle formulas plus discriminant-with-parameter tricks and completing the square."
+      "ru": "Полный разбор дискриминанта с параметром k и выделения полного квадрата — с числовыми примерами; теорема Виета и таблица ловушек. Базовые прямые, окружности и касательная — в конспекте «Прямые, окружности и касательная».",
+      "mix": "Полный разбор дискриминанта с параметром $k$ и completing the square — с числовыми примерами; теорема Виета и ЛОВУШКИ. Прямые, окружности и касательная — в конспекте «Прямые, окружности и касательная».",
+      "en": "The full discriminant-with-parameter-$k$ breakdown and completing the square — with numeric worked examples; Vieta's formulas and the trap table. Line, circle and tangent basics live in the «Lines, Circles & Tangents» lesson."
     },
     "readTime": "6 мин",
     "sections": [
       {
+        "type": "algorithm",
         "title": {
-          "ru": "4 формулы прямой и окружности",
-          "mix": "4 Core Line & Circle Formulas",
-          "en": "4 Core Line & Circle Formulas"
+          "ru": "Полный квадрат и дискриминант с параметром $k$",
+          "mix": "Completing the Square и дискриминант с параметром $k$",
+          "en": "Completing the Square & the Discriminant with Parameter $k$"
         },
         "content": {
-          "ru": "<ul><li><strong>Наклон (gradient) прямой через две точки:</strong> $m = \\frac{y_2 - y_1}{x_2 - x_1}$.</li><li><strong>Параллельные и перпендикулярные прямые:</strong> параллельны $\\iff m_1 = m_2$; перпендикулярны $\\iff m_1 \\cdot m_2 = -1$ (переверни дробь и смени знак: $m=\\frac{2}{3} \\implies m_\\perp = -\\frac{3}{2}$).</li><li><strong>Середина и длина отрезка:</strong> середина $M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)$, длина $d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$.</li><li><strong>Уравнение окружности:</strong> $(x-a)^2 + (y-b)^2 = r^2$ — центр $(a, b)$, радиус $r$. Внимание на знаки: $(x+3)^2 + (y-1)^2 = 25$ имеет центр $(-3, 1)$ и радиус $5$!</li></ul>",
-          "mix": "<ul><li><strong>Gradient:</strong> $m = \\frac{y_2 - y_1}{x_2 - x_1}$.</li><li><strong>Parallel vs Perpendicular:</strong> parallel $\\iff m_1 = m_2$; perpendicular $\\iff m_1 m_2 = -1$ (flip and negate: $\\frac{2}{3} \\to -\\frac{3}{2}$).</li><li><strong>Midpoint & Distance:</strong> $M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)$, $d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$.</li><li><strong>Circle:</strong> $(x-a)^2 + (y-b)^2 = r^2$ has centre $(a, b)$ and radius $r$. Watch the signs: $(x+3)^2+(y-1)^2=25$ has centre $(-3,1), r=5$.</li></ul>",
-          "en": "<ul><li><strong>Gradient:</strong> $m = \\frac{y_2 - y_1}{x_2 - x_1}$.</li><li><strong>Parallel vs Perpendicular:</strong> parallel $\\iff m_1 = m_2$; perpendicular $\\iff m_1 m_2 = -1$ (negative reciprocal: $\\frac{2}{3} \\to -\\frac{3}{2}$).</li><li><strong>Midpoint & Distance:</strong> $M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)$, $d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$.</li><li><strong>Circle equation:</strong> $(x-a)^2 + (y-b)^2 = r^2$ has centre $(a, b)$ and radius $r$.</li></ul>"
+          "ru": "<p><strong>Метод для любого параметра:</strong> для уравнения $ax^2 + bx + c(k) = 0$ вырази $\\Delta(k) = b^2 - 4ac(k)$ и реши полученное неравенство относительно $k$. Знак $\\Delta$ решает всё: $\\Delta > 0$ — два различных корня, $\\Delta = 0$ — один (кратный), $\\Delta < 0$ — действительных корней нет.</p><p><strong>Пример 1 (дискриминант с параметром, числовой):</strong> При каких $k$ уравнение $x^2 - 2kx + (k + 6) = 0$ не имеет действительных корней? Считаем: $\\Delta = (-2k)^2 - 4(k + 6) = 4k^2 - 4k - 24 = 4(k - 3)(k + 2)$. Нужно $\\Delta < 0 \\implies (k - 3)(k + 2) < 0 \\implies -2 < k < 3$. На границах $k = -2$ и $k = 3$ имеем $\\Delta = 0$ — ровно один корень, поэтому в ответ «действительных корней нет» границы не входят.</p><p><strong>Пример 2 (полный квадрат с параметром, числовой):</strong> Опиши окружность $x^2 + y^2 - 4x - 2ky + (k^2 + 1) = 0$ при любом $k$. Дополняем квадраты: $(x - 2)^2 - 4 + (y - k)^2 - k^2 + k^2 + 1 = 0 \\implies (x - 2)^2 + (y - k)^2 = 3$. Центр $(2, k)$ скользит по вертикальной прямой $x = 2$, а радиус при любом $k$ равен $\\sqrt{3}$ — параметр меняет только положение центра.</p><p><strong>Бонус (вершина параболы через полный квадрат):</strong> $ax^2 + bx + c = a\\left(x + \\frac{b}{2a}\\right)^2 - \\frac{\\Delta}{4a}$, экстремум всегда при $x_0 = -\\frac{b}{2a}$. Для $y = x^2 - 2kx + 3k^2 = (x - k)^2 + 2k^2$ минимум равен $2k^2$ и достигается при $x = k$.</p>",
+          "mix": "<p><strong>Метод:</strong> для $ax^2 + bx + c(k) = 0$ вырази $\\Delta(k) = b^2 - 4ac(k)$ и реши неравенство относительно $k$.</p><p><strong>Example 1 (дискриминант с параметром):</strong> For which $k$ does $x^2 - 2kx + (k + 6) = 0$ have no real roots? $\\Delta = 4k^2 - 4(k + 6) = 4(k - 3)(k + 2)$. Нет действительных корней $\\iff \\Delta < 0 \\iff (k-3)(k+2) < 0 \\iff -2 < k < 3$. При $k = -2$ и $k = 3$ имеем $\\Delta = 0$ — один кратный корень, границы не входят.</p><p><strong>Example 2 (completing the square with a parameter):</strong> Describe $x^2 + y^2 - 4x - 2ky + (k^2 + 1) = 0$ for every $k$: $(x - 2)^2 + (y - k)^2 = 3$, то есть центр $(2, k)$ движется по прямой $x = 2$, а радиус всегда $\\sqrt{3}$.</p><p><strong>Vertex shortcut:</strong> $ax^2 + bx + c = a\\left(x + \\frac{b}{2a}\\right)^2 - \\frac{\\Delta}{4a}$; extremum at $x_0 = -\\frac{b}{2a}$. For $y = x^2 - 2kx + 3k^2 = (x - k)^2 + 2k^2$ the minimum is $2k^2$ at $x = k$.</p>",
+          "en": "<p><strong>Method for any parameter:</strong> for $ax^2 + bx + c(k) = 0$, express $\\Delta(k) = b^2 - 4ac(k)$ and solve the resulting inequality in $k$. The sign of $\\Delta$ decides everything: $\\Delta > 0$ — two distinct roots, $\\Delta = 0$ — one repeated root, $\\Delta < 0$ — no real roots.</p><p><strong>Example 1 (discriminant with a parameter, numeric):</strong> For which $k$ does $x^2 - 2kx + (k + 6) = 0$ have no real roots? Compute $\\Delta = (-2k)^2 - 4(k + 6) = 4k^2 - 4k - 24 = 4(k - 3)(k + 2)$. No real roots means $\\Delta < 0 \\implies (k - 3)(k + 2) < 0 \\implies -2 < k < 3$. At $k = -2$ and $k = 3$ we have $\\Delta = 0$ — exactly one root — so the boundaries are excluded from the answer.</p><p><strong>Example 2 (completing the square with a parameter, numeric):</strong> Describe the circle $x^2 + y^2 - 4x - 2ky + (k^2 + 1) = 0$ for every $k$. Completing the squares: $(x - 2)^2 - 4 + (y - k)^2 - k^2 + k^2 + 1 = 0 \\implies (x - 2)^2 + (y - k)^2 = 3$. The centre $(2, k)$ slides along the vertical line $x = 2$, while the radius stays $\\sqrt{3}$ for every $k$ — the parameter only moves the centre.</p><p><strong>Bonus (vertex via completing the square):</strong> $ax^2 + bx + c = a\\left(x + \\frac{b}{2a}\\right)^2 - \\frac{\\Delta}{4a}$, and the extremum is always at $x_0 = -\\frac{b}{2a}$. For $y = x^2 - 2kx + 3k^2 = (x - k)^2 + 2k^2$ the minimum equals $2k^2$ and is reached at $x = k$.</p>"
         }
       },
       {
+        "type": "theory",
         "title": {
-          "ru": "Дискриминант $D = b^2 - 4ac$ и вершина параболы",
-          "mix": "Discriminant $D = b^2 - 4ac$ & Vertex Form",
-          "en": "Discriminant $D = b^2 - 4ac$ & Vertex Form"
+          "ru": "Теорема Виета: сумма и произведение корней без решения уравнения",
+          "mix": "Теорема Виета: $\\alpha+\\beta$ и $\\alpha\\beta$ без решения уравнения",
+          "en": "Vieta's Formulas: $\\alpha+\\beta$ and $\\alpha\\beta$ Without Solving"
         },
         "content": {
-          "ru": "<ul><li><strong>2 разных корня:</strong> $D > 0$. <strong>1 корень (касательная к оси или кривой):</strong> $D = 0$. <strong>Нет действительных корней:</strong> $D < 0$.</li><li><strong>Лайфхак с окружностью:</strong> если в уравнении $x^2 + 6x + y^2 - 4y = 12$ нужно найти центр и радиус — дополняй квадраты: $(x+3)^2 - 9 + (y-2)^2 - 4 = 12 \\implies (x+3)^2 + (y-2)^2 = 25$ (центр $(-3, 2)$, $r=5$).</li><li><strong>Вершина параболы $y = ax^2 + bx + c$:</strong> минимум/максимум всегда при $x_0 = -\\frac{b}{2a}$. Подставь $x_0$ в функцию — получишь $y_{\\min}$ или $y_{\\max}$ за 5 секунд!</li></ul>",
-          "mix": "<ul><li><strong>Roots:</strong> $D > 0$ (2 distinct real roots), $D = 0$ (1 repeated root / tangent), $D < 0$ (no real roots).</li><li><strong>Completing the square for circles:</strong> $x^2 + 6x + y^2 - 4y = 12 \\implies (x+3)^2 + (y-2)^2 = 12 + 9 + 4 = 25$.</li><li><strong>Parabola vertex:</strong> extremum is always at $x_0 = -\\frac{b}{2a}$; plug it back in to get $y_{\\min}/y_{\\max}$.</li></ul>",
-          "en": "<ul><li><strong>Roots:</strong> $D > 0$ (2 distinct real roots), $D = 0$ (1 repeated root / tangent), $D < 0$ (no real roots).</li><li><strong>Completing the square for circles:</strong> $x^2 + 6x + y^2 - 4y = 12 \\implies (x+3)^2 + (y-2)^2 = 25$.</li><li><strong>Parabola vertex:</strong> extremum is at $x_0 = -\\frac{b}{2a}$; substitute back to find $y_{\\min}$ or $y_{\\max}$.</li></ul>"
+          "ru": "<ul><li><strong>Формулы Виета</strong> для уравнения $ax^2 + bx + c = 0$ (при $a \\ne 0$): $\\alpha + \\beta = -\\dfrac{b}{a}$ и $\\alpha\\beta = \\dfrac{c}{a}$. Минус в первой формуле — самый частый источник ошибок.</li><li><strong>Главный маршрут:</strong> $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$ — квадрат суммы минус двойное произведение. Работают также $(\\alpha - \\beta)^2 = (\\alpha + \\beta)^2 - 4\\alpha\\beta$ и $\\dfrac{1}{\\alpha} + \\dfrac{1}{\\beta} = \\dfrac{\\alpha + \\beta}{\\alpha\\beta}$.</li></ul><p><strong>Пример (числовой, паттерн тренажёра):</strong> пусть $\\alpha$ и $\\beta$ — корни уравнения $2x^2 - 7x + 4 = 0$. Найдите $\\alpha^2 + \\beta^2$, не решая уравнение. По Виету: $\\alpha + \\beta = \\dfrac{7}{2}$ (минус на минус даёт плюс) и $\\alpha\\beta = \\dfrac{4}{2} = 2$. Тогда $\\alpha^2 + \\beta^2 = \\left(\\dfrac{7}{2}\\right)^2 - 2 \\cdot 2 = \\dfrac{49}{4} - 4 = \\dfrac{33}{4}$.</p>",
+          "mix": "<ul><li><strong>Vieta's formulas</strong> for $ax^2 + bx + c = 0$ (при $a \\ne 0$): $\\alpha + \\beta = -\\dfrac{b}{a}$ и $\\alpha\\beta = \\dfrac{c}{a}$. The minus sign in the sum is the classic slip.</li><li><strong>Главный маршрут:</strong> $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$. Also: $(\\alpha - \\beta)^2 = (\\alpha + \\beta)^2 - 4\\alpha\\beta$ and $\\dfrac{1}{\\alpha} + \\dfrac{1}{\\beta} = \\dfrac{\\alpha + \\beta}{\\alpha\\beta}$.</li></ul><p><strong>Example (numeric):</strong> $\\alpha, \\beta$ are the roots of $2x^2 - 7x + 4 = 0$. Find $\\alpha^2 + \\beta^2$ without solving. Vieta: $\\alpha + \\beta = \\dfrac{7}{2}$ and $\\alpha\\beta = 2$. So $\\alpha^2 + \\beta^2 = \\dfrac{49}{4} - 4 = \\dfrac{33}{4}$.</p>",
+          "en": "<ul><li><strong>Vieta's formulas</strong> for $ax^2 + bx + c = 0$ (with $a \\ne 0$): $\\alpha + \\beta = -\\dfrac{b}{a}$ and $\\alpha\\beta = \\dfrac{c}{a}$. The minus sign in the sum is the most common slip.</li><li><strong>The key route:</strong> $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$ — the square of the sum minus twice the product. These also work: $(\\alpha - \\beta)^2 = (\\alpha + \\beta)^2 - 4\\alpha\\beta$ and $\\dfrac{1}{\\alpha} + \\dfrac{1}{\\beta} = \\dfrac{\\alpha + \\beta}{\\alpha\\beta}$.</li></ul><p><strong>Worked example (numeric):</strong> let $\\alpha$ and $\\beta$ be the roots of $2x^2 - 7x + 4 = 0$. Find $\\alpha^2 + \\beta^2$ without solving the equation. By Vieta, $\\alpha + \\beta = \\dfrac{7}{2}$ (two minuses give a plus) and $\\alpha\\beta = \\dfrac{4}{2} = 2$. Hence $\\alpha^2 + \\beta^2 = \\left(\\dfrac{7}{2}\\right)^2 - 2 \\cdot 2 = \\dfrac{49}{4} - 4 = \\dfrac{33}{4}$.</p>"
+        }
+      },
+      {
+        "type": "trap",
+        "title": {
+          "ru": "ЛОВУШКА: таблица знаков дискриминанта и посторонние корни",
+          "mix": "ЛОВУШКА: знак $\\Delta$ и extraneous roots",
+          "en": "TRAP: the Discriminant Sign Table & Extraneous Roots"
+        },
+        "content": {
+          "ru": "<ul><li><strong>Таблица знаков $\\Delta = b^2 - 4ac$:</strong> $\\Delta > 0$ — два различных действительных корня; $\\Delta = 0$ — один (кратный) корень; $\\Delta < 0$ — действительных корней нет. И помни про старший коэффициент: $ax^2 + bx + c > 0$ при всех $x$ тогда и только тогда, когда $a > 0$ <em>и</em> $\\Delta < 0$.</li><li><strong>Границы в ответах с параметром:</strong> «два различных корня» — строгое неравенство; $\\Delta = 0$ — это ровно один корень, а не «один из двух». Смотри формулировку задачи и ставь строгий или нестрогий знак соответственно.</li><li><strong>Посторонний корень:</strong> после возведения в квадрат (или умножения на знаменатель) каждый корень проверяй в исходном уравнении. <strong>Пример:</strong> $\\sqrt{x - 1} = x - 3$. Возводим в квадрат: $x - 1 = x^2 - 6x + 9 \\implies x^2 - 7x + 10 = 0 \\implies x = 2$ или $x = 5$. Проверка: при $x = 2$ слева $\\sqrt{1} = 1$, справа $2 - 3 = -1$ — посторонний корень; при $x = 5$: $\\sqrt{4} = 2 = 5 - 3$ — подходит. Ответ: только $x = 5$.</li><li><strong>Знак в теореме Виета:</strong> $\\alpha + \\beta = -\\dfrac{b}{a}$; для $2x^2 - 7x + 4$ сумма корней равна $+\\dfrac{7}{2}$, а не $-\\dfrac{7}{2}$.</li></ul>",
+          "mix": "<ul><li><strong>Таблица знаков $\\Delta$:</strong> $\\Delta > 0$ — two distinct real roots; $\\Delta = 0$ — one repeated root; $\\Delta < 0$ — no real roots. И $ax^2 + bx + c > 0$ для всех $x$ только когда $a > 0$ <em>и</em> $\\Delta < 0$.</li><li><strong>Boundaries with a parameter:</strong> «два различных корня» — строгое неравенство; $\\Delta = 0$ — это один кратный корень, а не «один из двух». Сверяйся с формулировкой задачи.</li><li><strong>Extraneous roots:</strong> после возведения в квадрат проверяй каждый корень в исходном уравнении. Example: $\\sqrt{x - 1} = x - 3$ даёт $x^2 - 7x + 10 = 0$, то есть $x = 2$ или $x = 5$; но при $x = 2$ имеем $\\sqrt{1} = 1 \\ne -1$ — посторонний корень, ответ только $x = 5$.</li><li><strong>Знак в Vieta:</strong> $\\alpha + \\beta = -\\dfrac{b}{a}$; для $2x^2 - 7x + 4$ сумма корней $+\\dfrac{7}{2}$, а не $-\\dfrac{7}{2}$.</li></ul>",
+          "en": "<ul><li><strong>The sign table for $\\Delta = b^2 - 4ac$:</strong> $\\Delta > 0$ — two distinct real roots; $\\Delta = 0$ — one repeated root; $\\Delta < 0$ — no real roots. And remember the leading coefficient: $ax^2 + bx + c > 0$ for every $x$ if and only if $a > 0$ <em>and</em> $\\Delta < 0$.</li><li><strong>Boundaries in parameter answers:</strong> «two distinct roots» means a strict inequality; $\\Delta = 0$ gives exactly one root, not «one of two». Match the strict or non-strict sign to the wording of the question.</li><li><strong>Extraneous roots:</strong> after squaring (or multiplying by a denominator), check every candidate in the original equation. Example: $\\sqrt{x - 1} = x - 3$ leads to $x - 1 = x^2 - 6x + 9 \\implies x^2 - 7x + 10 = 0$, so $x = 2$ or $x = 5$. Check: at $x = 2$ the left side is $\\sqrt{1} = 1$ but the right side is $-1$ — extraneous; at $x = 5$, $\\sqrt{4} = 2 = 5 - 3$ — valid. The only root is $x = 5$.</li><li><strong>The Vieta sign:</strong> $\\alpha + \\beta = -\\dfrac{b}{a}$; for $2x^2 - 7x + 4$ the sum of the roots is $+\\dfrac{7}{2}$, not $-\\dfrac{7}{2}$.</li></ul>"
         }
       }
     ]
@@ -167,9 +182,9 @@
           "en": "4 Ready Templates for the Second Half"
         },
         "content": {
-          "ru": "<ol><li><strong>Оптимизация выручки (задача №30):</strong> составь $R(x) = (\\text{цена} + a x)(\\text{количество} - b x)$, раскрой скобки до $Ax^2 + Bx + C$ и бери вершину $x_0 = -\\frac{B}{2A}$. <strong>Это альтернативный метод</strong> — он удобен, когда скобки уже раскрыты. <strong>Главный метод</strong> (конспекты w4-math-2 и w4x-math-2): «НЕ раскрывай скобки — бери вершину из вершинной формы» (на практике вершина лежит посередине между корнями каждой скобки: $x_{\\max} = \\frac{x_1 + x_2}{2}$).</li><li><strong>Прогрессии:</strong> в арифметической $a_n = a_1 + (n-1)d$, сумма $S_n = \\frac{a_1+a_n}{2}\\cdot n$. В геометрической при $|q| < 1$ бесконечная сумма $S_\\infty = \\frac{b_1}{1-q}$.</li><li><strong>Комбинаторика:</strong> порядок важен (места, цифры, должности) $\\to P(n,r)$; порядок не важен (команда, комитет) $\\to C(n,r)$. «Хотя бы один» = Всего $-$ «Ни одного». В турнире на выбывание с $N$ игроками всегда ровно $N-1$ матчей!</li><li><strong>3D-векторы:</strong> $\\overrightarrow{AB} = B - A$; перпендикулярны $\\iff \\vec{a}\\cdot\\vec{b} = x_1x_2 + y_1y_2 + z_1z_2 = 0$; длина $|\\vec{a}| = \\sqrt{x^2+y^2+z^2}$.</li></ol><p><strong>Полный разбор</strong> правила нокаут-турниров и шаблона прогрессий — в конспектах Combinatorics / Progressions.</p>",
-          "mix": "<ol><li><strong>Revenue optimization:</strong> write $R(x) = (\\text{price} + ax)(\\text{qty} - bx)$, expand to $Ax^2+Bx+C$, find vertex $x_0 = -\\frac{B}{2A}$. Это <strong>альтернативный метод</strong> (alternative method — handy when the brackets are already expanded). <strong>Главный метод</strong>: «НЕ раскрывай скобки — бери вершину из вершинной формы» (конспекты w4-math-2 / w4x-math-2; вершина посередине между корнями: $x_{\\max} = \\frac{x_1 + x_2}{2}$).</li><li><strong>Progressions:</strong> AP $a_n = a_1+(n-1)d$, $S_n = \\frac{a_1+a_n}{2}n$; GP infinite sum ($|r|<1$) is $S_\\infty = \\frac{a}{1-r}$.</li><li><strong>Combinatorics:</strong> order matters $\\to P(n,r)$; order doesn't $\\to C(n,r)$. 'At least one' = Total $-$ 'None'. Knockout tournament with $N$ players always has $N-1$ matches!</li><li><strong>3D Vectors:</strong> $\\overrightarrow{AB} = B - A$; perpendicular $\\iff \\vec{a}\\cdot\\vec{b} = 0$; magnitude $|\\vec{a}| = \\sqrt{x^2+y^2+z^2}$.</li></ol><p><strong>Полный разбор</strong> правила нокаут-турниров и шаблона прогрессий — в конспектах Combinatorics / Progressions.</p>",
-          "en": "<ol><li><strong>Revenue optimization:</strong> write $R(x) = (\\text{price} + ax)(\\text{qty} - bx)$, expand to $Ax^2+Bx+C$, and take vertex $x_0 = -\\frac{B}{2A}$. <strong>This is the alternative method</strong> — useful when the brackets are already expanded. <strong>Main method</strong> (lessons w4-math-2 and w4x-math-2): \"don't expand the brackets — take the vertex from the vertex form\" (in practice the vertex sits midway between the roots: $x_{\\max} = \\frac{x_1 + x_2}{2}$).</li><li><strong>Progressions:</strong> AP $a_n = a_1+(n-1)d$, $S_n = \\frac{a_1+a_n}{2}n$; GP infinite sum ($|r|<1$) is $S_\\infty = \\frac{a}{1-r}$.</li><li><strong>Combinatorics:</strong> order matters $\\to P(n,r)$; order does not $\\to C(n,r)$. 'At least one' = Total $-$ 'None'. A knockout tournament with $N$ players always has $N-1$ matches!</li><li><strong>3D Vectors:</strong> $\\overrightarrow{AB} = B - A$; perpendicular $\\iff \\vec{a}\\cdot\\vec{b} = 0$; magnitude $|\\vec{a}| = \\sqrt{x^2+y^2+z^2}$.</li></ol><p><strong>Full breakdowns</strong> of the knockout-tournament rule and the progressions template live in the Combinatorics / Progressions notes.</p>"
+          "ru": "<ol><li><strong>Оптимизация выручки (задача №30):</strong> составь $R(x) = (\\text{цена} + a x)(\\text{количество} - b x)$, раскрой скобки до $Ax^2 + Bx + C$ и бери вершину $x_0 = -\\frac{B}{2A}$. <strong>Это альтернативный метод</strong> — он удобен, когда скобки уже раскрыты. <strong>Главный метод</strong> (конспекты w4-math-2 и w4x-math-2): «НЕ раскрывай скобки — бери вершину из вершинной формы» (на практике вершина лежит посередине между корнями каждой скобки: $x_{\\max} = \\frac{x_1 + x_2}{2}$).</li><li><strong>Прогрессии:</strong> в арифметической $a_n = a_1 + (n-1)d$, сумма $S_n = \\frac{a_1+a_n}{2}\\cdot n$. В геометрической при $|r| < 1$ бесконечная сумма $S_\\infty = \\frac{b_1}{1-r}$.</li><li><strong>Комбинаторика:</strong> порядок важен (места, цифры, должности) $\\to P(n,r)$; порядок не важен (команда, комитет) $\\to C(n,r)$. «Хотя бы один» = Всего $-$ «Ни одного». В турнире на выбывание с $N$ игроками всегда ровно $N-1$ матчей!</li><li><strong>3D-векторы:</strong> $\\overrightarrow{AB} = B - A$; перпендикулярны $\\iff \\vec{a}\\cdot\\vec{b} = x_1x_2 + y_1y_2 + z_1z_2 = 0$; длина $|\\vec{a}| = \\sqrt{x^2+y^2+z^2}$.</li></ol><p><strong>Полный разбор</strong> правила нокаут-турниров и шаблона прогрессий — в конспектах Combinatorics (w4-math-1, w4x-math-1) и Progressions (w2-math-1, w2x-math-2); <strong>мини-выводы восьми приёмов</strong> (телескоп, гармоническое среднее, возрастная сумма, НОК, двое выбывших, AM-GM, максимум наименьшего, загон у стены) — в конспекте w4-math-2, блок 3.</p>",
+          "mix": "<ol><li><strong>Revenue optimization:</strong> write $R(x) = (\\text{price} + ax)(\\text{qty} - bx)$, expand to $Ax^2+Bx+C$, find vertex $x_0 = -\\frac{B}{2A}$. Это <strong>альтернативный метод</strong> (alternative method — handy when the brackets are already expanded). <strong>Главный метод</strong>: «НЕ раскрывай скобки — бери вершину из вершинной формы» (конспекты w4-math-2 / w4x-math-2; вершина посередине между корнями: $x_{\\max} = \\frac{x_1 + x_2}{2}$).</li><li><strong>Progressions:</strong> AP $a_n = a_1+(n-1)d$, $S_n = \\frac{a_1+a_n}{2}n$; GP infinite sum ($|r|<1$) is $S_\\infty = \\frac{b_1}{1-r}$.</li><li><strong>Combinatorics:</strong> order matters $\\to P(n,r)$; order doesn't $\\to C(n,r)$. 'At least one' = Total $-$ 'None'. Knockout tournament with $N$ players always has $N-1$ matches!</li><li><strong>3D Vectors:</strong> $\\overrightarrow{AB} = B - A$; perpendicular $\\iff \\vec{a}\\cdot\\vec{b} = 0$; magnitude $|\\vec{a}| = \\sqrt{x^2+y^2+z^2}$.</li></ol><p><strong>Полный разбор</strong> правила нокаут-турниров и шаблона прогрессий — в конспектах Combinatorics (w4-math-1, w4x-math-1) и Progressions (w2-math-1, w2x-math-2); <strong>мини-выводы восьми приёмов</strong> — в конспекте w4-math-2 (блок 3).</p>",
+          "en": "<ol><li><strong>Revenue optimization:</strong> write $R(x) = (\\text{price} + ax)(\\text{qty} - bx)$, expand to $Ax^2+Bx+C$, and take vertex $x_0 = -\\frac{B}{2A}$. <strong>This is the alternative method</strong> — useful when the brackets are already expanded. <strong>Main method</strong> (lessons w4-math-2 and w4x-math-2): \"don't expand the brackets — take the vertex from the vertex form\" (in practice the vertex sits midway between the roots: $x_{\\max} = \\frac{x_1 + x_2}{2}$).</li><li><strong>Progressions:</strong> AP $a_n = a_1+(n-1)d$, $S_n = \\frac{a_1+a_n}{2}n$; GP infinite sum ($|r|<1$) is $S_\\infty = \\frac{b_1}{1-r}$.</li><li><strong>Combinatorics:</strong> order matters $\\to P(n,r)$; order does not $\\to C(n,r)$. 'At least one' = Total $-$ 'None'. A knockout tournament with $N$ players always has $N-1$ matches!</li><li><strong>3D Vectors:</strong> $\\overrightarrow{AB} = B - A$; perpendicular $\\iff \\vec{a}\\cdot\\vec{b} = 0$; magnitude $|\\vec{a}| = \\sqrt{x^2+y^2+z^2}$.</li></ol><p><strong>Full breakdowns</strong> of the knockout-tournament rule and the progressions template live in the Combinatorics notes (w4-math-1, w4x-math-1) and the Progressions notes (w2-math-1, w2x-math-2); <strong>the eight mini-derivations</strong> (telescoping, harmonic mean, age sums, LCM remainders, two drop-outs, AM-GM, the largest possible minimum, the wall enclosure) live in lesson w4-math-2, block 3.</p>"
         }
       }
     ]
@@ -685,15 +700,15 @@
       },
       "distractors": {
         "ru": [
-          "B — ошибка в $a_1$: взяли $17 - 2d$ вместо $17 - 3d$.",
+          "B — ошибка в $a_{12}$: взяли $a_1 + 12d = 53$ вместо $a_1 + 11d = 49$, поэтому $S_{12} = \\frac{5+53}{2} \\cdot 12 = 348$ вместо $324$.",
           "C — умножили на $12$ неправильно ($26 \\cdot 12$)."
         ],
         "mix": [
-          "B — used $a_1 = 17 - 2d$.",
-          "C — arithmetic error."
+          "B — ошибка в $a_{12}$: взяли $a_1 + 12d = 53$ вместо $a_1 + 11d = 49$ → $348$ вместо $324$.",
+          "C — арифметическая ошибка ($26 \\cdot 12$)."
         ],
         "en": [
-          "B — used $a_1 = 17 - 2d$.",
+          "B — used $a_1 + 12d = 53$ instead of $a_1 + 11d = 49$, giving $348$ instead of $324$.",
           "C — arithmetic slip."
         ]
       }
@@ -736,13 +751,13 @@
     "correctIndex": 4,
     "explanation": {
       "correct": {
-        "ru": "E — из $S_\\infty = \\frac{18}{1-q} = 27 \\implies 1-q = \\frac{18}{27} = \\frac{2}{3} \\implies q = \\frac{1}{3}$. Тогда $b_4 = 18 \\cdot \\left(\\frac{1}{3}\\right)^3 = \\frac{18}{27} = \\frac{2}{3}$.",
+        "ru": "E — из $S_\\infty = \\frac{18}{1-r} = 27 \\implies 1-r = \\frac{18}{27} = \\frac{2}{3} \\implies r = \\frac{1}{3}$. Тогда $b_4 = 18 \\cdot \\left(\\frac{1}{3}\\right)^3 = \\frac{18}{27} = \\frac{2}{3}$.",
         "mix": "E — $27 = \\frac{18}{1-r} \\implies 1-r = \\frac{2}{3} \\implies r = \\frac{1}{3}$. Then $b_4 = 18 \\cdot (\\frac{1}{3})^3 = \\frac{2}{3}$.",
         "en": "E — $27 = \\frac{18}{1-r} \\implies r = \\frac{1}{3}$. Hence $b_4 = 18 \\cdot (\\frac{1}{3})^3 = \\frac{18}{27} = \\frac{2}{3}$."
       },
       "distractors": {
         "ru": [
-          "B — это значение знаменателя $q$.",
+          "B — это значение знаменателя $r$.",
           "C — это $b_3 = 18 \\cdot (1/3)^2$ (ошибка на 1 шаг!)."
         ],
         "mix": [
@@ -752,63 +767,6 @@
         "en": [
           "B — that is the common ratio $r$.",
           "C — that is $b_3$."
-        ]
-      }
-    }
-  },
-  {
-    "id": "gml-q-11",
-    "subject": "Math",
-    "topic": "Progressions",
-    "difficulty": "medium",
-    "isMock": false,
-    "question": {
-      "ru": "Сумма первых $n$ членов последовательности задана формулой $S_n = 3n^2 + 2n$. Найдите пятый член $a_5$.",
-      "mix": "The sum of the first $n$ terms of a sequence is $S_n = 3n^2 + 2n$. Find the 5th term $a_5$.",
-      "en": "The sum of the first $n$ terms of a sequence is $S_n = 3n^2 + 2n$. Find the 5th term $a_5$."
-    },
-    "options": {
-      "ru": [
-        "A) $29$",
-        "B) $85$",
-        "C) $31$",
-        "D) $27$",
-        "E) $56$"
-      ],
-      "mix": [
-        "A) $29$",
-        "B) $85$",
-        "C) $31$",
-        "D) $27$",
-        "E) $56$"
-      ],
-      "en": [
-        "A) $29$",
-        "B) $85$",
-        "C) $31$",
-        "D) $27$",
-        "E) $56$"
-      ]
-    },
-    "correctIndex": 0,
-    "explanation": {
-      "correct": {
-        "ru": "A — лайфхак: $a_5 = S_5 - S_4$. Считаем: $S_5 = 3(25) + 10 = 85$, $S_4 = 3(16) + 8 = 56$. Значит $a_5 = 85 - 56 = 29$.",
-        "mix": "A — $a_5 = S_5 - S_4 = 85 - 56 = 29$.",
-        "en": "A — use $a_5 = S_5 - S_4 = (75 + 10) - (48 + 8) = 85 - 56 = 29$."
-      },
-      "distractors": {
-        "ru": [
-          "B — это вся сумма $S_5$, а нужен только 5-й член.",
-          "E — это сумма $S_4$."
-        ],
-        "mix": [
-          "B — that is $S_5$.",
-          "E — that is $S_4$."
-        ],
-        "en": [
-          "B — that is $S_5$.",
-          "E — that is $S_4$."
         ]
       }
     }
@@ -920,63 +878,6 @@
         "en": [
           "A — forgot $+1$ for inclusive endpoints.",
           "D — counted from $1$ to $100$."
-        ]
-      }
-    }
-  },
-  {
-    "id": "gml-q-14",
-    "subject": "Math",
-    "topic": "Logs & Powers",
-    "difficulty": "medium",
-    "isMock": false,
-    "question": {
-      "ru": "Решите уравнение $\\log_2(x - 1) + \\log_2(x + 1) = 3$.",
-      "mix": "Solve the equation $\\log_2(x - 1) + \\log_2(x + 1) = 3$.",
-      "en": "Solve the equation $\\log_2(x - 1) + \\log_2(x + 1) = 3$."
-    },
-    "options": {
-      "ru": [
-        "A) $x = 5$",
-        "B) $x = \\pm 3$",
-        "C) $x = \\sqrt{7}$",
-        "D) $x = 3$ только",
-        "E) $x = 4$"
-      ],
-      "mix": [
-        "A) $x = 5$",
-        "B) $x = \\pm 3$",
-        "C) $x = \\sqrt{7}$",
-        "D) $x = 3$ only",
-        "E) $x = 4$"
-      ],
-      "en": [
-        "A) $x = 5$",
-        "B) $x = \\pm 3$",
-        "C) $x = \\sqrt{7}$",
-        "D) $x = 3$ only",
-        "E) $x = 4$"
-      ]
-    },
-    "correctIndex": 3,
-    "explanation": {
-      "correct": {
-        "ru": "D — ОДЗ: $x - 1 > 0 \\implies x > 1$. Сворачиваем: $\\log_2(x^2 - 1) = 3 \\implies x^2 - 1 = 2^3 = 8 \\implies x^2 = 9 \\implies x = \\pm 3$. По ОДЗ остаётся только $x = 3$.",
-        "mix": "D — domain $x > 1$. Combine: $x^2 - 1 = 8 \\implies x^2 = 9 \\implies x = 3$ (reject $-3$).",
-        "en": "D — domain requires $x > 1$. Combining logs: $x^2 - 1 = 2^3 = 8 \\implies x = \\pm 3$, so only $x = 3$ is valid."
-      },
-      "distractors": {
-        "ru": [
-          "B — забыли проверить ОДЗ ($x=-3$ даёт логарифм отрицательного числа!).",
-          "C — сделали $x^2+1=8$ вместо $x^2-1=8$."
-        ],
-        "mix": [
-          "B — forgot domain check ($x=-3$ is invalid).",
-          "C — sign error."
-        ],
-        "en": [
-          "B — forgot to reject $x=-3$ outside the domain.",
-          "C — sign error."
         ]
       }
     }
@@ -1138,16 +1039,16 @@
       },
       "distractors": {
         "ru": [
-          "A — перепутали $\\log_9 27$ с $1$ вместо $3/2$.",
-          "C — перевернули дробь: $2/3 + 2/5$? Нет, ошибка в одном из слагаемых."
+          "A — оба логарифма упростили неверно: $\\log_9 27$ взят за $1$, а $\\log_4 32$ за $2$ ($\\log_4 16$): $1 + 2 = 3$.",
+          "C — второй член взяли за $2$ ($\\log_4(16)$ вместо $\\log_4(32)$): $3/2 + 2 = 7/2$."
         ],
         "mix": [
-          "A — miscalculated $\\log_9 27$.",
-          "C — slip in one fraction."
+          "A — $\\log_9 27$ взят за $1$, а $\\log_4 32$ за $2$ ($\\log_4 16$): $1 + 2 = 3$.",
+          "C — второй член взяли за $2$ ($\\log_4 16$ вместо $\\log_4 32$): $3/2 + 2 = 7/2$."
         ],
         "en": [
-          "A — miscalculated $\\log_9 27$.",
-          "C — slip in one of the logs."
+          "A — both logs simplified wrongly: $\\log_9 27$ taken as $1$ and $\\log_4 32$ as $2$ ($\\log_4 16$): $1 + 2 = 3$.",
+          "C — the second term taken as $\\log_4(16) = 2$ instead of $\\log_4(32) = 5/2$, giving $3/2 + 2 = 7/2$."
         ]
       }
     }
@@ -1189,22 +1090,25 @@
     "correctIndex": 2,
     "explanation": {
       "correct": {
-        "ru": "C — лайфхак «Хотя бы один = Всего − Ни одного»: всего команд $A(10, 4) = \\frac{10\\cdot 9\\cdot 8\\cdot 7}{24} = 210$. Команд без юношей (только из 6 девушек): $A(6, 4) = A(6, 2) = 15$. Итого $210 - 15 = 195$.",
-        "mix": "C — Total $A(10,4)=210$ minus no-boys $A(6,4)=15 \\implies 195$.",
-        "en": "C — 'At least one' = Total $-$ 'None': $A(10,4) - A(6,4) = 210 - 15 = 195$."
+        "ru": "C — лайфхак «Хотя бы один = Всего − Ни одного»: всего команд $C(10, 4) = \\frac{10\\cdot 9\\cdot 8\\cdot 7}{4!} = 210$. Команд без юношей (только из 6 девушек): $C(6, 4) = 15$. Итого $210 - 15 = 195$.",
+        "mix": "C — лайфхак «at least one = total − none»: всего команд $C(10,4) = 210$, команд без юношей $C(6,4) = 15$ → $210 - 15 = 195$.",
+        "en": "C — 'At least one' = Total $-$ 'None': $C(10,4) - C(6,4) = 210 - 15 = 195$."
       },
       "distractors": {
         "ru": [
-          "B — это все команды без ограничения.",
-          "A — ошибка при вычислении $A(6,4)$."
+          "B — это все команды без ограничения: $C(10,4) = 210$.",
+          "D — вычли $C(6,3) = 20$ вместо $C(6,4) = 15$: $210 - 20 = 190$.",
+          "A — путают $C$ и $P$: в «ни одного юноши» нужно $C(6,4) = 15$ (сочетания), а не размещения — $P(6,4) = 360$, да и $P(6,2) = 30$; вариант $180 = 210 - 30$ — вычли $30$ вместо $15$."
         ],
         "mix": [
-          "B — total unrestricted teams.",
-          "A — error in $A(6,4)$."
+          "B — все команды без ограничения: $C(10,4) = 210$.",
+          "D — вычли $C(6,3) = 20$ вместо $C(6,4) = 15$: $210 - 20 = 190$.",
+          "A — путают $P$ и $C$: «ни одного юноши» — это $C(6,4) = 15$, а не размещения ($P(6,2) = 30$); $180 = 210 - 30$."
         ],
         "en": [
-          "B — total teams with no restriction.",
-          "A — error computing $A(6,4)$."
+          "B — all teams with no restriction: $C(10,4) = 210$.",
+          "D — subtracted $C(6,3) = 20$ instead of $C(6,4) = 15$: $210 - 20 = 190$.",
+          "A — mixes up $C$ and $P$: the 'no boys' count is $C(6,4) = 15$ (combinations), not an arrangement count ($P(6,4) = 360$, $P(6,2) = 30$); $180 = 210 - 30$ subtracts $30$ instead of $15$."
         ]
       }
     }
@@ -1247,7 +1151,7 @@
     "explanation": {
       "correct": {
         "ru": "D — метод «склейки»: склеиваем Алию и Дану в один блок. Теперь у нас $5$ объектов $\\to 5! = 120$ перестановок. Внутри блока девочки могут поменяться местами ($2!$ способа). Итого $120 \\times 2 = 240$.",
-        "mix": "D — glue Aliya & Dana into 1 block: $5! \\times 2! = 120 \\times 2 = 240$.",
+        "mix": "D — метод «склейки» (glue method): склеиваем Алию и Дану в 1 блок → $5! = 120$ перестановок блоков, внутри блока $2!$ → итого $120 \\times 2 = 240$.",
         "en": "D — treat Aliya and Dana as a single block: $5!$ arrangements of the 5 units $\\times 2!$ internal orders $= 120 \\times 2 = 240$."
       },
       "distractors": {
@@ -1256,8 +1160,8 @@
           "C — это $6!$ без ограничений."
         ],
         "mix": [
-          "B — forgot $\\times 2!$.",
-          "C — that is $6!$."
+          "B — забыли умножить на $2!$ (внутренние перестановки блока).",
+          "C — это $6!$ без ограничений."
         ],
         "en": [
           "B — forgot the $2!$ factor.",
@@ -1304,7 +1208,7 @@
     "explanation": {
       "correct": {
         "ru": "E — лайфхак за 2 секунды: в каждом матче выбывает ровно $1$ человек. Чтобы остался $1$ чемпион, должны выбыть $64 - 1 = 63$ игрока, значит сыграно ровно $63$ матча!",
-        "mix": "E — each match eliminates 1 player; to leave 1 champion, $64 - 1 = 63$ matches are needed.",
+        "mix": "E — лайфхак: каждый матч выбывает ровно $1$ игрок (each match eliminates 1 player); чтобы остался $1$ чемпион, должны выбыть $64 - 1 = 63$ игрока → ровно $63$ матча.",
         "en": "E — every match eliminates exactly 1 player. Leaving 1 winner requires eliminating $64 - 1 = 63$ players, so $63$ matches."
       },
       "distractors": {
@@ -1313,8 +1217,8 @@
           "C — это число матчей только в первом раунде."
         ],
         "mix": [
-          "B — the winner never loses.",
-          "C — first round only."
+          "B — чемпион не проигрывает ни одного матча.",
+          "C — это матчи только первого раунда ($64 : 2 = 32$)."
         ],
         "en": [
           "B — the champion never loses.",

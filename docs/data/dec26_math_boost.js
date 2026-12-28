@@ -199,11 +199,11 @@
         mix: "Пробник Dec26: Log Inequalities (base < 1) & Modulus Equations",
         en: "Dec26 Mock Focus: Log Inequalities (Base < 1) & Modulus Equations"
       },
-      readTime: "6 мин",
+      readTime: "8 мин",
       summary: {
-        ru: "Две самые дорогие ловушки №15, №22 и №23 пробника: забытое ОДЗ в логарифмах с основанием 1/2 и проверка знака правой части в модулях.",
-        mix: "Ловушки №15, №22 и №23 пробника: ОДЗ + разворот знака при основании < 1 и модули в степенях.",
-        en: "Avoiding the two costliest errors in #15, #22, and #23: domain restrictions in base < 1 log inequalities and extraneous roots in modulus equations."
+        ru: "Две самые дорогие ловушки №15, №22 и №23 пробника: забытое ОДЗ в логарифмах с основанием 1/2 и проверка знака правой части в модулях. Плюс замена $t = 2^x$ (ответ записываем для $x$!) и смена основания $\\log_4 x = \\frac{1}{2}\\log_2 x$.",
+        mix: "Ловушки №15, №22 и №23 пробника: ОДЗ + разворот знака при основании < 1 и модули в степенях; замена $t = 2^x$ и смена основания $\\log_4 x = \\frac{1}{2}\\log_2 x$.",
+        en: "Avoiding the two costliest errors in #15, #22, and #23: domain restrictions in base < 1 log inequalities and extraneous roots in modulus equations — plus the substitution $t = 2^x$ (the answer is written for $x$!) and the base change $\\log_4 x = \\frac{1}{2}\\log_2 x$."
       },
       sections: [
         {
@@ -248,6 +248,22 @@
                 "<p><strong>Квадратное с модулем:</strong> в $|x^2 - 5x + 4| = 4$ ветка $-4$ даёт $x^2 - 5x + 8 = 0$ ($\\Delta < 0$, корней нет).</p>",
             en: "<p><strong>Exponential with modulus:</strong> $9^{|x-1|} = 3^{x+2} \\implies 2|x-1| = x+2$. Always require $x+2 \\ge 0$ and substitute roots back to verify.</p>" +
                 "<p><strong>Quadratic with modulus:</strong> in $|x^2 - 5x + 4| = 4$, the $-4$ branch yields $x^2 - 5x + 8 = 0$ ($\\Delta < 0$, no real roots).</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "3. Замена $t = 2^x$ и смена основания логарифма",
+            mix: "3. Замена $t = 2^x$ и смена основания $\\log_4 x = \\frac{1}{2}\\log_2 x$",
+            en: "3. The Substitution $t = 2^x$ and the Base Change $\\log_4 x = \\frac{1}{2}\\log_2 x$"
+          },
+          content: {
+            ru: "<p><strong>Замена $t = 2^x$:</strong> решите неравенство $4^x - 5 \\cdot 2^x + 4 \\le 0$. Заметьте: $4^x = (2^x)^2$. Пусть $t = 2^x$, причём всегда $t > 0$: $t^2 - 5t + 4 \\le 0 \\implies (t-1)(t-4) \\le 0 \\implies 1 \\le t \\le 4$. <strong>Ответ записываем для $x$, а не для $t$!</strong> Возвращаемся: $1 \\le 2^x \\le 4$ — это $2^0 \\le 2^x \\le 2^2$, а так как основание $2 > 1$, знак сохраняется: $0 \\le x \\le 2$. Ловушка: ответить «$1 \\le x \\le 4$» — это интервал для $t$, а не для $x$.</p>" +
+                "<p><strong>Смена основания:</strong> найдите $x$, если $\\log_2 x + \\log_4 x = 9$. Превращаем $\\log_4 x$ к основанию $2$: $\\log_4 x = \\log_{2^2} x = \\frac{1}{2}\\log_2 x$. Тогда $\\log_2 x + \\frac{1}{2}\\log_2 x = \\frac{3}{2}\\log_2 x = 9 \\implies \\log_2 x = 6 \\implies x = 2^6 = 64$.</p>",
+            mix: "<p><strong>Замена $t = 2^x$:</strong> $4^x - 5 \\cdot 2^x + 4 \\le 0$, где $4^x = (2^x)^2$. При $t = 2^x > 0$: $t^2 - 5t + 4 \\le 0 \\implies 1 \\le t \\le 4$. <strong>Ответ — для $x$!</strong> $2^0 \\le 2^x \\le 2^2 \\Rightarrow 0 \\le x \\le 2$ (ответ «$1 \\le x \\le 4$» — интервал для $t$, ловушка!).</p>" +
+                "<p><strong>Смена основания:</strong> $\\log_2 x + \\log_4 x = 9$, где $\\log_4 x = \\frac{1}{2}\\log_2 x$ $\\Rightarrow \\frac{3}{2}\\log_2 x = 9 \\Rightarrow \\log_2 x = 6 \\Rightarrow x = 64$.</p>",
+            en: "<p><strong>The substitution $t = 2^x$:</strong> solve $4^x - 5 \\cdot 2^x + 4 \\le 0$, noting that $4^x = (2^x)^2$. Let $t = 2^x$ (always $t > 0$): $t^2 - 5t + 4 \\le 0 \\implies (t-1)(t-4) \\le 0 \\implies 1 \\le t \\le 4$. <strong>The answer is written for $x$, not for $t$!</strong> Return to $x$: $1 \\le 2^x \\le 4$ means $2^0 \\le 2^x \\le 2^2$, and since the base $2 > 1$ keeps the sign, $0 \\le x \\le 2$. Trap: answering «$1 \\le x \\le 4$» — that is the interval for $t$, not for $x$.</p>" +
+                "<p><strong>The base change:</strong> find $x$ if $\\log_2 x + \\log_4 x = 9$. Rewrite $\\log_4 x$ in base $2$: $\\log_4 x = \\log_{2^2} x = \\frac{1}{2}\\log_2 x$. Then $\\log_2 x + \\frac{1}{2}\\log_2 x = \\frac{3}{2}\\log_2 x = 9 \\implies \\log_2 x = 6 \\implies x = 2^6 = 64$.</p>"
           }
         }
       ]

@@ -166,6 +166,18 @@ function flat(v) {
   return [String(v)];
 }
 
+/* Deeper than flat(): recurses through every object and array until leaf
+   strings, so record-of-arrays ({ ru: [...], mix: [...] }) and nested
+   { correct, distractors } shapes are all reached. */
+function deepStrings(v) {
+  if (v == null) return [];
+  if (Array.isArray(v)) return v.reduce((a, x) => a.concat(deepStrings(x)), []);
+  if (typeof v === 'object') {
+    return Object.keys(v).reduce((a, k) => a.concat(deepStrings(v[k])), []);
+  }
+  return [String(v)];
+}
+
 console.log('\n════════ 1. UNIT — DATA INTEGRITY ════════\n');
 group('unit: data');
 
@@ -291,6 +303,112 @@ test('no raw $ leaks into rendered text', () => {
     UI.closeModal();
   });
   assert(leaks.length === 0, leaks.slice(0, 5).join(', '));
+});
+
+/* ---------- the Axis-B hardening pack: four data contracts ---------- */
+
+test('the correct letter is never listed among the wrong options', () => {
+  // A trap entry may enumerate its own letters («A, C, D — …», «B — …»,
+  // «B) …»), but never the question's CORRECT letter, and never a sentence
+  // calling an option «верный вариант» / «the correct answer» from inside
+  // the traps block — the green explanation already says that.
+  const CORRECT_PHRASE = /(верный вариант|правильный ответ|the correct answer|the right answer|is the intended answer|is the best weakener)/i;
+  const bad = [];
+  D.questions.forEach(x => {
+    const correct = LETTERS[x.correctIndex];
+    deepStrings(x.explanation.distractors || []).forEach(d => {
+      const s = String(d);
+      const m = s.match(/^\s*([A-E]\b(?:\s*(?:,|;|\+|and|и)\s*[A-E]\b)*)/);
+      const lead = m ? (m[1].match(/[A-E]/g) || []) : [];
+      if (lead.indexOf(correct) !== -1) {
+        bad.push(x.id + ': «' + correct + '» sits among the traps [' + lead.join(', ') + '] — «' + s.slice(0, 55) + '»');
+      } else if (CORRECT_PHRASE.test(s)) {
+        bad.push(x.id + ': a «верный вариант» sentence inside the traps — «' + s.slice(0, 55) + '»');
+      }
+    });
+  });
+  assert(bad.length === 0, bad.slice(0, 6).join(' | '));
+  console.log('      (' + D.questions.length + ' questions, every trap list checked in all languages)');
+});
+
+test('no raw markdown in rendered strings', () => {
+  // ** bold, ` backticks, a literal backslash-n and loose LaTeX commands are
+  // all authoring artefacts: inside $…$ they are KaTeX, outside they leak.
+  const bad = [];
+  const clip = s => String(s).slice(0, 55);
+  const scan = v => deepStrings(v).forEach(s => {
+    const outside = String(s)
+      .replace(/\$\$[\s\S]*?\$\$/g, ' ')
+      .replace(/\$[^$]*\$/g, ' ');
+    if (/\*\*/.test(outside)) bad.push('** in «' + clip(s) + '»');
+    if (/`/.test(outside)) bad.push('backtick in «' + clip(s) + '»');
+    if (/\\n/.test(outside)) bad.push('literal \\n in «' + clip(s) + '»');
+    if (/\\(?:neq|text|d?frac|cdot|times|pm|sqrt|log|infty|ne|ge|le|Rightarrow|leftarrow|implies|mathrm|mathbb|left|right)\b/.test(outside)) {
+      bad.push('LaTeX outside $…$ in «' + clip(s) + '»');
+    }
+  });
+  D.questions.forEach(x => scan([x.question, x.options,
+    x.explanation && x.explanation.correct, x.explanation && x.explanation.distractors]));
+  D.lessons.forEach(l => scan([l.title, l.summary,
+    (l.sections || []).map(sec => [sec.title, sec.content])]));
+  D.openQuestions.forEach(o => scan([o.prompt, o.modelAnswer]));
+  D.roadmap.forEach(wk => scan([wk.title, wk.subtitle, wk.focus,
+    (wk.days || []).map(d => [d.label, d.task])]));
+  assert(bad.length === 0, bad.slice(0, 5).join(' | '));
+});
+
+test('every lesson carries readTime', () => {
+  // The card badge must show the author's number, never the length-based
+  // stub — a lesson without readTime silently falls back to the estimate.
+  const bad = D.lessons
+    .filter(l => !l.readTime || !String(l.readTime).trim())
+    .map(l => l.id);
+  eq(bad.join(', '), '', 'lessons without readTime');
+  console.log('      (' + D.lessons.length + ' lessons checked)');
+});
+
+test('annotation example count matches body', () => {
+  // Where a lesson title/summary announces N примеров/ловушек (digit or
+  // word), the body must carry at least N numbered blocks of that family.
+  const WORD_NUM = {
+    one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
+    один: 1, одна: 1, два: 2, две: 2, три: 3, четыре: 4, пять: 5, шесть: 6, семь: 7, восемь: 8, девять: 9, десять: 10
+  };
+  const PROMISE = /\b(\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|один|одна|два|две|три|четыре|пять|шесть|семь|восемь|девять|десять)\s+(?:[^\s]{1,16}\s+){0,2}?(пример\w*|example\w*|ловушк\w*|trap\w*)/gi;
+  const EX_HEAD = /(?:Пример|Example|Приём)\s+(\d+)/gi;
+  const TRAP_HEAD = /(?:Ловушка|Trap)\s+(\d+)/gi;
+  const bad = [];
+  let checked = 0;
+  D.lessons.forEach(l => {
+    const promise = { ex: 0, trap: 0 };
+    deepStrings([l.title, l.summary]).forEach(s => {
+      PROMISE.lastIndex = 0;
+      let m;
+      while ((m = PROMISE.exec(s))) {
+        const n = /^\d/.test(m[1]) ? parseInt(m[1], 10) : WORD_NUM[m[1].toLowerCase()];
+        if (n == null) continue;
+        const fam = /^(?:пример|example)/i.test(m[2]) ? 'ex' : 'trap';
+        if (n > promise[fam]) promise[fam] = n;
+      }
+    });
+    const blob = deepStrings([l.title, l.summary]
+      .concat((l.sections || []).map(sec => [sec.title, sec.content]))).join(' ');
+    ['ex', 'trap'].forEach(fam => {
+      const n = promise[fam];
+      if (!n) return;
+      const heads = (fam === 'ex' ? blob.match(EX_HEAD) : blob.match(TRAP_HEAD)) || [];
+      const uniq = {};
+      heads.forEach(h => { uniq[h.replace(/\D+/g, '')] = 1; });
+      const count = Object.keys(uniq).length;
+      // A body that never numbers its blocks (bullet lists, «(№8)» markers)
+      // gives the check nothing to count — skip rather than false-fail.
+      if (!count) return;
+      checked++;
+      if (count < n) bad.push(l.id + ': announces ' + n + ' ' + fam + ', body has ' + count);
+    });
+  });
+  assert(bad.length === 0, bad.join(' | '));
+  console.log('      (' + checked + ' announcement promises verified against numbered blocks)');
 });
 
 console.log('\n════════ 1b. UNIT — RESOURCES DATA ════════\n');
@@ -1113,13 +1231,21 @@ test('the error-bank button stays visible after a wrong answer; the toast clears
   eq(man.textContent.trim(), I.t('tr.q.inBank'), 'bank button label after a wrong answer');
   assert(byId('toast-root').children.length > 0, 'no toast after the wrong answer');
 
-  // Advance: the previous question's toast must not stack onto Q2.
+  // Advance: the previous question's toast must not stack onto the next one.
   click(byId('btn-next'));
   eq(byId('toast-root').children.length, 0, 'toast survived into the next question');
 
-  // Q2 — correct: the button is the manual add; clicking flips its label.
-  const q2 = T.practiceState().queue[1];
-  click(q('[data-opt="' + q2.correctIndex + '"]'));
+  // A later question that is OUTSIDE the bank, answered correctly: the button
+  // is then the manual add; clicking it flips the label and keeps it visible.
+  const st = T.practiceState();
+  let target = -1;
+  for (let i = 1; i < st.queue.length; i++) {
+    if (!S.inErrorBank(st.queue[i].id)) { target = i; break; }
+  }
+  assert(target > 0, 'no off-bank question left in the queue');
+  while (T.practiceState().index < target) click(byId('btn-next'));
+  const qt = st.queue[target];
+  click(q('[data-opt="' + qt.correctIndex + '"]'));
   click(byId('btn-check'));
   man = byId('btn-manual-error');
   eq(man.textContent.trim(), I.t('tr.q.toBank'), 'bank button label after a correct answer');

@@ -184,7 +184,7 @@
         mix: "Пробник Dec26: Point of Disagreement, Strengthen и Certain Conclusion",
         en: "Dec26 Mock Focus: Point of Disagreement, Strengthen & Making Conclusions Certain"
       },
-      readTime: "6 мин",
+      readTime: "8 мин",
       summary: {
         ru: "Разбор 3 ключевых форматов из блока аргументации пробника (№14–16, №19): как отделить факт, с которым согласны оба, от точки спора и какое звено делает вывод 100% неизбежным.",
         mix: "Разбор форматов №14–16 и №19: Point of Disagreement в диалоге, Strengthen и условие, делающее вывод certain.",
@@ -199,13 +199,19 @@
             en: "1. Point of Disagreement Between Two Speakers (#16)"
           },
           content: {
-            ru: "<p>В диалоге двух людей (как Айша и Жусип в №16) правильный ответ — это утверждение, с которым <strong>один спикер согласен (ДА), а другой не согласен (НЕТ)</strong>.</p>" +
-                "<p><strong>Тест на отсев:</strong></p>" +
-                "<ul><li>Если оба согласны с фактом (например, «были кражи» или «семьи любят парк») — это <strong>не</strong> предмет спора.</li>" +
-                "<li>Если второй спикер вообще не высказывался о конкретной детали — это тоже не точка спора.</li></ul>",
-            mix: "<p>В диалоге (№16) точка спора — это утверждение, где позиция первого = <strong>YES</strong>, а второго = <strong>NO</strong> (или наоборот).</p>" +
-                "<p><strong>Отсеивай сразу:</strong> факты, с которыми <em>оба согласны</em>, и темы, о которых один из спикеров вообще молчал.</p>",
-            en: "<p>In a two-speaker dialogue (#16), the Point of Disagreement is a claim where one speaker clearly says <strong>YES</strong> and the other says <strong>NO</strong>.</p>" +
+            ru: "<p>В диалоге двух людей правильный ответ — это утверждение, с которым <strong>один спикер согласен (ДА), а другой не согласен (НЕТ)</strong>.</p>" +
+                "<p><strong>Полный разбор (Алина и Дамир — задача из банка тренажёра):</strong><br><em>Алина:</em> «Автоматические камеры скорости снизили число аварий на главной трассе на 35%. Поэтому город должен установить их на каждом перекрёстке».<br><em>Дамир:</em> «Камеры действительно помогли на трассе, но на жилых улицах они заставляют водителей тормозить перед камерой и резко разгоняться после. Вместо камер там нужны лежачие полицейские».</p>" +
+                "<p><strong>Пошаговый отсев:</strong></p>" +
+                "<ul><li>A) «Снизили ли камеры аварийность на трассе» — оба <strong>согласны</strong> (35%) → не предмет спора.</li>" +
+                "<li>B) «Является ли превышение скорости проблемой города» — никто из них этого не обсуждает → не точка спора.</li>" +
+                "<li>C) «Стоит ли устанавливать камеры на каждом перекрёстке» — Алина: <strong>ДА</strong>; Дамир: <strong>НЕТ</strong> (на жилых улицах — лежачие полицейские) → <strong>точка спора ✓</strong>.</li>" +
+                "<li>D) «Могут ли лежачие полицейские повредить подвеску» — Дамир об этом не говорил → молчит.</li></ul>" +
+                "<p><strong>Тест на отсев:</strong> если оба согласны с фактом или один спикер вообще не высказывался о детали — это не точка спора.</p>",
+            mix: "<p>В диалоге точка спора (Point of Disagreement) — утверждение, где позиция первого = <strong>YES</strong>, а второго = <strong>NO</strong> (или наоборот).</p>" +
+                "<p><strong>Полный разбор (Алина и Дамир):</strong> Алина: камеры на трассе помогли → ставить на каждом перекрёстке. Дамир: на трассе помогли, но на жилых улицах нужны лежачие полицейские. Отсев: A) снижение аварий на трассе — оба согласны → не спор; B) проблема превышения скорости — не обсуждается; C) ставить ли камеры на всех перекрёстках — Алина YES, Дамир NO → <strong>точка спора ✓</strong>; D) подвеска и лежачие полицейские — не обсуждалось.</p>" +
+                "<p>Отсеивай сразу: факты, с которыми <em>оба согласны</em>, и темы, о которых один из спикеров вообще молчал.</p>",
+            en: "<p>In a two-speaker dialogue, the Point of Disagreement is a claim where one speaker clearly says <strong>YES</strong> and the other says <strong>NO</strong>.</p>" +
+                "<p><strong>Full walkthrough (Alina and Damir):</strong> Alina: 'speed cameras cut accidents on the main highway by 35%, so the city should install them at every crossroads.' Damir: 'they helped on the highway, but on residential streets they only make drivers brake before the camera and accelerate after; speed bumps are needed there instead.' Elimination: A) whether cameras cut highway accidents — both agree → not the dispute; B) whether speeding is a problem — never discussed; C) whether cameras should go at every crossroads — Alina YES, Damir NO → <strong>the point of disagreement</strong>; D) whether speed bumps damage suspensions — never discussed.</p>" +
                 "<p>Eliminate claims that both speakers accept (shared background facts) or points that one speaker never addresses.</p>"
           }
         },
@@ -218,11 +224,14 @@
           },
           content: {
             ru: "<p><strong>«Which statement, if added, would make the conclusion certain?» (№19):</strong> здесь не подойдут слова <em>«often»</em>, <em>«most»</em> или <em>«likely»</em>. Чтобы вывод про <strong>«все автобусы опоздают»</strong> стал гарантированным, нужно универсальное правило без исключений: <em>«Каждая линия использует этот мост, и другого моста нет»</em>.</p>" +
-                "<p><strong>Strongest support (№14):</strong> ищи прямой факт, доказывающий нехватку/проблему (например, «люди не влезают в автобус в час пик»), а не общие рассуждения о пользе экологии или стоимости билетов.</p>",
+                "<p><strong>Strongest support (№14):</strong> ищи ПРЯМОЙ факт, доказывающий нехватку/проблему, а не общие рассуждения о пользе экологии или стоимости билетов.</p>" +
+                "<p><strong>Разобранный пример.</strong> План города: «заменить круговое движение в центре на светофоры». Какой факт сильнее всего поддержит план? A) «Установка займёт три недели» — срок работ, проблему не доказывает (скорее уступка); B) «В час пик у перекрёстка регулярно возникают опасные ситуации для пешеходов» — прямой факт о проблеме ✓ <strong>усиливает</strong>; C) «Светофоры дороже кругового движения» — минус плана, а не плюс; D) «Автомобилисты привыкли к круговому движению» — контраргумент. Усиление = конкретный факт, который делает проблему реальной и измеримой.</p>",
             mix: "<p><strong>Make conclusion certain (№19):</strong> слова <em>often / most / likely</em> никогда не дают 100% гарантии! Ищи абсолютное звено: <em>Every bus route uses the bridge, and there is no other bridge</em>.</p>" +
-                "<p><strong>Strongest support (№14):</strong> выбирай прямое доказательство тезиса (переполненные автобусы в час пик), а не косвенные плюсы.</p>",
+                "<p><strong>Strongest support (№14):</strong> выбирай прямое доказательство тезиса (переполненные автобусы в час пик), а не косвенные плюсы.</p>" +
+                "<p><strong>Разобранный пример:</strong> план «заменить круговое движение на светофоры». A) три недели на установку — не про проблему; B) «в час пик у перекрёстка опасные ситуации для пешеходов» — прямой факт ✓ усиливает; C) дороговизна светофоров — минус; D) привычка автомобилистов — контраргумент.</p>",
             en: "<p><strong>Making a conclusion certain (#19):</strong> words like <em>often</em>, <em>most</em>, or <em>usually</em> cannot guarantee an 'all' conclusion. Look for an airtight link with no exceptions (e.g., <em>Every route uses the bridge, and no other bridge exists</em>).</p>" +
-                "<p><strong>Strongest support (#14):</strong> pick direct evidence for the claim (e.g., passengers unable to board full rush-hour buses) rather than tangential benefits.</p>"
+                "<p><strong>Strongest support (#14):</strong> pick direct evidence for the claim (e.g., passengers unable to board full rush-hour buses) rather than tangential benefits.</p>" +
+                "<p><strong>Worked example:</strong> a city plans to replace a roundabout with traffic lights. A) 'installation takes three weeks' — a timeline, not proof of the problem; B) 'dangerous situations for pedestrians arise at the crossing at rush hour' — a direct fact ✓ strengthens; C) 'lights cost more than a roundabout' — a minus; D) 'drivers are used to roundabouts' — a counterpoint. Strengthening = a concrete fact that makes the problem real and measurable.</p>"
           }
         }
       ]
@@ -1051,8 +1060,8 @@
         },
         distractors: {
           ru: ["B — если Али правдив, то Берик лжёт, значит Гаухар правдива, но тогда её слова «Али лжёт» противоречат старту."],
-          mix: ["A, C, D — приводят к логическому противоречию."],
-          en: ["A, C, D — all lead to contradictions."]
+          mix: ["B, C, D — приводят к логическому противоречию."],
+          en: ["B, C, D — all lead to contradictions."]
         }
       }
     },

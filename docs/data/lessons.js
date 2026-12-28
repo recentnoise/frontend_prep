@@ -160,59 +160,62 @@
       mix: "Причинно-следственные ловушки (Causal Reasoning Flaws)",
       en: "Causal-Reasoning Traps (Causal Reasoning Flaws)"
     },
-    readTime: "6 мин",
+    readTime: "8 мин",
     summary: {
-      ru: "Шесть способов ошибиться в причине: от «correlation is not causation» (корреляция ≠ причинность) до reverse causation (обратной причинности) и third factor (третьего фактора).",
-      mix: "Шесть способов ошибиться в причине: от «correlation ≠ causation» до reverse causation и third factor.",
-      en: "Six ways to get the cause wrong: from 'correlation is not causation' to reverse causation and the third factor."
+      ru: "Семь способов ошибиться в причине: от «correlation is not causation» (корреляция ≠ причинность) до reverse causation (обратной причинности), third factor (третьего фактора) и несопоставимых групп.",
+      mix: "Семь способов ошибиться в причине: от «correlation ≠ causation» до reverse causation, third factor и несопоставимых групп (selection bias по тяжести).",
+      en: "Seven ways to get the cause wrong: from 'correlation is not causation' to reverse causation, the third factor, and incomparable groups."
     },
     sections: [
       {
         type: "theory",
         title: {
-          ru: "Шесть типов дефекта",
-          mix: "Шесть типов дефекта",
-          en: "The six defect types"
+          ru: "Семь типов дефекта",
+          mix: "Семь типов дефекта",
+          en: "The seven defect types"
         },
         content: {
           ru:
             "<p>В CT почти каждый вопрос про причину содержит один из этих дефектов. Выучи их как имена — тогда вопрос становится узнаванием:</p>" +
             "<ol>" +
-            "<li><strong>Correlation is not causation</strong> (корреляция — не причинность) — два события идут вместе, но одно не причина другого.</li>" +
+            "<li><strong>Correlation is not causation</strong> (корреляция — не причинность) — два события идут вместе, но одно не причина другого. <strong>Правило: корреляция — это ИНДИКАТОР, а не причина.</strong> Сам признак может быть лишь маркером настоящего фактора: «в домах со сотней книг дети читают быстрее» — маркер того, что родители читают с детьми; «носят бутылку воды → реже головная боль» — маркер общей заботы о здоровье.</li>" +
             "<li><strong>Reverse causation</strong> (обратная причинность) — причина и следствие перепутаны местами: $A \\rightarrow B$, а автор утверждает $B \\rightarrow A$.</li>" +
             "<li><strong>Common cause / third factor</strong> (общая причина, третий фактор) — есть общий фактор $C$, который порождает и $A$, и $B$: «ice cream sales ↔ drownings» (продажи мороженого ↔ утопления) из-за жары.</li>" +
             "<li><strong>Causal oversimplification</strong> (упрощение причинности) — один результат приписан одной причине, хотя причин несколько.</li>" +
             "<li><strong>Wrong level of analysis</strong> (неверный уровень анализа) — вывод о группе делают из данных об одном случае (или наоборот).</li>" +
             "<li><strong>Post hoc</strong> (после ⇒ вследствие) — «после значит вследствие»: $B$ случилось после $A$, авторы делают вывод $A \\rightarrow B$.</li>" +
+            "<li><strong>Несопоставимые группы (selection bias по тяжести случаев).</strong> «Осложнения в 14% в медцентре против 2% в клинике → медцентр менее безопасен» — но медцентр берёт самые сложные и рискованные случаи. Проценты несопоставимы, пока группы не уравнены по тяжести.</li>" +
             "</ol>",
           mix:
             "<p>В CT почти каждый вопрос про причину содержит один из этих дефектов. Выучи их как имена — тогда вопрос становится узнаванием:</p>" +
             "<ol>" +
-            "<li><strong>Correlation is not causation</strong> — два события идут вместе, но одно не причина другого.</li>" +
+            "<li><strong>Correlation is not causation</strong> — два события идут вместе, но одно не причина другого. <strong>Правило: корреляция — индикатор, а не причина</strong>: сам признак может быть лишь маркером настоящего фактора (книги дома ↔ родители читают с детьми; бутылка воды ↔ общая забота о здоровье).</li>" +
             "<li><strong>Reverse causation</strong> — причина и следствие перепутаны местами: $A \\rightarrow B$, а автор утверждает $B \\rightarrow A$.</li>" +
             "<li><strong>Common cause (third factor)</strong> — есть общий фактор $C$, который порождает и $A$, и $B$: «ice cream sales ↔ drownings» из-за жары.</li>" +
             "<li><strong>Causal oversimplification</strong> — один результат приписан одной причине, хотя причин несколько.</li>" +
             "<li><strong>Wrong level of analysis</strong> — вывод о группе делают из данных об одном случае (или наоборот).</li>" +
             "<li><strong>Post hoc</strong> — «после значит вследствие»: $B$ случилось после $A$, авторы делают вывод $A \\rightarrow B$.</li>" +
+            "<li><strong>Несопоставимые группы (selection bias по тяжести).</strong> «14% осложнений в медцентре против 2% в клинике → медцентр хуже» — но медцентр берёт самые тяжёлые случаи. Проценты несопоставимы, пока группы не уравнены по тяжести.</li>" +
             "</ol>",
           en:
             "<p>In CT almost every question about a cause contains one of these defects. Learn them as names — then the question becomes recognition:</p>" +
             "<ol>" +
-            "<li><strong>Correlation is not causation</strong> — two events go together, but one is not the cause of the other.</li>" +
+            "<li><strong>Correlation is not causation</strong> — two events go together, but one is not the cause of the other. <strong>Rule: a correlation is an INDICATOR, not a cause.</strong> The visible sign can be only a marker of the real factor: '100 books at home → faster readers' marks families where parents read with children; 'carrying a water bottle → fewer headaches' marks people who generally look after their health.</li>" +
             "<li><strong>Reverse causation</strong> — cause and effect are swapped: $A \\rightarrow B$, while the author claims $B \\rightarrow A$.</li>" +
             "<li><strong>Common cause (third factor)</strong> — a shared factor $C$ produces both $A$ and $B$: 'ice cream sales ↔ drownings' because of the heat.</li>" +
             "<li><strong>Causal oversimplification</strong> — one result is attributed to one cause although there are several causes.</li>" +
             "<li><strong>Wrong level of analysis</strong> — a conclusion about a group is drawn from data about a single case (or the reverse).</li>" +
             "<li><strong>Post hoc</strong> — 'after means because of': $B$ happened after $A$, so the authors conclude $A \\rightarrow B$.</li>" +
+            "<li><strong>Incomparable groups (selection bias by case severity).</strong> 'Complications in 14% at the medical centre versus 2% at the clinic, so the centre is less safe' — but the centre takes the most complex, risky cases. The percentages are incomparable until the groups are matched by severity.</li>" +
             "</ol>"
         }
       },
       {
         type: "algorithm",
         title: {
-          ru: "Алгоритм: 4 вопроса к любому causal-аргументу",
-          mix: "Алгоритм: 4 вопроса к любому causal-аргументу",
-          en: "Method: 4 questions for any causal argument"
+          ru: "Алгоритм: 5 вопросов к любому causal-аргументу",
+          mix: "Алгоритм: 5 вопросов к любому causal-аргументу",
+          en: "Method: 5 questions for any causal argument"
         },
         content: {
           ru:
@@ -221,6 +224,7 @@
             "<li><strong>Какая стрела направлена?</strong> Проверь reverse causation (обратную причинность): «а может, следствие — это причина?»</li>" +
             "<li><strong>Полна ли причина?</strong> Ищи causal oversimplification (упрощение причинности): «что ещё могло повлиять?»</li>" +
             "<li><strong>Как получены данные?</strong> Sampling bias (смещение выборки), малая выборка, самоотчёт → вывод о популяции не доказан.</li>" +
+            "<li><strong>Найди группу, где есть один фактор и нет другого.</strong> Если спорят две причины — ищи наблюдение, которое их различает: в ноябре устают и младшие классы (тёмное утро есть, экзаменов нет) → виноват свет; продуктивность падает и у команд без годовых отчётов → виноват декабрь, а не отчёты.</li>" +
             "</ol>" +
             "<p>Полезные формулы для проверки альтернативы:</p>" +
             "$$\\text{if } A \\text{ and } B \\text{ co-vary, then either } A \\to B,\\ B \\to A,\\ \\text{or } C \\to (A \\wedge B)$$",
@@ -230,6 +234,7 @@
             "<li><strong>Какая стрела направлена?</strong> Проверь reverse causation: «а может, следствие — это причина?»</li>" +
             "<li><strong>Полна ли причина?</strong> Ищи causal oversimplification: «что ещё могло повлиять?»</li>" +
             "<li><strong>Как получены данные?</strong> Sampling bias, малая выборка, самоотчёт → вывод о популяции не доказан.</li>" +
+            "<li><strong>Найди группу, где есть один фактор и нет другого.</strong> Спорят две причины — ищи наблюдение, которое их различает: младшие классы устают в ноябре (тёмное утро есть, экзаменов нет) → виноват свет; продуктивность падает и без годовых отчётов → виноват декабрь.</li>" +
             "</ol>" +
             "<p>Полезные формулы для проверки альтернативы:</p>" +
             "$$\\text{if } A \\text{ and } B \\text{ co-vary, then either } A \\to B,\\ B \\to A,\\ \\text{or } C \\to (A \\wedge B)$$",
@@ -239,6 +244,7 @@
             "<li><strong>Which way does the arrow point?</strong> Check reverse causation: 'could the effect be the cause?'</li>" +
             "<li><strong>Is the cause complete?</strong> Look for causal oversimplification: 'what else could have influenced it?'</li>" +
             "<li><strong>How were the data collected?</strong> Sampling bias, a small sample, self-report → a conclusion about the population is unproven.</li>" +
+            "<li><strong>Find the group with one factor and without the other.</strong> When two causes compete, look for an observation that separates them: younger students also tire in November (same dark mornings, no exams) → light is to blame; productivity drops even without annual reports → December is to blame.</li>" +
             "</ol>" +
             "<p>Useful formulas for checking alternatives:</p>" +
             "$$\\text{if } A \\text{ and } B \\text{ co-vary, then either } A \\to B,\\ B \\to A,\\ \\text{or } C \\to (A \\wedge B)$$"
@@ -286,18 +292,21 @@
           ru:
             "<p><em>«В городах, где больше кофеен на душу населения, выше средний доход. Значит, кофе повышает доход жителей».</em></p>" +
             "<p>Дефект: <strong>common cause</strong> (общая причина). Богатый город может позволить себе и больше кофеен, и более высокие зарплаты. " +
-            "Стрела $\\text{income} \\rightarrow \\text{caf\\'es}$ (доход → кофейни) equally plausible (не менее правдоподобна).</p>" +
-            "<p>Как усилить: показать, что эффект держится <em>внутри одного города</em> во времени (fixed effects, фиксированные эффекты), а не только в срезе между городами.</p>",
+            "Стрела $\\text{income} \\rightarrow \\text{caf\\'es}$ (доход → кофейни) не менее правдоподобна (equally plausible).</p>" +
+            "<p>Как усилить: показать, что эффект держится <em>внутри одного города</em> во времени — это и называют fixed effects («фиксированные эффекты»): по-простому, сравнивай один и тот же город с ним же во времени, а не разные города между собой. Если в одном городе рост числа кофеен совпал с ростом доходов — версия «общая причина» слабеет.</p>" +
+            "<p><strong>Разбор вариантов (типичный вопрос «какой дефект?»):</strong> A) «Post hoc» — ловушка: автор не утверждает «после ⇒ вследствие», данные — один срез; B) «Common cause / третья переменная» — <strong>верно</strong>: фактор C (богатство района) объясняет и кофейни, и зарплаты; C) «Wrong level of analysis» — ловушка: вывод делается о городах (группе), а не об одном случае; D) «Малая выборка» — ловушка: дело не в числе городов, а в пропущенном факторе C.</p>",
           mix:
             "<p><em>«В городах, где больше кофейни на душу населения, выше средний доход. Значит, кофе повышает доход жителей».</em></p>" +
             "<p>Дефект: <strong>common cause</strong>. Богатый город может позволить себе и больше кофеен, и более высокие зарплаты. " +
             "Стрела $\\text{income} \\rightarrow \\text{caf\\'es}$ equally plausible.</p>" +
-            "<p>Как усилить: показать, что эффект держится <em>внутри одного города</em> во времени (fixed effects), а не только в срезе между городами.</p>",
+            "<p>Как усилить: показать, что эффект держится <em>внутри одного города</em> во времени — это и есть fixed effects («фиксированные эффекты»): сравнивай один и тот же город с ним же во времени, а не разные города между собой.</p>" +
+            "<p><strong>Разбор вариантов (A–D):</strong> A) Post hoc — ловушка (один срез, а не порядок событий); B) Common cause — <strong>верно</strong> (фактор C объясняет и кофейни, и зарплаты); C) Wrong level — ловушка (данные о группах городов); D) малая выборка — ловушка (дело в пропущенном факторе C).</p>",
           en:
             "<p><em>'Cities with more coffee shops per capita report higher average incomes. Therefore, drinking coffee raises residents' income.'</em></p>" +
             "<p>The defect: <strong>common cause</strong>. A rich city can afford both more cafés and higher salaries. " +
             "The arrow $\\text{income} \\rightarrow \\text{caf\\'es}$ is equally plausible.</p>" +
-            "<p>How to strengthen: show the effect holds <em>within a single city</em> over time (fixed effects), not only across cities at one moment.</p>"
+            "<p>How to strengthen: show the effect holds <em>within a single city</em> over time — the trick called fixed effects: compare the same city with itself over time, not different cities at one moment. If in a single city the rise in cafés coincided with rising incomes, the common-cause version weakens.</p>" +
+            "<p><strong>Option breakdown (A–D):</strong> A) 'post hoc' — a trap: one cross-section, no time sequence claimed; B) 'common cause' — <strong>right</strong>: factor C (district wealth) explains both cafés and salaries; C) 'wrong level of analysis' — a trap: the claim is about groups of cities; D) 'small sample' — a trap: the issue is the missing factor C, not the number of cities.</p>"
         }
       }
     ]
