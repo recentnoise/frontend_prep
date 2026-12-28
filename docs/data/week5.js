@@ -173,8 +173,8 @@
           en: "B neutrally states both data points (68% support and 7% sales dip) without loaded words."
         },
         distractors: {
-          ru: ["A, D — нагнетающая лексика.", "C — «тихая» предвзятость («наконец-то» / Finally)."],
-          en: ["A, D — emotive negative framing.", "C — subtle bias ('Finally Freed')."]
+          ru: ["A, D — нагнетающая лексика: «Безрассудная» и «наносит удар» (A); «Неудавшийся» и «разоряет» (D).", "C — «тихая» предвзятость («наконец-то» / Finally)."],
+          en: ["A and D — emotive negative framing: 'Reckless' and 'Hits… Hard' (A); 'Failed' and 'Hurts' (D).", "C — subtle bias ('Finally Freed')."]
         }
       }
     },
@@ -560,6 +560,8 @@
         }
       }
     },
+    // Retargeted from |x^2-6x+5| = 5 — exact duplicate of w3x-q-18 (Inequalities Q7);
+    // same mechanic (one branch solvable, other with Δ < 0), different numbers (report §3.7).
     {
       id: "w5-q-m-5",
       subject: "Math",
@@ -567,19 +569,19 @@
       difficulty: "hard",
       isMock: true,
       question: {
-        ru: "Найдите сумму всех действительных корней уравнения $|x^2 - 6x + 5| = 5$.",
-        en: "Find the sum of all real roots of $|x^2 - 6x + 5| = 5$."
+        ru: "Найдите сумму всех действительных корней уравнения $|x^2 - 8x + 15| = 3$.",
+        en: "Find the sum of all real roots of $|x^2 - 8x + 15| = 3$."
       },
-      options: ["A) 0", "B) 5", "C) 6", "D) 10", "E) 12"],
+      options: ["A) 2", "B) 6", "C) 8", "D) 16", "E) -8"],
       correctIndex: 2,
       explanation: {
         correct: {
-          ru: "C — 1) $x^2 - 6x + 5 = 5 \\implies x = 0, 6$ (сумма 6). 2) $x^2 - 6x + 5 = -5 \\implies x^2 - 6x + 10 = 0$, здесь $\\Delta = 36 - 40 = -4 < 0$ (корней нет!). Ответ: $6$.",
-          en: "C — Case 1 gives $x = 0, 6$; Case 2 has $\\Delta = 36 - 40 = -4 < 0$ (no real roots). Sum $= 6$."
+          ru: "C — 1) $x^2 - 8x + 15 = 3 \\implies x^2 - 8x + 12 = 0 \\implies x = 2, 6$ (сумма 8). 2) $x^2 - 8x + 15 = -3 \\implies x^2 - 8x + 18 = 0$, здесь $\\Delta = 64 - 72 = -8 < 0$ (корней нет!). Ответ: $8$.",
+          en: "C — Case 1 gives $x^2 - 8x + 12 = 0$, so $x = 2, 6$ (sum 8); Case 2 ($x^2 - 8x + 18 = 0$) has $\\Delta = 64 - 72 = -8 < 0$ (no real roots). Sum $= 8$."
         },
         distractors: {
-          ru: ["E — забыли проверить дискриминант второго уравнения ($6 + 6 = 12$)."],
-          en: ["E — forgot to check $\\Delta < 0$ in Case 2 ($6 + 6 = 12$)."]
+          ru: ["A, B — взят один корень вместо суммы всех; D — применили теорему Виета ко второму уравнению, хотя $\\Delta < 0$ ($8 + 8 = 16$); E — потеряли знак."],
+          en: ["A, B — a single root instead of the sum of all roots; D — Vieta applied to Case 2 despite $\\Delta < 0$ ($8 + 8 = 16$); E — sign error."]
         }
       }
     },

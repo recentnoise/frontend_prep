@@ -287,6 +287,89 @@
               "<p><em>Решение:</em> В городе A: $45 / 3000 = 15$ аварий на 1 000 жителей. В городе B: $300 / 30000 = 10$ аварий на 1 000 жителей. В маленьком городе A риск на жителя в 1.5 раза выше!</p>" +
               "<p><strong>Пример 3 (Среднее и медиана):</strong> В отделе из 5 человек зарплата 4 сотрудников по 100 000 тг, а у директора 600 000 тг. Медиана = 100 000 тг (реальная картина), а среднее = $(400 + 600)/5 = 200\\,000$ тг — вдвое больше, чем получает почти весь отдел!</p>"
           }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "4. Два процента подряд — цепочка множителей",
+            en: "4. Two percentages in a row: the multiplier chain",
+            mix: "4. Два процента подряд — цепочка множителей (multiplier chain)"
+          },
+          content: {
+            ru:
+              "<p><strong>Правило:</strong> каждое процентное изменение — это множитель: снижение на 50% = $\\times 0.5$, снижение на 20% = $\\times 0.8$, рост на 50% = $\\times 1.5$. Последовательные проценты <strong>умножаются</strong>, а не складываются: у каждого процента своя база.</p>" +
+              "<p><strong>Пример 1: снижение на 50%, затем ещё на 20% — уже от новой цены.</strong> Пусть цена была 100:</p>" +
+              "<ul>" +
+              "<li>Первое снижение: $100 \\times 0.5 = 50$.</li>" +
+              "<li>Второе снижение (считается уже от 50!): $50 \\times 0.8 = 40$.</li>" +
+              "<li>Цепочка множителей: $0.5 \\times 0.8 = 0.4$ — итоговая цена составляет 40% от исходной, значит чистое снижение $= 100\\% - 40\\% = 60\\%$.</li>" +
+              "</ul>" +
+              "<p>❌ Ловушка школьной интуиции: складывать проценты, $-50\\% + (-20\\%) = -70\\%$, — неверно: второй процент берётся от <em>новой</em> базы (50), а не от исходных 100.</p>" +
+              "<p><strong>Пример 2: рост на 50%, затем снижение на 20%.</strong> Цепочка: $1.5 \\times 0.8 = 1.2$ — чистый рост $+20\\%$ (а не $+30\\%$!). Проверка на цене 100: $100 \\times 1.5 = 150$, затем $150 \\times 0.8 = 120$.</p>" +
+              "<p><strong>Бонус-ловушка:</strong> «снизить на 50%, затем поднять на 50%» — это НЕ возврат к старту: $0.5 \\times 1.5 = 0.75$, итог на 25% ниже исходного.</p>",
+            en:
+              "<p><strong>The rule:</strong> every percentage change is a multiplier: a 50% cut is $\\times 0.5$, a 20% cut is $\\times 0.8$, a 50% rise is $\\times 1.5$. Consecutive percentages <strong>multiply</strong>; they do not add, because each percentage has its own base.</p>" +
+              "<p><strong>Example 1: down 50%, then down a further 20% of the new price.</strong> Let the price be 100:</p>" +
+              "<ul>" +
+              "<li>First cut: $100 \\times 0.5 = 50$.</li>" +
+              "<li>Second cut (now off 50!): $50 \\times 0.8 = 40$.</li>" +
+              "<li>The multiplier chain: $0.5 \\times 0.8 = 0.4$ — the final price is 40% of the original, so the net change is a 60% drop.</li>" +
+              "</ul>" +
+              "<p>The school-intuition trap: adding the percentages, $-50\\% + (-20\\%) = -70\\%$, is wrong — the second percentage is taken off the <em>new</em> base (50), not the original 100.</p>" +
+              "<p><strong>Example 2: up 50%, then down 20%.</strong> The chain: $1.5 \\times 0.8 = 1.2$ — a net rise of $+20\\%$ (not $+30\\%$!). Check on a price of 100: $100 \\times 1.5 = 150$, then $150 \\times 0.8 = 120$.</p>" +
+              "<p><strong>Bonus trap:</strong> 'down 50%, then up 50%' is NOT a return to the start: $0.5 \\times 1.5 = 0.75$, so the result sits 25% below the original.</p>",
+            mix:
+              "<p><strong>Правило:</strong> каждое процентное изменение — это множитель (multiplier): снижение на 50% = $\\times 0.5$, снижение на 20% = $\\times 0.8$, рост на 50% = $\\times 1.5$. Последовательные проценты <strong>умножаются</strong>, а не складываются: у каждого процента своя база.</p>" +
+              "<p><strong>Пример 1: снижение на 50%, затем ещё на 20% — уже от новой цены.</strong> Пусть цена была 100:</p>" +
+              "<ul>" +
+              "<li>Первое снижение: $100 \\times 0.5 = 50$.</li>" +
+              "<li>Второе снижение (считается уже от 50!): $50 \\times 0.8 = 40$.</li>" +
+              "<li>Цепочка множителей (multiplier chain): $0.5 \\times 0.8 = 0.4$ — итоговая цена составляет 40% от исходной, значит чистое снижение $= 100\\% - 40\\% = 60\\%$.</li>" +
+              "</ul>" +
+              "<p>❌ Ловушка школьной интуиции: складывать проценты, $-50\\% + (-20\\%) = -70\\%$, — неверно: второй процент берётся от <em>новой</em> базы (50), а не от исходных 100.</p>" +
+              "<p><strong>Пример 2: рост на 50%, затем снижение на 20%.</strong> Цепочка: $1.5 \\times 0.8 = 1.2$ — чистый рост $+20\\%$ (а не $+30\\%$!). Проверка на цене 100: $100 \\times 1.5 = 150$, затем $150 \\times 0.8 = 120$.</p>" +
+              "<p><strong>Бонус-ловушка:</strong> «снизить на 50%, затем поднять на 50%» — это НЕ возврат к старту: $0.5 \\times 1.5 = 0.75$, итог на 25% ниже исходного.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "5. Если знаменателя нет — ищи его среди данных",
+            en: "5. When the denominator is missing: find it among the data",
+            mix: "5. Если знаменателя нет — ищи его среди данных (найти denominator)"
+          },
+          content: {
+            ru:
+              "<p><strong>Правило:</strong> сравнение «на душу населения» (per capita) требует деления на население. Если численность не дана прямо — <strong>найди её среди данных</strong>: в сноске, в другой строке таблицы или как отношение между объектами. Сравнение голых абсолютных чисел без знаменателя — ловушка.</p>" +
+              "<p><strong>Мини-пример (паттерн задач №7/№11).</strong> Дано: в школе A — 60 компьютеров на 1 500 учеников; в школе B — 90 компьютеров, а про учеников школы B сказано лишь одно: что их <strong>вдвое больше</strong>, чем в школе A. Где компьютеров на ученика больше?</p>" +
+              "<ol>" +
+              "<li><strong>Шаг 1.</strong> Запиши, что именно сравниваешь: «компьютеры <em>на ученика</em>» — значит знаменатель — ученики, и он нужен для обеих школ.</li>" +
+              "<li><strong>Шаг 2.</strong> Знаменатель школы B прямо не назван — вычисли его: $1500 \\times 2 = 3000$ учеников.</li>" +
+              "<li><strong>Шаг 3.</strong> Посчитай оба отношения: школа A — $60/1500 = 0.04$, то есть 1 компьютер на 25 учеников; школа B — $90/3000 = 0.03$, то есть 1 компьютер на 33-го ученика.</li>" +
+              "<li><strong>Шаг 4.</strong> Вывод: в школе A обеспеченность выше ($\\frac{1}{25} > \\frac{1}{33}$), хотя в штуках у школы B компьютеров в полтора раза больше.</li>" +
+              "</ol>" +
+              "<p><strong>Алгоритм на экзамен:</strong> 1) запиши, «на что делить»; 2) найди знаменатель — прямой или через отношение; 3) посчитай оба отношения; 4) сравни только их — никогда голые штуки.</p>",
+            en:
+              "<p><strong>The rule:</strong> a per-capita comparison requires dividing by the population. When the population is not given directly, <strong>find it among the data</strong>: in a footnote, in another row of the table, or as a relation between the objects. Comparing bare counts without a denominator is the trap.</p>" +
+              "<p><strong>Mini example (the pattern of tasks #7/#11).</strong> Given: school A has 60 computers for 1,500 pupils; school B has 90 computers, and about school B's pupils we are told only one thing — that there are <strong>twice as many</strong> as in school A. Where are there more computers per pupil?</p>" +
+              "<ol>" +
+              "<li><strong>Step 1.</strong> Write down what is being compared: computers <em>per pupil</em> — so the denominator is pupils, and both schools need one.</li>" +
+              "<li><strong>Step 2.</strong> School B's denominator is not stated — compute it: $1500 \\times 2 = 3000$ pupils.</li>" +
+              "<li><strong>Step 3.</strong> Compute both ratios: school A — $60/1500 = 0.04$, that is one computer per 25 pupils; school B — $90/3000 = 0.03$, one computer per 33rd pupil.</li>" +
+              "<li><strong>Step 4.</strong> Conclusion: school A is better equipped ($\\frac{1}{25} > \\frac{1}{33}$), even though school B has one and a half times more computers in total.</li>" +
+              "</ol>" +
+              "<p><strong>Exam algorithm:</strong> 1) write down what to divide by; 2) find the denominator — directly or through a relation; 3) compute both ratios; 4) compare only those — never the bare counts.</p>",
+            mix:
+              "<p><strong>Правило:</strong> сравнение «на душу населения» (per capita) требует деления на население. Если численность не дана прямо — <strong>найди её среди данных</strong>: в сноске, в другой строке таблицы или как отношение между объектами. Сравнение голых абсолютных чисел без знаменателя (denominator) — ловушка.</p>" +
+              "<p><strong>Мини-пример (паттерн задач №7/№11).</strong> Дано: в школе A — 60 компьютеров на 1 500 учеников; в школе B — 90 компьютеров, а про учеников школы B сказано лишь одно: что их <strong>вдвое больше</strong>, чем в школе A. Где компьютеров на ученика больше?</p>" +
+              "<ol>" +
+              "<li><strong>Шаг 1.</strong> Запиши, что именно сравниваешь: «компьютеры <em>на ученика</em>» — значит знаменатель (denominator) — ученики, и он нужен для обеих школ.</li>" +
+              "<li><strong>Шаг 2.</strong> Знаменатель школы B прямо не назван — вычисли его: $1500 \\times 2 = 3000$ учеников.</li>" +
+              "<li><strong>Шаг 3.</strong> Посчитай оба отношения: школа A — $60/1500 = 0.04$, то есть 1 компьютер на 25 учеников; школа B — $90/3000 = 0.03$, то есть 1 компьютер на 33-го ученика.</li>" +
+              "<li><strong>Шаг 4.</strong> Вывод: в школе A обеспеченность выше ($\\frac{1}{25} > \\frac{1}{33}$), хотя в штуках у школы B компьютеров в полтора раза больше.</li>" +
+              "</ol>" +
+              "<p><strong>Алгоритм на экзамен:</strong> 1) запиши, «на что делить»; 2) найди знаменатель — прямой или через отношение; 3) посчитай оба отношения; 4) сравни только их — никогда голые штуки.</p>"
+          }
         }
       ]
     },
@@ -326,11 +409,45 @@
           }
         },
         {
+          type: "theory",
+          title: {
+            ru: "2. Форма «Ни один A не является B»: куда идёт контрпример",
+            en: "2. The 'No A is B' form: which way the counterexample goes",
+            mix: "2. Форма «Ни один A не является B» (No A is B): куда идёт контрпример"
+          },
+          content: {
+            ru:
+              "<p><strong>Правило:</strong> «Ни один A не является B» — это то же самое, что «все A суть не-B» ($A \\to \\neg B$). Опровергается оно <strong>ровно одним объектом, который одновременно является и A, и B</strong> — в отличие от формы «все A суть B», где контрпример устроен наоборот: «A, но не B».</p>" +
+              "<p><strong>Мини-пример.</strong> Утверждение: «Ни один фильм, снятый менее чем за 30 дней, не стал кассовым хитом» (A = «снята менее чем за 30 дней», B = «кассовый хит»).</p>" +
+              "<ul>" +
+              "<li>✅ Опровергает: <em>фильм, снятый за 21 день, ставший хитом года</em> — он и A ($21 \\lt 30$), и B (хит). Одно такое совпадение разрушает утверждение целиком.</li>" +
+              "<li>❌ Не опровергает: <em>фильм, который снимали 45 дней и провалился</em> — он не A, а правило ничего не говорило про не-A.</li>" +
+              "</ul>" +
+              "<p><strong>Запомни направление:</strong> для «Все A — это B» ищем «A и не-B»; для «Ни один A не B» ищем «A и B». Сначала переведи фразу в стрелку ($A \\to B$ или $A \\to \\neg B$), потом выбирай направление контрпримера.</p>",
+            en:
+              "<p><strong>The rule:</strong> 'No A is B' says the same as 'all A are not-B' ($A \\to \\neg B$). It is refuted by <strong>exactly one object that is both A and B</strong> — unlike the form 'all A are B', whose counterexample runs the other way: 'A but not B'.</p>" +
+              "<p><strong>Mini example.</strong> Claim: 'No film shot in under 30 days has ever become a box-office hit' (A = 'shot in under 30 days', B = 'a box-office hit').</p>" +
+              "<ul>" +
+              "<li>✅ Refutes it: <em>a film shot in 21 days that became the hit of the year</em> — it is both A ($21 \\lt 30$) and B (a hit). A single such overlap destroys the whole claim.</li>" +
+              "<li>❌ Does not refute it: <em>a film shot in 45 days that flopped</em> — it is not A, and the rule said nothing about non-A films.</li>" +
+              "</ul>" +
+              "<p><strong>Remember the direction:</strong> for 'All A are B' look for 'A and not-B'; for 'No A is B' look for 'A and B'. Translate the sentence into an arrow first ($A \\to B$ or $A \\to \\neg B$), then pick the direction of the counterexample.</p>",
+            mix:
+              "<p><strong>Правило:</strong> «Ни один A не является B» (No A is B) — это то же самое, что «все A суть не-B» ($A \\to \\neg B$). Опровергается оно <strong>ровно одним объектом, который одновременно является и A, и B</strong> — в отличие от формы «все A суть B», где контрпример устроен наоборот: «A, но не B».</p>" +
+              "<p><strong>Мини-пример.</strong> Утверждение: «Ни один фильм, снятый менее чем за 30 дней, не стал кассовым хитом» (A = «снята менее чем за 30 дней», B = «кассовый хит»).</p>" +
+              "<ul>" +
+              "<li>✅ Опровергает: <em>фильм, снятый за 21 день, ставший хитом года</em> — он и A ($21 \\lt 30$), и B (хит). Одно такое совпадение разрушает утверждение целиком.</li>" +
+              "<li>❌ Не опровергает: <em>фильм, который снимали 45 дней и провалился</em> — он не A, а правило ничего не говорило про не-A.</li>" +
+              "</ul>" +
+              "<p><strong>Запомни направление:</strong> для «Все A — это B» ищем «A и не-B»; для «Ни один A не B» ищем «A и B». Сначала переведи фразу в стрелку ($A \\to B$ или $A \\to \\neg B$), потом выбирай направление контрпримера.</p>"
+          }
+        },
+        {
           type: "trap",
           title: {
-            ru: "2. Ловушка направления в контрпримере",
-            en: "2. The direction trap in a counterexample",
-            mix: "2. Ловушка направления в контрпримере"
+            ru: "3. Ловушка направления в контрпримере",
+            en: "3. The direction trap in a counterexample",
+            mix: "3. Ловушка направления в контрпримере"
           },
           content: {
             ru:
@@ -362,9 +479,9 @@
         {
           type: "algorithm",
           title: {
-            ru: "3. Таблицы выбора — пошаговый разбор примера",
-            en: "3. Selection tables: a worked example, step by step",
-            mix: "3. Таблицы выбора (Decision Tables) — пошаговый разбор примера"
+            ru: "4. Таблицы выбора — пошаговый разбор примера",
+            en: "4. Selection tables: a worked example, step by step",
+            mix: "4. Таблицы выбора (Decision Tables) — пошаговый разбор примера"
           },
           content: {
             ru:
@@ -400,6 +517,43 @@
               "</ul>" +
               "<p><strong>Ответ: Отель D.</strong></p>" +
               "<p><strong>Запомни порядок:</strong> 1) Сначала вычеркни всех, кто нарушил хотя бы одно жёсткое условие (даже если он самый дешёвый!). 2) Проверь скрытые доплаты в сносках (например, «+20% за багаж» или «цена за 2 дня»). 3) Из оставшихся выбери самый выгодный.</p>"
+          }
+        },
+        {
+          type: "algorithm",
+          title: {
+            ru: "5. Связка «И» — необходимые условия: оба должны держаться",
+            en: "5. The connector 'AND': necessary conditions — both must hold",
+            mix: "5. Связка «И» (AND) — необходимые условия: оба должны держаться"
+          },
+          content: {
+            ru:
+              "<p><strong>Правило:</strong> если правило соединяет два требования связкой «И» (and), у тебя <strong>два необходимых условия</strong>: провал одного убивает весь вывод, даже если второе выполнено. Сильный показатель не «компенсирует» слабый: условия не складываются — оба «да», иначе «нет».</p>" +
+              "<p><strong>Мини-пример (паттерн задачи про грант).</strong> Грант дают, если у студента средний балл не ниже 4.5 <strong>И</strong> минимум один научный проект. Проверим трёх студентов:</p>" +
+              "<ul>" +
+              "<li><strong>Алия:</strong> балл 4.7 и два проекта — выполнены оба условия $\\to$ грант возможен.</li>" +
+              "<li><strong>Дамир:</strong> балл 4.8, но проектов ноль — высокий балл НЕ компенсирует отсутствие проекта $\\to$ гранта нет.</li>" +
+              "<li><strong>Серик:</strong> три проекта, но балл 4.2 — одно условие не выполнено $\\to$ гранта нет.</li>" +
+              "</ul>" +
+              "<p><strong>Вывод:</strong> при связке «И» проверяй каждое условие отдельно: одного «нет» достаточно, чтобы всё правило сработало против тебя. Для сравнения — при «ИЛИ» (or) достаточно <em>одного</em> выполненного условия. В таблицах выбора из раздела 4 связка «И» — это и есть набор жёстких условий: вычёркивай строку при любом одном нарушении.</p>",
+            en:
+              "<p><strong>The rule:</strong> when a rule joins two requirements with 'AND', you have <strong>two necessary conditions</strong>: failing one kills the whole conclusion even if the other holds. A strong score does not 'compensate' for a weak one — the conditions do not add up; both must be yes, otherwise no.</p>" +
+              "<p><strong>Mini example (the grant-task pattern).</strong> A grant is awarded only if a student has a GPA of at least 4.5 <strong>AND</strong> at least one research project. Check three students:</p>" +
+              "<ul>" +
+              "<li><strong>Aliya:</strong> GPA 4.7 and two projects — both conditions hold $\\to$ the grant is possible.</li>" +
+              "<li><strong>Damir:</strong> GPA 4.8 but zero projects — the high GPA does NOT compensate $\\to$ no grant.</li>" +
+              "<li><strong>Serik:</strong> GPA 4.2 but three projects — one condition fails $\\to$ no grant.</li>" +
+              "</ul>" +
+              "<p><strong>Takeaway:</strong> with 'AND', test each condition on its own: a single 'no' is enough to break the rule. For comparison, with 'OR' a <em>single</em> satisfied condition suffices. In the selection tables of section 4, 'AND' is exactly the stack of hard conditions: strike a row out on any one violation.</p>",
+            mix:
+              "<p><strong>Правило:</strong> если правило соединяет два требования связкой «И» (and), у тебя <strong>два необходимых условия (necessary conditions)</strong>: провал одного убивает весь вывод, даже если второе выполнено. Сильный показатель не «компенсирует» слабый: условия не складываются — оба «да», иначе «нет».</p>" +
+              "<p><strong>Мини-пример (паттерн задачи про грант).</strong> Грант дают, если у студента средний балл не ниже 4.5 <strong>И</strong> минимум один научный проект. Проверим трёх студентов:</p>" +
+              "<ul>" +
+              "<li><strong>Алия:</strong> балл 4.7 и два проекта — выполнены оба условия $\\to$ грант возможен.</li>" +
+              "<li><strong>Дамир:</strong> балл 4.8, но проектов ноль — высокий балл НЕ компенсирует отсутствие проекта $\\to$ гранта нет.</li>" +
+              "<li><strong>Серик:</strong> три проекта, но балл 4.2 — одно условие не выполнено $\\to$ гранта нет.</li>" +
+              "</ul>" +
+              "<p><strong>Вывод:</strong> при связке «И» проверяй каждое условие отдельно: одного «нет» достаточно, чтобы всё правило сработало против тебя. Для сравнения — при «ИЛИ» (or) достаточно <em>одного</em> выполненного условия. В таблицах выбора из раздела 4 связка «И» — это и есть набор жёстких условий: вычёркивай строку при любом одном нарушении.</p>"
           }
         }
       ]
@@ -1283,9 +1437,9 @@
             mix: "C — поделили $1,308$ ещё раз на 2."
           },
           {
-            ru: "D — забыли сократить множитель 20.",
-            en: "D — the factor of 20 was never cancelled.",
-            mix: "D — забыли сократить множитель 2."
+            ru: "D — это $26160 / 10 = 2616$, а не $26160 / 20$: поделили на 10 вместо 20 (множитель 20 сократили лишь наполовину), поэтому ответ вдвое больше верного.",
+            en: "D — that is $26160 / 10 = 2616$, not $26160 / 20$: divided by 10 instead of 20 (the factor of 20 was only half cancelled), so the answer is twice the correct one.",
+            mix: "D — это $26160 / 10 = 2616$, а не $26160 / 20$: поделили на 10 вместо 20 — ответ вдвое больше верного."
           }
         ]
       }

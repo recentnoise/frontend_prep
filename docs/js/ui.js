@@ -178,10 +178,37 @@
     }, 2600);
   }
 
+  /**
+   * Drop every visible toast at once. The trainer calls this when the
+   * question changes, so a «Добавлено в Банк ошибок» plaque from Q1 never
+   * sits stacked over Q2.
+   */
+  function clearToasts() {
+    var root = el('toast-root');
+    if (root) root.innerHTML = '';
+  }
+
   /* ================= modal ================= */
 
   /* What is currently open in the modal, so a language switch can redraw it. */
   var modalCtx = null;   // { kind: 'lesson'|'question', id }
+
+  /**
+   * Put both modal scrollers back at the top.
+   *
+   * The old `body.scrollTop = 0` in openModal ran while #modal-root was still
+   * `display:none` — a hidden element has no layout box, so the write was a
+   * no-op, and Chrome then *restored* the previous scroll offset when the
+   * overlay became visible again. That is why the second lesson opened
+   * pre-scrolled. Resetting after the un-hide (and again after the KaTeX pass,
+   * which can grow the content) is what actually sticks.
+   */
+  function resetModalScroll() {
+    var b = el('modal-body');
+    if (b) b.scrollTop = 0;
+    var sc = el('modal-scroll');
+    if (sc) sc.scrollTop = 0;
+  }
 
   function openModal(title, bodyHtml, opts) {
     opts = opts || {};
@@ -193,12 +220,17 @@
     body.scrollTop = 0;
     panelSize(opts.wide);
     root.classList.remove('hidden');
+    resetModalScroll();               // only now does the body have layout
     document.body.style.overflow = 'hidden';
-    requestAnimationFrame(function () { root.classList.add('is-open'); });
+    requestAnimationFrame(function () {
+      root.classList.add('is-open');
+      resetModalScroll();             // late layout (fonts, KaTeX) — once more
+    });
     // Lesson titles carry formulas too ("Корни $\sqrt[4]{x}$"), so the heading
     // needs the same auto-render pass as the body.
     renderMath(titleNode);
     renderMath(body);
+    resetModalScroll();
     return body;
   }
 
@@ -376,16 +408,20 @@
 
   /* ================= TABS ================= */
 
+  /* shortKey = compact label for the desktop strip (see i18n: the header row
+     leaves #tab-nav ~755px at every width ≥1280, the six full labels need
+     ~930px in RU). The full label always survives as the title/aria-label
+     tooltip, and tabLabel() keeps returning it. */
   var TABS = [
-    { id: 'roadmap', labelKey: 'ui.tab.roadmap', icon: 'roadmap' },
+    { id: 'roadmap', labelKey: 'ui.tab.roadmap', shortKey: 'ui.tab.roadmap.short', icon: 'roadmap' },
     { id: 'lessons', labelKey: 'ui.tab.lessons', icon: 'book' },
     { id: 'practice', labelKey: 'ui.tab.practice', icon: 'target' },
     { id: 'exam', labelKey: 'ui.tab.exam', icon: 'exam' },
-    { id: 'resources', labelKey: 'ui.tab.resources', icon: 'book' },
-    { id: 'errors', labelKey: 'ui.tab.errors', icon: 'errors' }
+    { id: 'resources', labelKey: 'ui.tab.resources', shortKey: 'ui.tab.resources.short', icon: 'book' },
+    { id: 'errors', labelKey: 'ui.tab.errors', shortKey: 'ui.tab.errors.short', icon: 'errors' }
   ];
 
-  /** Localised label of a tab id. */
+  /** Localised (full) label of a tab id. */
   function tabLabel(id) {
     for (var i = 0; i < TABS.length; i++) if (TABS[i].id === id) return t(TABS[i].labelKey);
     return id;
@@ -394,14 +430,19 @@
   function renderTabs(active) {
     var markup = TABS.map(function (tb) {
       var isActive = tb.id === active;
+      var full = t(tb.labelKey);
+      var label = tb.shortKey ? t(tb.shortKey) : full;
       // shrink-0 + whitespace-nowrap: on a 375px screen the six tabs are wider
       // than the viewport, so the strip must scroll rather than squash labels.
+      // On desktop the compact label + tighter padding/gaps make all six fit
+      // inside the ~755px the header leaves for the nav.
       return '<button type="button" role="tab" data-tab="' + tb.id + '" aria-selected="' + isActive + '" ' +
-        'class="group inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap px-3 py-1.5 rounded-lg text-[13px] font-semibold transition ' +
+        'title="' + esc(full) + '" aria-label="' + esc(full) + '" ' +
+        'class="group inline-flex shrink-0 items-center gap-1 whitespace-nowrap px-2.5 py-1.5 rounded-lg text-[13px] font-semibold transition ' +
         (isActive
           ? 'bg-brand-600 text-white shadow-sm'
           : 'text-slate-600 hover:bg-slate-100 hover:text-slate-800') + '">' +
-        icon(tb.icon, 'w-4 h-4') + esc(t(tb.labelKey)) + '</button>';
+        icon(tb.icon, 'w-4 h-4') + esc(label) + '</button>';
     }).join('');
 
     html(el('tab-nav'), markup);
@@ -444,11 +485,42 @@
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     }
     if (I) box.setAttribute('title', t('ui.lang.tooltip'));
+    // The modal's × button is part of the interface too: «Закрыть» in RU/MIX,
+    // «Close» in EN — and it must follow a language switch while the modal is
+    // open (rerenderCurrent() calls this before reopening the modal).
+    var mc = el('modal-close');
+    if (mc) mc.setAttribute('aria-label', t('ui.modal.close'));
     // Screen readers should follow the interface language too.
     if (document.documentElement) document.documentElement.lang = lang;
   }
 
   /* ================= lesson rendering (shared) ================= */
+
+  /**
+   * Read-time in minutes, for the «≈ N мин» / «≈ N min» badge.
+   *
+   * Most lessons carry `readTime` ("5 мин") — parse the number out of it.
+   * The grant/boost cards have no such field; for those, estimate from the
+   * text volume (~1600 characters per minute) so no card ever renders a bare
+   * «≈». The unit itself comes from i18n (ui.readTime), never from the data.
+   *
+   * @param {Object} lesson a lesson resolved with Ll()
+   * @returns {number} minutes, always >= 1
+   */
+  function lessonReadMin(lesson) {
+    var raw = lesson && lesson.readTime != null ? String(lesson.readTime) : '';
+    var m = raw.match(/\d+/);
+    var n = m ? parseInt(m[0], 10) : 0;
+    if (n >= 1) return n;
+    var chars = 0;
+    chars += stripHtml(lesson && lesson.title).length;
+    chars += stripHtml(lesson && lesson.summary).length;
+    var secs = (lesson && lesson.sections) || [];
+    for (var i = 0; i < secs.length; i++) {
+      chars += stripHtml(secs[i].title).length + stripHtml(secs[i].content).length;
+    }
+    return Math.max(1, Math.round(chars / 1600));
+  }
 
   var SECTION_STYLE = {
     theory: {
@@ -487,9 +559,9 @@
       '<div class="flex flex-wrap items-center gap-2 mb-3">' +
       subjectBadge(lesson.subject) +
       badge(lesson.topic, 'bg-slate-100 text-slate-600 border-slate-200') +
-      badge(t('ui.readTime', { v: lesson.readTime }), 'bg-slate-100 text-slate-500 border-slate-200') +
+      badge(t('ui.readTime', { n: lessonReadMin(lesson) }), 'bg-slate-100 text-slate-500 border-slate-200') +
       '</div>' +
-      '<h3 class="text-xl font-bold text-slate-800 leading-snug mb-2">' + esc(lesson.title) + '</h3>' +
+      // The title lives in #modal-title — no second H1 inside the body.
       '<p class="text-sm text-slate-600 bg-slate-50 border border-slate-200 rounded-xl p-3 mb-4">' +
       icon('bulb', 'w-4 h-4 inline -mt-0.5 text-brand-500 ') + esc(lesson.summary) + '</p>' +
       '<div class="space-y-3">' + lessonSectionsHtml(lesson) + '</div>' +
@@ -508,14 +580,42 @@
 
   /* ================= question card (shared, read-only breakdown) ================= */
 
+  var OPT_LETTERS = ['A', 'B', 'C', 'D', 'E'];
+
+  /** The letter an option chip prints for option i — one rule everywhere. */
+  function optLetter(q, i) {
+    var o = q && q.options ? q.options[i] : null;
+    var m = typeof o === 'string' ? o.match(/^\s*([A-E])\)/) : null;
+    return m ? m[1] : (OPT_LETTERS[i] || '');
+  }
+
+  /**
+   * Explanation texts open with the answer's own label — «C — …»,
+   * «Вариант B …», «C) …», «Option C — …». The card heading now names the
+   * letter itself («Почему верный вариант C —»), so the label is stripped
+   * here instead of repeated («Почему верный вариант Вариант C —»).
+   * A label that is part of the sentence ("B states the change…") stays.
+   *
+   * @param {string} text resolved explanation.correct
+   * @returns {string} the text without its leading answer label
+   */
+  function stripAnswerLabel(text) {
+    if (text == null) return '';
+    var s = String(text);
+    var m = s.match(/^\s*(?:Вариант|Option|Ответ|Answer)\s+\(?\s*[A-E]\s*\)?\s*/);
+    if (m) return s.slice(m[0].length);
+    m = s.match(/^\s*\(?\s*[A-E]\s*(?:\)|[—–\-:.])\s*/);
+    if (m) return s.slice(m[0].length);
+    return s;
+  }
+
   function questionBodyHtml(rawQ, opts) {
     opts = opts || {};
     var q = Lq(rawQ) || rawQ;
-    var letters = ['A', 'B', 'C', 'D', 'E'];
     var options = q.options || [];
     var optsHtml = options.map(function (o, i) {
       var isCorrect = i === q.correctIndex;
-      var letter = o.match(/^\s*([A-E])\)/) ? o.match(/^\s*([A-E])\)/)[1] : letters[i];
+      var letter = optLetter(q, i);
       var text = o.replace(/^\s*[A-E]\)\s*/, '');
       var cls = isCorrect
         ? 'border-emerald-300 bg-emerald-50'
@@ -544,8 +644,8 @@
       '<div class="space-y-2">' + optsHtml + '</div>' +
       '<div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4">' +
       '<div class="flex items-center gap-2 mb-2 text-emerald-800 font-bold text-sm">' +
-      icon('check', 'w-4 h-4') + ' ' + esc(t('ui.q.whyCorrect')) + '</div>' +
-      '<div class="text-sm text-emerald-900 leading-relaxed">' + (expl.correct || '') + '</div>' +
+      icon('check', 'w-4 h-4') + ' ' + esc(t('ui.q.whyCorrect', { letter: optLetter(q, q.correctIndex) })) + '</div>' +
+      '<div class="text-sm text-emerald-900 leading-relaxed">' + stripAnswerLabel(expl.correct) + '</div>' +
       '</div>' +
       (distractors ?
         '<div class="rounded-xl border border-slate-200 bg-slate-50 p-4">' +
@@ -615,6 +715,7 @@
     wrapTables: wrapTables,
     mathTarget: mathTarget,
     toast: toast,
+    clearToasts: clearToasts,
     openModal: openModal,
     closeModal: closeModal,
     icon: icon,
@@ -638,7 +739,10 @@
     Ll: Ll,
     Loq: Loq,
     lessonSectionsHtml: lessonSectionsHtml,
+    lessonReadMin: lessonReadMin,
     openLesson: openLesson,
+    optLetter: optLetter,
+    stripAnswerLabel: stripAnswerLabel,
     questionBodyHtml: questionBodyHtml,
     openQuestionDetail: openQuestionDetail,
     downloadReport: downloadReport,

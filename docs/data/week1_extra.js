@@ -56,12 +56,12 @@
           {
             mix: "A, D — нагнетающая лексика ('Disastrous', 'Cripple', 'Forced to Crawl').",
             en: "A and D rely on alarming wording ('disastrous', 'cripple', 'forced to crawl').",
-            ru: "A и D — нагнетающая лексика: 'disastrous' (катастрофический), 'cripple' (калечить), 'forced to crawl' (вынуждены ползти)."
+            ru: "A и D — нагнетающая лексика: в A «изувечили» и «ради ничтожной выгоды» (выгода показана мизерной), в D «вынуждены ползти» — эмоции вместо фактов отчёта."
           },
           {
             mix: "C — рекламное преувеличение ('Brilliant', 'Transforms... Overnight').",
             en: "C is advertising exaggeration ('brilliant', 'transforms… overnight').",
-            ru: "C — рекламное преувеличение: 'brilliant' (блестящий), 'transforms… overnight' (преобразует за одну ночь)."
+            ru: "C — рекламное преувеличение: «Блестящий» и «за одну ночь преобразил» — обещание мгновенного чуда вместо данных отчёта."
           }
         ]
       }
@@ -508,9 +508,9 @@
       difficulty: "medium",
       isMock: false,
       question: {
-        mix: "A school is choosing a laptop supplier using strict priority order: (1) Delivery within 5 days, (2) Warranty at least 3 years, (3) Lowest price per unit.\\n• Supplier A: 3 days, 2-year warranty, 180,000 tenge\\n• Supplier B: 5 days, 3-year warranty, 210,000 tenge\\n• Supplier C: 7 days, 4-year warranty, 175,000 tenge\\n• Supplier D: 4 days, 3-year warranty, 195,000 tenge\\n\\nWhich supplier must the school choose?",
-        en: "A school is choosing a laptop supplier by strict priority order: (1) delivery within 5 days, (2) warranty of at least 3 years, (3) lowest price per unit.\\n• Supplier A: 3 days, 2-year warranty, 180,000 tenge\\n• Supplier B: 5 days, 3-year warranty, 210,000 tenge\\n• Supplier C: 7 days, 4-year warranty, 175,000 tenge\\n• Supplier D: 4 days, 3-year warranty, 195,000 tenge\\n\\nWhich supplier must the school choose?",
-        ru: "Школа выбирает поставщика ноутбуков по строгой последовательности критериев: (1) доставка в срок до 5 дней, (2) гарантия не менее 3 лет, (3) минимальная цена за единицу.\\n• Поставщик A: 3 дня, гарантия 2 года, 180 000 тенге\\n• Поставщик B: 5 дней, гарантия 3 года, 210 000 тенге\\n• Поставщик C: 7 дней, гарантия 4 года, 175 000 тенге\\n• Поставщик D: 4 дня, гарантия 3 года, 195 000 тенге\\n\\nКакого поставщика обязана выбрать школа?"
+        mix: "A school is choosing a laptop supplier using strict priority order: (1) Delivery within 5 days, (2) Warranty at least 3 years, (3) Lowest price per unit.<br>• Supplier A: 3 days, 2-year warranty, 180,000 tenge<br>• Supplier B: 5 days, 3-year warranty, 210,000 tenge<br>• Supplier C: 7 days, 4-year warranty, 175,000 tenge<br>• Supplier D: 4 days, 3-year warranty, 195,000 tenge<br><br>Which supplier must the school choose?",
+        en: "A school is choosing a laptop supplier by strict priority order: (1) delivery within 5 days, (2) warranty of at least 3 years, (3) lowest price per unit.<br>• Supplier A: 3 days, 2-year warranty, 180,000 tenge<br>• Supplier B: 5 days, 3-year warranty, 210,000 tenge<br>• Supplier C: 7 days, 4-year warranty, 175,000 tenge<br>• Supplier D: 4 days, 3-year warranty, 195,000 tenge<br><br>Which supplier must the school choose?",
+        ru: "Школа выбирает поставщика ноутбуков по строгой последовательности критериев: (1) доставка в срок до 5 дней, (2) гарантия не менее 3 лет, (3) минимальная цена за единицу.<br>• Поставщик A: 3 дня, гарантия 2 года, 180 000 тенге<br>• Поставщик B: 5 дней, гарантия 3 года, 210 000 тенге<br>• Поставщик C: 7 дней, гарантия 4 года, 175 000 тенге<br>• Поставщик D: 4 дня, гарантия 3 года, 195 000 тенге<br><br>Какого поставщика обязана выбрать школа?"
       },
       options: [
         { mix: "A) Supplier A", en: "A) Supplier A", ru: "A) Поставщик A" },
@@ -617,9 +617,9 @@
         },
                 distractors: [
           {
-            mix: "A, D — ошибки в вычитании $47 - 23$.",
-            en: "A and D come from an error in subtracting $47 - 23$.",
-            ru: "A и D — ошибки при вычитании $47 - 23$."
+            mix: "A, D — вычитание верное ($47 - 23 = 24$); ошибка в следующем шаге: A — результат $24$ поделили на 2, D — умножили на 2.",
+            en: "A and D — the subtraction is right ($47 - 23 = 24$); the slip comes afterwards: A halves the $24$, D doubles it.",
+            ru: "A и D — само вычитание верное ($47 - 23 = 24$); ошибка в следующем шаге: A — результат $24$ поделили на 2, D — умножили на 2."
           }
         ]
       }

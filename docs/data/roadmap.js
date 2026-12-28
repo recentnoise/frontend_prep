@@ -70,7 +70,7 @@
         },
         subject: "CT",
         topic: "Tone & Neutrality",
-        lessons: ["w1-ct-1"],
+        lessons: ["w1-ct-1", "gcl-lesson-1"],
         questionTags: ["Tone & Neutrality"],
         task: {
           ru: "Научиться вычёркивать эмоциональные варианты за 20 секунд. Прочитать конспект и решить все 6 вопросов темы — они должны уйти на «уверенно верно».",
@@ -88,7 +88,7 @@
         },
         subject: "CT",
         topic: "Data & Number Traps",
-        lessons: ["w1-ct-2"],
+        lessons: ["w1-ct-2", "d26ct-lesson-1"],
         questionTags: ["Data & Number Traps"],
         task: {
           ru: "Четыре приёма манипуляции числами: обрезанная ось, mean vs median, per capita, база процента. 9 вопросов темы.",
@@ -106,7 +106,7 @@
         },
         subject: "Math",
         topic: "Mental Algebra",
-        lessons: ["w1-m-1", "w5m-lesson-1"],
+        lessons: ["w1-m-1", "w5m-lesson-1", "d26m-lesson-1", "gml-lesson-2"],
         questionTags: ["Mental Algebra"],
         task: {
           ru: "Разность квадратов и её четвёртая степень, многоэтажные дроби методом раскрутки. Боевой буст: корни $\\sqrt[4]{x}$ и группировка дробей. Все задачи решаются в уме.",
@@ -124,7 +124,7 @@
         },
         subject: "CT",
         topic: "Counterexamples & Criteria",
-        lessons: ["w1-ct-3"],
+        lessons: ["w1-ct-3", "d26ct-lesson-2"],
         questionTags: ["Counterexamples & Criteria"],
         task: {
           ru: "Один контрпример рушит утверждение «All X are Y». Плюс таблицы решений с приоритетами. 7 вопросов.",
@@ -142,7 +142,7 @@
         },
         subject: "Math",
         topic: "Quick Math Wins",
-        lessons: ["w1-m-2"],
+        lessons: ["w1-m-2", "d26m-lesson-2", "gml-lesson-1"],
         questionTags: ["Quick Math Wins"],
         task: {
           ru: "Четыре типа задач, которые решаются в две строчки: последовательные проценты, подстановка в функцию, обратная функция, перпендикулярные векторы.",
@@ -213,7 +213,7 @@
         },
         subject: "CT",
         topic: "Argument Structure",
-        lessons: ["w2-ct-1"],
+        lessons: ["w2-ct-1", "d26ct-lesson-3"],
         questionTags: ["Argument Structure"],
         task: {
           ru: "Индикаторы вывода (therefore, thus, so) и как не спутать посылку с выводом. Ловушки в формулировках вопросов.",
@@ -231,7 +231,7 @@
         },
         subject: "CT",
         topic: "Assumptions",
-        lessons: ["w2-ct-2", "ct-1", "w2x-ct-1"],
+        lessons: ["w2-ct-2", "ct-1", "w2x-ct-1", "gcl-lesson-3"],
         questionTags: ["Assumptions"],
         task: {
           ru: "Negation Test: отрицаем вариант → вывод рассыпался? Тогда это necessary assumption. 2 вопроса из банка.",
@@ -303,7 +303,7 @@
         },
         subject: "CT + Math",
         topic: "",
-        lessons: ["w2x-math-3"],
+        lessons: ["w2x-math-3", "gml-lesson-3"],
         questionTags: ["Argument Structure", "Assumptions", "Progressions",
                        "Evaluating Evidence", "Logs & Powers", "Coordinate & Quadratics"],
         task: {
@@ -392,7 +392,7 @@
         },
         subject: "Math",
         topic: "Inequalities & Modulus",
-        lessons: ["w3-math-1", "w3x-math-1"],
+        lessons: ["w3-math-1", "w3x-math-1", "d26m-lesson-3"],
         questionTags: ["Inequalities & Modulus"],
         task: {
           ru: "ОДЗ: $\\log_b x$ существует только при $x > 0$. Модуль раскрывается через два случая. Проверка каждого корня.",
@@ -410,7 +410,7 @@
         },
         subject: "CT",
         topic: "Formal Logic",
-        lessons: ["w3-ct-3", "w3x-ct-3"],
+        lessons: ["w3-ct-3", "w3x-ct-3", "gcl-lesson-2"],
         questionTags: ["Formal Logic", "Logic"],
         task: {
           ru: "Валидность vs strength, modus ponens / tollens, affirming the consequent. «A unless B» как логическая связка.",
@@ -552,7 +552,7 @@
         },
         subject: "Math",
         topic: "Optimization & Logic Math",
-        lessons: ["w4-math-2", "w4x-math-2"],
+        lessons: ["w4-math-2", "w4x-math-2", "gml-lesson-4"],
         questionTags: ["Optimization & Logic Math"],
         task: {
           ru: "Вершина параболы $x = -\\frac{b}{2a}$ как максимум прибыли. Задачи на расписание матчей и раунды.",

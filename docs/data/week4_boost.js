@@ -179,9 +179,9 @@
         en: "Points $A$ and $B$ have coordinates $A(1, -2, 3)$ and $B(3, 4, 0)$. Find the magnitude of $\\overrightarrow{AB}$."
       },
       options: {
-        ru: ["A) $5$", "B) $7$", "C) $\\sqrt{29}$", "D) $49$", "E) $\\sqrt{41}$"],
-        mix: ["A) $5$", "B) $7$", "C) $\\sqrt{29}$", "D) $49$", "E) $\\sqrt{41}$"],
-        en: ["A) $5$", "B) $7$", "C) $\\sqrt{29}$", "D) $49$", "E) $\\sqrt{41}$"]
+        ru: ["A) $5$", "B) $7$", "C) $\\sqrt{17}$", "D) $49$", "E) $\\sqrt{41}$"],
+        mix: ["A) $5$", "B) $7$", "C) $\\sqrt{17}$", "D) $49$", "E) $\\sqrt{41}$"],
+        en: ["A) $5$", "B) $7$", "C) $\\sqrt{17}$", "D) $49$", "E) $\\sqrt{41}$"]
       },
       correctIndex: 1,
       explanation: {
@@ -221,9 +221,9 @@
           en: "C — $\\cos\\theta = \\frac{1\\cdot 0 + 1\\cdot 1 + 0\\cdot 1}{\\sqrt{2}\\cdot\\sqrt{2}} = \\frac{1}{2} \\implies \\theta = 60^\\circ$."
         },
         distractors: {
-          ru: ["A — перепутали $\\cos 60^\\circ = 1/2$ и $\\sin 30^\\circ = 1/2$; B — забыли $\\sqrt{2}\\cdot\\sqrt{2}=2$."],
-          mix: ["A — перепутали $\\cos 60^\\circ$ и $\\sin 30^\\circ$."],
-          en: ["A — confused $\\cos 60^\\circ = 1/2$ with $30^\\circ$."]
+          ru: ["A — нашли $30^\\circ$: считали угол по синусу ($\\sin 30^\\circ = 1/2$), но здесь $\\cos\\theta = 1/2 \\implies \\theta = 60^\\circ$ (одно и то же значение $1/2$ — это $60^\\circ$ для косинуса и $30^\\circ$ для синуса); B — забыли $\\sqrt{2}\\cdot\\sqrt{2}=2$."],
+          mix: ["A — $30^\\circ$: угол считали по синусу ($\\sin 30^\\circ = 1/2$), но $\\cos\\theta = 1/2 \\implies \\theta = 60^\\circ$."],
+          en: ["A — $30^\\circ$: the angle was read off the sine ($\\sin 30^\\circ = 1/2$), but $\\cos\\theta = 1/2$ gives $\\theta = 60^\\circ$."]
         }
       }
     },
@@ -239,9 +239,9 @@
         en: "Vector $\\vec{u} = (2, -1, 2)$ makes an angle of $120^\\circ$ with a unit vector $\\vec{v}$. What is $\\vec{u} \\cdot \\vec{v}$?"
       },
       options: {
-        ru: ["A) $3$", "B) $\\frac{3}{2}$", "C) $-\\frac{3\\sqrt{3}}{2}$", "D) $-\\frac{3}{2}$", "E) $-3$"],
-        mix: ["A) $3$", "B) $\\frac{3}{2}$", "C) $-\\frac{3\\sqrt{3}}{2}$", "D) $-\\frac{3}{2}$", "E) $-3$"],
-        en: ["A) $3$", "B) $\\frac{3}{2}$", "C) $-\\frac{3\\sqrt{3}}{2}$", "D) $-\\frac{3}{2}$", "E) $-3$"]
+        ru: ["A) $3$", "B) $\\frac{3}{2}$", "C) $\\frac{3\\sqrt{3}}{2}$", "D) $-\\frac{3}{2}$", "E) $-3$"],
+        mix: ["A) $3$", "B) $\\frac{3}{2}$", "C) $\\frac{3\\sqrt{3}}{2}$", "D) $-\\frac{3}{2}$", "E) $-3$"],
+        en: ["A) $3$", "B) $\\frac{3}{2}$", "C) $\\frac{3\\sqrt{3}}{2}$", "D) $-\\frac{3}{2}$", "E) $-3$"]
       },
       correctIndex: 3,
       explanation: {

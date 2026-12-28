@@ -165,7 +165,7 @@
 
       '<div class="mt-4">' + UI.card('<div class="p-5">' +
         '<h3 class="font-bold text-slate-700 text-sm mb-3">' + esc(t('tr.setup.step2')) +
-        (practice.topic ? '' : ' <span class="font-normal text-slate-400">(' + esc(t('tr.setup.step2Hint')) + '</span>') + '</h3>' +
+        (practice.topic ? '' : ' <span class="font-normal text-slate-400">(' + esc(t('tr.setup.step2Hint')) + ')</span>') + '</h3>' +
         '<div class="flex flex-wrap gap-2">' +
         '<button type="button" data-topic="" class="cdp-topic px-3.5 py-2 rounded-xl border text-sm font-semibold transition ' +
         (!practice.topic ? 'border-brand-400 bg-brand-600 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-brand-300') +
@@ -209,6 +209,11 @@
   function renderQuestion() {
     var q = practice.queue[practice.index];
     if (!q) { renderPracticeSummary(); return; }
+
+    // A toast belongs to the question that raised it («Добавлено в Банк
+    // ошибок» after a wrong answer): drop it before the next one paints,
+    // so Q2 never shows two stacked plaques.
+    UI.clearToasts();
 
     practice.answered = false;
     practice.answeredMs = 0;
@@ -444,8 +449,8 @@
       '<div class="cdp-fade-up mt-3 space-y-3">' +
       '<div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4">' +
       '<div class="flex items-center gap-2 mb-2 text-emerald-800 font-bold text-sm">' +
-      icon('check', 'w-4 h-4') + ' ' + esc(t('ui.q.whyCorrect')) + '</div>' +
-      '<div class="text-sm text-emerald-900 leading-relaxed">' + (expl.correct || '') + '</div></div>' +
+      icon('check', 'w-4 h-4') + ' ' + esc(t('ui.q.whyCorrect', { letter: UI.optLetter(lq, lq.correctIndex) })) + '</div>' +
+      '<div class="text-sm text-emerald-900 leading-relaxed">' + UI.stripAnswerLabel(expl.correct) + '</div></div>' +
       (distractors ?
         '<div class="rounded-xl border border-slate-200 bg-slate-50 p-4">' +
         '<div class="flex items-center gap-2 mb-2 text-slate-700 font-bold text-sm">' +
@@ -465,7 +470,37 @@
         ' ' + icon('arrowRight', 'w-4 h-4 inline -mt-0.5');
     }
     var manual = UI.el('btn-manual-error');
-    if (manual && correct && !S.inErrorBank(q.id)) manual.classList.remove('hidden');
+    if (manual) { manual.classList.remove('hidden'); syncBankButton(q); }
+  }
+
+  /**
+   * «В Банк ошибок» — one scheme, no inversion. The old logic hid the button
+   * after a WRONG answer (the question was auto-added anyway) and showed it
+   * after a CORRECT one, which read as «the bank button appears when you are
+   * right». Now the label mirrors the bank state instead:
+   *
+   *   - before Check                     → hidden (nothing to decide yet);
+   *   - after Check, question OUTSIDE   → amber «В Банк ошибок»: the manual
+   *     add (a correct answer normally lands here);
+   *   - after Check, question INSIDE    → muted «Уже в Банке ошибок»: a wrong
+   *     answer auto-adds it, or the user just added it by hand; clicking only
+   *     re-announces that (tr.q.toastAlready).
+   *
+   * So after any answer the button is visible and always tells the truth
+   * about what the bank holds.
+   */
+  function syncBankButton(q) {
+    var manual = UI.el('btn-manual-error');
+    if (!manual || !q) return;
+    if (S.inErrorBank(q.id)) {
+      manual.className = 'px-4 py-2.5 rounded-xl font-semibold text-sm ' +
+        'bg-slate-100 text-slate-500 border border-slate-200 transition';
+      manual.innerHTML = icon('check', 'w-4 h-4 inline -mt-0.5') + ' ' + esc(t('tr.q.inBank'));
+    } else {
+      manual.className = 'px-4 py-2.5 rounded-xl font-semibold text-sm ' +
+        'bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 transition';
+      manual.innerHTML = icon('plus', 'w-4 h-4 inline -mt-0.5') + ' ' + esc(t('tr.q.toBank'));
+    }
   }
 
   function addErrorManually() {
@@ -474,8 +509,7 @@
     if (S.inErrorBank(q.id)) { UI.toast(t('tr.q.toastAlready'), 'info'); return; }
     S.addError(q.id, 'manual', { correct: true });
     UI.toast(t('tr.q.toastAddManual'), 'ok');
-    var manual = UI.el('btn-manual-error');
-    if (manual) manual.classList.add('hidden');
+    syncBankButton(q);   // flip to «Уже в Банке ошибок» — the button stays
   }
 
   function nextQuestion() {
@@ -689,7 +723,7 @@
         '<div class="flex items-center gap-2 text-xs text-slate-500">' +
         '<span class="font-semibold text-slate-700">' + m.score + '/' + m.total + '</span>' +
         '<span>' + pct + '%</span>' +
-        (m.oqWords ? '<span>· OQ ' + m.oqWords + ' ' + esc(t('ui.words')) + '</span>' : '') +
+        (m.oqWords ? '<span>· OQ ' + esc(t('ex.oq.words', { n: m.oqWords })) + '</span>' : '') +
         '<span>· ' + S.fmtSec(m.msUsed) + '</span></div>' +
         '<div class="mt-1">' + UI.progressBar(pct, pct >= 80 ? 'bg-emerald-500' : pct >= 50 ? 'bg-amber-500' : 'bg-rose-500') + '</div>' +
         '</div>' +
@@ -979,7 +1013,7 @@
         'text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-300 focus:border-brand-400">' +
         esc(draft) + '</textarea>' +
         '<div class="mt-2 flex items-center justify-between text-xs">' +
-        '<span id="oq-words" class="font-semibold text-slate-500">0 ' + esc(t('ui.words')) + '</span>' +
+        '<span id="oq-words" class="font-semibold text-slate-500">' + esc(t('ex.oq.words', { n: 0 })) + '</span>' +
         '<span class="text-slate-400">' + esc(t('ex.oq.advice')) + '</span>' +
         '</div>' +
         '</div>') +

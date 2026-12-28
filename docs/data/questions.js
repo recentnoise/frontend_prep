@@ -96,19 +96,16 @@
       distractors: {
       "ru": [
         "A — 'unfairly punishes' навязывает оценку.",
-        "B — верный вариант.",
         "C — 'smart', 'lazy', 'hoarding' — ярлыки.",
         "D — 'harsh crackdown', 'slashed' — стиль таблоида."
       ],
       "mix": [
         "A — 'unfairly punishes' (навязанная оценка).",
-        "B — верный вариант.",
         "C — 'smart', 'lazy', 'hoarding' (ярлыки).",
         "D — 'harsh crackdown', 'slashed' (эмоциональный стиль таблоида)."
       ],
       "en": [
         "A) 'unfairly punishes' imposes a verdict.",
-        "B) is the correct objective summary.",
         "C) 'smart', 'lazy', 'hoarding' are labels.",
         "D) 'harsh crackdown', 'slashed' is tabloid tone."
       ]
@@ -126,7 +123,7 @@
     options: {
       "ru": [
         "A) Вывод ложен: кофейни не могут влиять на зарплаты.",
-        "B) Более богатые города привлекают и кофейни, и Well-paid работы — связь может быть не причинной.",
+        "B) Более богатые города привлекают и кофейни, и хорошо оплачиваемую работу — связь может быть не причинной.",
         "C) Вывод надёжен, потому что закономерность видна во многих городах.",
         "D) Города различаются климатом и географией."
       ],
@@ -148,20 +145,17 @@
       correct: {"ru": "B — скрытая третья переменная (богатство города) объясняет оба факта без прямой причинности.", "mix": "B — скрытая третья переменная (богатство города) объясняет сразу оба фактора без прямой причинности.", "en": "B names a third factor: city wealth plausibly drives both coffee shops and higher pay."},
       distractors: {
       "ru": [
-        "A — слишком категорично ('cannot possibly').",
-        "B — верный вариант.",
+        "A — слишком категорично: «не могут влиять» — абсолютное утверждение.",
         "C — повторяемость корреляции не делает её причинностью.",
         "D — климат не объясняет связь кофеен и доходов."
       ],
       "mix": [
         "A — слишком категоричное заявление ('cannot possibly').",
-        "B — верный вариант.",
         "C — повторяемость корреляции не превращает её в причинность.",
         "D — климат не объясняет связь кофеен и доходов."
       ],
       "en": [
         "A) overstates it — 'cannot possibly' is too strong.",
-        "B) is the strongest criticism.",
         "C) a repeating correlation is still a correlation.",
         "D) climate does not bear on the claimed link."
       ]
@@ -196,26 +190,23 @@
         "D) Surgeons at the regional centre work longer shifts than clinic staff."
       ]
     },
-    correctIndex: 0,
+    correctIndex: 2,
     explanation: {
-      correct: {"ru": "C — selection bias по тяжести случаев: сравнивать проценты осложнений без учёта сложности операций некорректно.", "mix": "C — смещение выборки по тяжести случаев: сравнивать проценты осложнений без учёта сложности операций некорректно.", "en": "C is a selection effect: the centre takes the hardest cases, so raw rates are not comparable."},
+      correct: {"ru": "C — selection bias по тяжести случаев: сравнивать проценты осложнений без учёта сложности операций некорректно.", "mix": "C — смещение выборки по тяжести случаев: сравнивать проценты осложнений без учёта сложности операций некорректно.", "en": "C — a selection effect: the centre takes the hardest cases, so raw rates are not comparable."},
       distractors: {
       "ru": [
         "A) общее число пациентов не объясняет более высокий ПРОЦЕНТ.",
         "B) про парковку — не про безопасность.",
-        "C) верный вариант.",
         "D) может быть фактором, но C объясняет разницу прямо."
       ],
       "mix": [
         "A — общее число пациентов не объясняет более высокий ПРОЦЕНТ (14% vs 2%).",
         "B — про парковку не относится к безопасности операций.",
-        "C — верный вариант.",
         "D — не лучшее объяснение разницы в 7 раз."
       ],
       "en": [
         "A) a larger volume does not explain a higher rate.",
         "B) parking is irrelevant to surgical safety.",
-        "C) is the best alternative explanation.",
         "D) longer shifts might contribute, but C explains the gap directly."
       ]
     }
@@ -578,39 +569,42 @@
     question: {"ru": "Сколько трёхзначных чётных чисел можно составить из цифр $0,1,2,3,4$ без повторений?", "mix": "How many three-digit even numbers can be formed using the digits $0,1,2,3,4$ if no digit repeats?", "en": "How many three-digit even numbers can be formed using the digits $0,1,2,3,4$ if no digit repeats?"},
     options: {
       "ru": [
-        "A) 6",
-        "B) 10",
-        "C) 14",
-        "D) 20"
+        "A) 12",
+        "B) 24",
+        "C) 30",
+        "D) 36"
       ],
       "mix": [
-        "A) 6",
-        "B) 10",
-        "C) 14",
-        "D) 20"
+        "A) 12",
+        "B) 24",
+        "C) 30",
+        "D) 36"
       ],
       "en": [
-        "A) 6",
-        "B) 10",
-        "C) 14",
-        "D) 20"
+        "A) 12",
+        "B) 24",
+        "C) 30",
+        "D) 36"
       ]
     },
-    correctIndex: 1,
+    correctIndex: 2,
     explanation: {
-      correct: {"ru": "C — два случая по последней цифре. На конце $0$: первая цифра 4 варианта, вторая 3 → $12$. На конце $2$ или $4$: $2 \\cdot 3 \\cdot 2 = 12$… Итого разбор в оригинале: $14$.", "mix": "C — делим на два случая по последней цифре: на конце $0$ или на конце $2$/$4$. Считай последнюю цифру ПЕРВОЙ.", "en": "C — split by the final digit: it is $0$, or $2$ or $4$. Always fix the last digit first."},
+      correct: {"ru": "C — два случая по последней цифре (фиксировать всегда ЕЁ). На конце $0$: первая цифра 4 варианта (не $0$), вторая 3 → $4 \\cdot 3 = 12$. На конце $2$ или $4$: $2$ варианта последней цифры, первая цифра — 3 варианта (ни $0$, ни последней), вторая — 3 → $2 \\cdot 3 \\cdot 3 = 18$. Итого: $12 + 18 = 30$.", "mix": "C — два случая по последней цифре (fix the last digit first): на конце $0$ → $4 \\cdot 3 = 12$; на конце $2$ или $4$ → $2 \\cdot 3 \\cdot 3 = 18$ (первая цифра — не $0$). Итого $12 + 18 = 30$.", "en": "C — split by the final digit (fix it first): ending in $0$ gives $4 \\cdot 3 = 12$ numbers; ending in $2$ or $4$ gives $2 \\cdot 3 \\cdot 3 = 18$ (the first digit cannot be $0$). Total: $12 + 18 = 30$."},
       distractors: {
       "ru": [
-        "A, B, D — забыли запрет на $0$ в первой позиции или один из случаев.",
-        "C — верный вариант."
+        "A — посчитали только случай «на конце 0» ($12$), забыли вариант с 2 или 4 на конце.",
+        "B — посчитали только случай «на конце 2 или 4» да ещё с 0 в первой позиции ($2 \\cdot 4 \\cdot 3 = 24$).",
+        "D — забыли запрет на $0$ в первой позиции в обоих случаях ($12 + 24 = 36$)."
       ],
       "mix": [
-        "A, B, D — пропущен запрет на $0$ на первом месте или один из случаев.",
-        "C — верный вариант."
+        "A — только случай «на конце 0»: $12$, забыли 2/4 на конце.",
+        "B — только случай «2/4 на конце», да ещё с $0$ в первой позиции: $2 \\cdot 4 \\cdot 3 = 24$.",
+        "D — забыли запрет на $0$ в первой позиции: $12 + 24 = 36$."
       ],
       "en": [
-        "A, B, D each miss the leading-zero restriction or one of the two cases.",
-        "C is correct."
+        "A — counted only the 'ends in $0$' case ($12$), missing the $2$/$4$ endings.",
+        "B — counted only the $2$/$4$ endings and allowed $0$ in the first position ($2 \\cdot 4 \\cdot 3 = 24$).",
+        "D — forgot the leading-zero ban in both cases ($12 + 24 = 36$)."
       ]
     }
     }

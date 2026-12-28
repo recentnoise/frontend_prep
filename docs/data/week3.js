@@ -385,7 +385,7 @@
           }
         },
         {
-          type: "trap",
+          type: "theory",
           title: {
             ru: "3. Раскрытие простых неравенств с модулем",
             mix: "3. Быстрое раскрытие $|A| < c$ и $|A| > c$",
@@ -1309,7 +1309,7 @@
       difficulty: "medium",
       isMock: false,
       question: {
-        ru: "В прямоугольном треугольнике $ABC$ угол $C = 90^\\circ$ и $\\angle A = 2\\angle B$. Если гипотенуза $AB = 12\\text{ см}$, найдите площадь треугольника $ABC$.",
+        ru: "В прямоугольном треугольнике $ABC$ ($\\angle C = 90^\\circ$) угол $A = 2\\angle B$. Если гипотенуза $AB = 12\\text{ см}$, найдите площадь треугольника $ABC$.",
         en: "In right triangle $ABC$, $\\angle C = 90^\\circ$ and $\\angle A = 2\\angle B$. If hypotenuse $AB = 12\\text{ cm}$, find the area of triangle $ABC$."
       },
       options: {
@@ -1380,64 +1380,6 @@
         distractors: {
           ru: ["A — забыли удвоить угол $3\\alpha$.", "D — перепутали с $\\cos^2 + \\sin^2 = 1$."],
           en: ["A — forgot to double $3\\alpha$.", "D — confused with $\\cos^2 + \\sin^2 = 1$."]
-        }
-      }
-    },
-    {
-      id: "w3-q-m-9",
-      subject: "Math",
-      topic: "Geometry & Trig",
-      difficulty: "medium",
-      isMock: true,
-      question: {
-        ru: "Упростите выражение: $\\frac{\\sin(2\\alpha)}{1 + \\cos(2\\alpha)}$.",
-        en: "Simplify: $\\frac{\\sin(2\\alpha)}{1 + \\cos(2\\alpha)}$."
-      },
-      options: [
-        "A) $\\sin\\alpha$",
-        "B) $\\cos\\alpha$",
-        "C) $\\tan\\alpha$",
-        "D) $\\cot\\alpha$",
-        "E) $2\\tan\\alpha$"
-      ],
-      correctIndex: 2,
-      explanation: {
-        correct: {
-          ru: "C — $\\frac{2\\sin\\alpha\\cos\\alpha}{2\\cos^2\\alpha} = \\frac{\\sin\\alpha}{\\cos\\alpha} = \\tan\\alpha$.",
-          en: "C — $\\frac{2\\sin\\alpha\\cos\\alpha}{2\\cos^2\\alpha} = \\tan\\alpha$."
-        },
-        distractors: {
-          ru: ["D — перевёрнутая дробь."],
-          en: ["D — inverted fraction."]
-        }
-      }
-    },
-    {
-      id: "w3-q-m-10",
-      subject: "Math",
-      topic: "Geometry & Trig",
-      difficulty: "medium",
-      isMock: true,
-      question: {
-        ru: "В прямоугольном треугольнике $ABC$ ($\\angle C = 90^\\circ$) угол $A = 30^\\circ$, а меньший катет $BC = 5\\text{ см}$. Найдите периметр треугольника $ABC$.",
-        en: "In right triangle $ABC$, $\\angle C = 90^\\circ$, $\\angle A = 30^\\circ$, and the shorter leg $BC = 5\\text{ cm}$. Find the perimeter of triangle $ABC$."
-      },
-      options: [
-        "A) $15 + 5\\sqrt{3}$",
-        "B) $10 + 5\\sqrt{3}$",
-        "C) $15 + 10\\sqrt{3}$",
-        "D) $20\\sqrt{3}$",
-        "E) $15\\sqrt{3}$"
-      ],
-      correctIndex: 0,
-      explanation: {
-        correct: {
-          ru: "A — гипотенуза $AB = 10$, второй катет $AC = 5\\sqrt{3}$. Периметр: $5 + 10 + 5\\sqrt{3} = 15 + 5\\sqrt{3}$.",
-          en: "A — hypotenuse $AB = 10$, longer leg $AC = 5\\sqrt{3}$, perimeter $= 15 + 5\\sqrt{3}$."
-        },
-        distractors: {
-          ru: ["B — забыли прибавить один из катетов."],
-          en: ["B — missed one leg when summing."]
         }
       }
     }

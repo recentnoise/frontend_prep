@@ -223,18 +223,47 @@
      ============================================================ */
 
   var lessonFilter = 'all';
+  var lessonTopic = null;   // null = every topic of the chosen subject
 
-  /** Russian plural for the trap counter: 1 ловушка / 2–4 ловушки / 5+ ловушек. */
+  /**
+   * Trap counter with the correct word form: 1 ловушка / 2–4 ловушки /
+   * 5+ ловушек (EN: 1 trap / 2+ traps). The inflection lives in js/i18n.js
+   * (WORD_FORMS / wordForm) and t() fills the '{w}' placeholder from the
+   * count — the same mechanism every other card/meta label uses now.
+   */
   function trapsLabel(n) {
-    if (I && I.getLang() === 'en') return t('ap.plan.traps', { n: n }) + (n === 1 ? '' : 's');
-    return n + ' ловушк' + (n === 1 ? 'а' : n < 5 ? 'и' : 'ек');
+    return t('ap.plan.traps', { n: n });
+  }
+
+  /** Distinct topics of the lessons the current subject filter keeps, sorted. */
+  function lessonTopics(lessons) {
+    var out = [];
+    var seen = {};
+    lessons.forEach(function (l) {
+      if (lessonFilter !== 'all' && l.subject !== lessonFilter) return;
+      var tp = L(l.topic);
+      if (tp && !seen[tp]) { seen[tp] = true; out.push(tp); }
+    });
+    return out.sort();
+  }
+
+  /** Does one lesson survive both filters? (`topic` null = every topic.) */
+  function lessonMatches(l, topic) {
+    if (lessonFilter !== 'all' && l.subject !== lessonFilter) return false;
+    return !topic || L(l.topic) === topic;
   }
 
   function renderLessons(root) {
     var lessons = S.data().lessons;
-    var shown = lessons.filter(function (l) {
-      return lessonFilter === 'all' || l.subject === lessonFilter;
-    });
+
+    // The topic row mirrors the Тренажёр: chips built from the topics of the
+    // loaded lessons, combinable with the subject filter, live counts.
+    // A picked topic that leaves the visible set (a subject switch) resets to
+    // «Все» — the chip it belongs to is no longer on the row.
+    var topics = lessonTopics(lessons);
+    if (lessonTopic && topics.indexOf(lessonTopic) === -1) lessonTopic = null;
+
+    var shown = lessons.filter(function (l) { return lessonMatches(l, lessonTopic); });
 
     var filters = [
       { id: 'all', labelKey: 'ap.lessons.filterAll' },
@@ -249,6 +278,25 @@
         '">' + esc(t(f.labelKey)) + ' <span class="opacity-60 font-normal">· ' + count + '</span></button>';
     }).join('');
 
+    var chip = function (id, label, active, count) {
+      return '<button type="button" data-lesson-topic="' + esc(id) + '" ' +
+        'class="px-3.5 py-2 rounded-xl border text-sm font-semibold transition ' +
+        (active ? 'border-brand-400 bg-brand-600 text-white' : 'border-slate-200 bg-white text-slate-600 hover:border-brand-300') +
+        '">' + esc(label) + ' <span class="opacity-60 font-normal">· ' + count + '</span></button>';
+    };
+
+    var topicRow =
+      '<div class="mb-4 flex flex-wrap items-center gap-2">' +
+      '<span class="text-[11px] font-bold uppercase tracking-wide text-slate-400 mr-1">' +
+      esc(t('ap.lessons.filterTopic')) + '</span>' +
+      chip('', t('ap.lessons.filterAll'), !lessonTopic,
+        lessons.filter(function (l) { return lessonMatches(l, null); }).length) +
+      topics.map(function (tp) {
+        return chip(tp, tp, lessonTopic === tp,
+          lessons.filter(function (l) { return lessonMatches(l, tp); }).length);
+      }).join('') +
+      '</div>';
+
     var cardsHtml = shown.map(function (rawLesson) {
       var l = Ll(rawLesson);
       var traps = (rawLesson.sections || []).filter(function (s) { return s.type === 'trap'; }).length;
@@ -257,7 +305,8 @@
         '<div class="flex items-center gap-2 flex-wrap mb-2.5">' +
         UI.subjectBadge(l.subject) +
         UI.badge(l.topic, 'bg-slate-100 text-slate-600 border-slate-200') +
-        '<span class="ml-auto text-[11px] text-slate-400 font-semibold">' + esc(l.readTime) + '</span>' +
+        '<span class="ml-auto text-[11px] text-slate-400 font-semibold">' +
+        esc(t('ui.readTime', { n: UI.lessonReadMin(l) })) + '</span>' +
         '</div>' +
         '<h3 class="font-bold text-slate-800 leading-snug">' + esc(l.title) + '</h3>' +
         '<p class="text-sm text-slate-500 mt-1.5 cdp-line-clamp-3">' + esc(l.summary) + '</p>' +
@@ -275,6 +324,7 @@
       '<div class="cdp-fade-up">' +
       UI.sectionTitle(t('ap.lessons.title'), t('ap.lessons.subtitle'),
         '<div class="flex flex-wrap gap-2">' + filters + '</div>') +
+      topicRow +
       (shown.length ?
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 cdp-stagger">' + cardsHtml + '</div>' :
         UI.card(UI.emptyState(t('ap.lessons.emptyT'), t('ap.lessons.emptyS')))) +
@@ -657,6 +707,16 @@
     var lf = UI.closest(e.target, '[data-lesson-filter]');
     if (lf) {
       lessonFilter = lf.getAttribute('data-lesson-filter');
+      renderLessons(el('app-root'));
+      return;
+    }
+
+    // lesson topic filter — combinable with the subject filter above; an empty
+    // id is the «Все» reset. renderLessons() drops a topic that the new
+    // subject no longer offers.
+    var lt = UI.closest(e.target, '[data-lesson-topic]');
+    if (lt) {
+      lessonTopic = lt.getAttribute('data-lesson-topic') || null;
       renderLessons(el('app-root'));
       return;
     }

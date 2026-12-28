@@ -110,7 +110,6 @@
     /* ---- units & shared ---- */
     'ui.sec':            { ru: 'с',  en: 's' },
     'ui.min':            { ru: 'м',  en: 'm' },
-    'ui.words':          { ru: 'слов', en: 'words' },
     'ui.allTopics':      { ru: 'Все темы', en: 'All topics' },
 
     /* ---- tabs / header ---- */
@@ -120,7 +119,16 @@
     'ui.tab.exam':       { ru: 'Симулятор',       en: 'Simulator' },
     'ui.tab.resources':  { ru: 'Библиотека и видео', en: 'Library & Videos' },
     'ui.tab.errors':     { ru: 'Ошибки и отчёт',  en: 'Errors & report' },
+    /* Compact variants for the desktop tab strip. The header row (logo +
+       deadline chip + language switch) leaves #tab-nav ~755px at every width
+       ≥1280 (the container is capped by max-w-7xl), while the six full labels
+       need ~930px in RU. The button shows the short label; the full one lives
+       in its title / aria-label tooltip. The mobile strip scrolls by design. */
+    'ui.tab.roadmap.short':   { ru: 'План',       en: 'Plan' },
+    'ui.tab.resources.short': { ru: 'Библиотека', en: 'Library' },
+    'ui.tab.errors.short':    { ru: 'Ошибки',     en: 'Errors' },
     'ui.lang.tooltip':   { ru: 'Русский / Комбо / English', en: 'Russian / Combo / English' },
+    'ui.modal.close':    { ru: 'Закрыть', en: 'Close' },
     'ui.lang.label':     { ru: 'Язык интерфейса', en: 'Interface language' },
     'ui.deadline.days':  { ru: 'дн. до 1 фев', en: 'days to 1 Feb' },
     'ui.deadline.today': { ru: 'Сегодня экзамен', en: 'Exam today' },
@@ -134,7 +142,7 @@
     'ui.toast.reportDown':  { ru: 'Отчёт скачан', en: 'Report downloaded' },
     'ui.toast.reportCopied':{ ru: 'Отчёт скопирован', en: 'Report copied' },
     'ui.toast.copyFail':    { ru: 'Не удалось скопировать — выдели вручную', en: 'Copy failed — select the text manually' },
-    'ui.q.whyCorrect':      { ru: 'Почему верный вариант', en: 'Why the right answer is right' },
+    'ui.q.whyCorrect':      { ru: 'Почему верный вариант {letter} —', en: 'Why the right answer is {letter} —' },
     'ui.q.whyOthers':       { ru: 'Разбор остальных вариантов', en: 'The other options, explained' },
     'ui.q.detailTitle':     { ru: 'Разбор вопроса', en: 'Question breakdown' },
     'ui.q.inErrorBank':     { ru: 'в банке ошибок', en: 'in the error bank' },
@@ -142,7 +150,8 @@
     'ui.section.trap':      { ru: 'Ловушка', en: 'Trap' },
     'ui.section.algorithm': { ru: 'Алгоритм / пример', en: 'Method / worked example' },
     'ui.lesson.solveTopic': { ru: 'Решать вопросы по теме «{topic}»', en: 'Solve questions on “{topic}”' },
-    'ui.readTime':          { ru: '≈ {v}', en: '~ {v}' },
+    /* The unit lives in the string, so it can never leak: ru/mix «мин», en «min». */
+    'ui.readTime':          { ru: '≈ {n} мин', en: '≈ {n} min' },
 
     /* ---- app.js: PLAN ---- */
     'ap.plan.title':     { ru: 'План подготовки · 5 недель', en: 'Preparation plan · 5 weeks' },
@@ -155,7 +164,7 @@
     'ap.stat.ofDays':    { ru: '{d} из {t} дней', en: '{d} of {t} days' },
     'ap.stat.ctAcc':     { ru: 'Точность CT', en: 'CT accuracy' },
     'ap.stat.mathAcc':   { ru: 'Точность Math', en: 'Math accuracy' },
-    'ap.stat.ofAnswers': { ru: '{c} из {a} ответов', en: '{c} of {a} answers' },
+    'ap.stat.ofAnswers': { ru: '{c} из {a} {w}', en: '{c} of {a} {w}' },
     'ap.stat.noData':    { ru: 'нет данных', en: 'no data yet' },
     'ap.stat.bank':      { ru: 'Банк ошибок', en: 'Error bank' },
     'ap.stat.unsolved':  { ru: 'нерешённых вопросов', en: 'unresolved questions' },
@@ -171,14 +180,17 @@
     'ap.plan.resetAsk':  { ru: 'Сбросить весь прогресс? Отметки дней, Банк ошибок, статистика и симуляторы будут очищены.',
                            en: 'Reset all progress? Day ticks, the Error Bank, statistics and mocks will be cleared.' },
     'ap.plan.resetDone': { ru: 'Прогресс сброшен', en: 'Progress reset' },
-    'ap.plan.blocks':    { ru: '{n} блоков', en: '{n} blocks' },
-    'ap.plan.traps':     { ru: '{n} ловушк', en: '{n} trap' },
+    /* '{w}' = the counted noun in its right form (see WORD_FORMS / wordForm
+       below); t() fills it automatically from the count in vars. */
+    'ap.plan.blocks':    { ru: '{n} {w}', en: '{n} {w}' },
+    'ap.plan.traps':     { ru: '{n} {w}', en: '{n} {w}' },
 
     /* ---- app.js: LESSONS ---- */
     'ap.lessons.title':    { ru: 'Конспекты и шпаргалки', en: 'Notes and cheat sheets' },
     'ap.lessons.subtitle': { ru: 'Теория на русском с английскими терминами. Формулы — KaTeX.',
                              en: 'Theory with the key terms kept in English. Formulas via KaTeX.' },
     'ap.lessons.filterAll':{ ru: 'Все', en: 'All' },
+    'ap.lessons.filterTopic':{ ru: 'Тема', en: 'Topic' },
     'ap.lessons.ct':       { ru: 'Critical Thinking', en: 'Critical Thinking' },
     'ap.lessons.math':     { ru: 'Mathematics', en: 'Mathematics' },
     'ap.lessons.open':     { ru: 'Открыть', en: 'Open' },
@@ -210,14 +222,14 @@
     'res.badgePortal':  { ru: 'Portal', en: 'Portal' },
     'res.badgeVideo':   { ru: 'Video', en: 'Video' },
     'res.playAria':     { ru: 'Смотреть видео', en: 'Play the video' },
-    'res.itemsN':       { ru: '{n} позиций', en: '{n} items' },
+    'res.itemsN':       { ru: '{n} {w}', en: '{n} {w}' },
 
     /* ---- app.js: ERRORS / REPORT ---- */
     'ap.errors.title':     { ru: 'Банк ошибок и отчёт', en: 'Error bank and report' },
     'ap.errors.subtitle':  { ru: 'Нерешённые вопросы, работа над ошибками и выгрузка для тренера.',
                              en: 'Unresolved questions, error drills and the file for your tutor.' },
     'ap.errors.run':       { ru: 'Работа над ошибками', en: 'Error drill' },
-    'ap.errors.wrongN':    { ru: 'ошибок: {n}', en: 'wrong: {n}' },
+    'ap.errors.wrongN':    { ru: '{w}: {n}', en: 'wrong: {n}' },
     'ap.errors.breakdown': { ru: 'Разбор', en: 'Breakdown' },
     'ap.errors.solve':     { ru: 'Решить', en: 'Solve' },
     'ap.errors.mastered':  { ru: 'Освоено — удалить', en: 'Mastered — remove' },
@@ -250,9 +262,11 @@
     'tr.setup.mixed':    { ru: 'Смешанный набор тем', en: 'Mixed topic set' },
     'tr.setup.step1':    { ru: '1. Выбери предмет', en: '1. Pick a subject' },
     'tr.setup.step2':    { ru: '2. Выбери тему', en: '2. Pick a topic' },
-    'tr.setup.step2Hint':{ ru: '(или оставь «Все темы»)', en: '(or leave it on “All topics”)' },
+    /* The surrounding «(…)» is added by trainer.js — the string must not
+       carry its own brackets, or the caption renders «((или…))». */
+    'tr.setup.step2Hint':{ ru: 'или оставь «Все темы»', en: 'or leave it on “All topics”' },
     'tr.setup.start':    { ru: 'Начать тренировку', en: 'Start training' },
-    'tr.setup.queueN':   { ru: 'В очереди: {n} вопросов', en: 'Queued: {n} questions' },
+    'tr.setup.queueN':   { ru: 'В очереди: {n} {w}', en: 'Queued: {n} {w}' },
     'tr.setup.queueEmpty':{ ru: 'По этим фильтрам вопросов нет', en: 'No questions match these filters' },
     'tr.setup.errorRun': { ru: 'Работа над ошибками', en: 'Error drill' },
     'tr.subject.ct':     { ru: 'Critical Thinking', en: 'Critical Thinking' },
@@ -271,6 +285,9 @@
     'tr.q.errorMode':    { ru: 'работа над ошибками', en: 'error drill' },
     'tr.q.check':        { ru: 'Check Answer', en: 'Check Answer' },
     'tr.q.toBank':       { ru: 'В Банк ошибок', en: 'Add to error bank' },
+    /* Label of the same button once the question IS in the bank (wrong
+       answers are added automatically, manual adds flip the label too). */
+    'tr.q.inBank':       { ru: 'Уже в Банке ошибок', en: 'Already in the Error Bank' },
     'tr.q.next':         { ru: 'Дальше', en: 'Next' },
     'tr.q.toResults':    { ru: 'К итогам', en: 'See results' },
     'tr.q.correct':      { ru: 'Верно!', en: 'Correct!' },
@@ -315,7 +332,7 @@
     'ex.card.sub.ct':    { ru: '33 теста + Open Question', en: '33 tests + an Open Question' },
     'ex.card.sub.math':  { ru: '30 задач · без калькулятора', en: '30 problems · no calculator' },
     'ex.toast.noQuestions':{ ru: 'В базе нет вопросов по предмету {kind}', en: 'The bank has no {kind} questions' },
-    'ex.toast.short':    { ru: 'В базе только {n} вопросов по {kind} — мок короче настоящего', en: 'The bank holds only {n} {kind} questions — this mock is shorter than the real one' },
+    'ex.toast.short':    { ru: 'В базе только {n} {w} по {kind} — мок короче настоящего', en: 'The bank holds only {n} {kind} {w} — this mock is shorter than the real one' },
 
     /* ---- exam: run ---- */
     'ex.run.question':   { ru: 'Вопрос {i}/{n}', en: 'Question {i}/{n}' },
@@ -344,7 +361,7 @@
     /* ---- exam: Open Question ---- */
     'ex.oq.recommended':{ ru: 'рекомендуется {n} мин', en: '{n} min recommended' },
     'ex.oq.yourAnswer': { ru: 'Твой ответ', en: 'Your answer' },
-    'ex.oq.words':      { ru: '{n} слов', en: '{n} words' },
+    'ex.oq.words':      { ru: '{n} {w}', en: '{n} {w}' },
     'ex.oq.advice':     { ru: 'рекомендация: 350–500 слов', en: 'recommended: 350–500 words' },
     'ex.oq.back':       { ru: 'Вернуться к вопросам', en: 'Back to the questions' },
     'ex.oq.placeholder':{ ru: 'Write your answer here…', en: 'Write your answer here…' },
@@ -376,14 +393,14 @@
     'rep.weakRow':    { ru: '   {i}. [{s}] {t} — {p}%', en: '   {i}. [{s}] {t} — {p}%' },
     'rep.weakQs':     { ru: ' · вопросы: {ids}', en: ' · questions: {ids}' },
     'rep.footer':     { ru: 'Сгенерировано локально: Cardiff Exam Prep Trainer', en: 'Generated locally: Cardiff Exam Prep Trainer' },
-    'rep.oqWords':    { ru: 'OQ {n} слов', en: 'OQ {n} words' },
+    'rep.oqWords':    { ru: 'OQ {n} {w}', en: 'OQ {n} {w}' },
     'rep.of':         { ru: 'из {t}', en: 'of {t}' },
 
     /* ---- exam: results ---- */
     'ex.res.title':     { ru: '{title} — завершён', en: '{title} — complete' },
     'ex.res.timeout':   { ru: 'Таймер истёк — работа остановлена. ', en: 'The timer ran out — the paper was stopped. ' },
     'ex.res.spent':     { ru: 'Затрачено {used} из 60 мин', en: '{used} of the 60 minutes used' },
-    'ex.res.oqWords':   { ru: ' · Open Question: {n} слов', en: ' · Open Question: {n} words' },
+    'ex.res.oqWords':   { ru: ' · Open Question: {n} {w}', en: ' · Open Question: {n} {w}' },
     'ex.res.score':     { ru: 'Балл', en: 'Score' },
     'ex.res.accuracy':  { ru: 'Точность', en: 'Accuracy' },
     'ex.res.time':      { ru: 'Время', en: 'Time' },
@@ -394,7 +411,7 @@
     'ex.res.scoreOf':   { ru: '{c} из {t}', en: '{c} of {t}' },
     'ex.res.result':    { ru: 'Результат', en: 'Result' },
     'ex.res.oqModel':   { ru: 'Эталонный разбор Open Question', en: 'Model answer for the Open Question' },
-    'ex.res.yourAnswer':{ ru: 'Твой ответ ({n} слов)', en: 'Your answer ({n} words)' },
+    'ex.res.yourAnswer':{ ru: 'Твой ответ ({n} {w})', en: 'Your answer ({n} {w})' },
     'ex.res.openFull':  { ru: 'Открыть полный разбор', en: 'Open the full breakdown' },
     'ex.res.mistakes':  { ru: 'Ошибки', en: 'Mistakes' },
     'ex.res.allInBank': { ru: 'все в Банке ошибок', en: 'all in the Error Bank' },
@@ -419,13 +436,74 @@
     var lang = getLang();
     v = lang === 'en' ? (e.en || e.ru) : (e.ru || e.mix || e.en);
     if (v == null) return key;
-    return interpolate(String(v), vars);
+    // Counted labels carry a {w} placeholder; fill it from the count in vars.
+    return interpolate(String(v), withWord(key, v, vars));
   }
 
   function interpolate(s, vars) {
     return s.replace(/\{(\w+)\}/g, function (m, k) {
       return vars && vars[k] != null ? String(vars[k]) : m;
     });
+  }
+
+  /* ================= word forms (plurals) ================= */
+
+  /**
+   * Noun forms for counted labels («{n} {w}» strings). RU has three forms
+   * (1 / 2–4 / 5+), EN two (1 / 2+); MIX follows the Russian forms, like
+   * every other interface string. `v` names the vars field that carries the
+   * count when it is not `n` (e.g. «{c} из {a} …» pluralises on `a`).
+   */
+  var WORD_FORMS = {
+    'ap.plan.blocks':    { ru: ['блок', 'блока', 'блоков'],      en: ['block', 'blocks'] },
+    'ap.plan.traps':     { ru: ['ловушка', 'ловушки', 'ловушек'], en: ['trap', 'traps'] },
+    'res.itemsN':        { ru: ['позиция', 'позиции', 'позиций'], en: ['item', 'items'] },
+    'tr.setup.queueN':   { ru: ['вопрос', 'вопроса', 'вопросов'], en: ['question', 'questions'] },
+    'ap.stat.ofAnswers': { v: 'a', ru: ['ответ', 'ответа', 'ответов'], en: ['answer', 'answers'] },
+    'ap.errors.wrongN':  { ru: ['ошибка', 'ошибки', 'ошибок'],   en: ['wrong', 'wrong'] },
+    'ex.toast.short':    { ru: ['вопрос', 'вопроса', 'вопросов'], en: ['question', 'questions'] },
+    'ex.oq.words':       { ru: ['слово', 'слова', 'слов'],       en: ['word', 'words'] },
+    'rep.oqWords':       { ru: ['слово', 'слова', 'слов'],       en: ['word', 'words'] },
+    'ex.res.oqWords':    { ru: ['слово', 'слова', 'слов'],       en: ['word', 'words'] },
+    'ex.res.yourAnswer': { ru: ['слово', 'слова', 'слов'],       en: ['word', 'words'] }
+  };
+
+  /**
+   * The correctly inflected noun for a count — the same mechanism the trap
+   * counter always used, now shared by every card/meta label:
+   * RU 1 блок / 2–4 блока / 5+ блоков (11–14 → «блоков», 21 → «блок»),
+   * EN 1 block / 2+ blocks.
+   *
+   * @param {number} n     the count
+   * @param {Object} forms { ru: [one, few, many], en: [one, many] }
+   * @returns {string}
+   */
+  function wordForm(n, forms) {
+    n = Math.abs(Math.round(Number(n) || 0));
+    if (getLang() === 'en') return n === 1 ? forms.en[0] : forms.en[1];
+    var m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return forms.ru[0];
+    if (m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20)) return forms.ru[1];
+    return forms.ru[2];
+  }
+
+  /**
+   * Fill the {w} placeholder of a count string from the count carried in
+   * `vars`, so every existing t(key, { n: … }) call site pluralises by
+   * itself. Returns a copy — the caller's vars object is left untouched.
+   */
+  function withWord(key, v, vars) {
+    var f = WORD_FORMS[key];
+    if (!f || vars == null || vars.w != null) return vars;
+    if (String(v).indexOf('{w}') === -1) return vars;
+    var cn = vars[f.v || 'n'];
+    if (cn == null) return vars;
+    var out = {};
+    for (var k in vars) {
+      if (Object.prototype.hasOwnProperty.call(vars, k)) out[k] = vars[k];
+    }
+    out.w = wordForm(cn, f);
+    return out;
   }
 
   /* ================= record helpers ================= */
@@ -536,6 +614,8 @@
     onChange: onChange,
     notify: notify,
     t: t,
+    wordForm: wordForm,
+    WORD_FORMS: WORD_FORMS,
     L: L,
     Lq: Lq,
     Ll: Ll,

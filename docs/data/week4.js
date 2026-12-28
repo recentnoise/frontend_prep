@@ -185,9 +185,9 @@
         {
           type: "theory",
           title: {
-            ru: "1. Четыре главных шаблона экзамена",
-            mix: "1. Четыре главных шаблона",
-            en: "1. Four Core Exam Templates"
+            ru: "1. Пять главных шаблонов экзамена",
+            mix: "1. Пять главных шаблонов",
+            en: "1. Five Core Exam Templates"
           },
           content: {
             ru: "<ol>" +
@@ -195,18 +195,21 @@
                 "<li><strong>«Хотя бы 2» (Комитеты):</strong> складывай случаи (2, 3, 4…) или вычитай запрещённые из общего числа $\\binom{n}{k} = \\frac{n(n-1)\\dots(n-k+1)}{k!}$.</li>" +
                 "<li><strong>Чётные/нечётные числа без повторений:</strong> всегда начинай заполнять с <strong>последней цифры</strong>, а затем проверяй первую (чтобы туда не попал $0$!).</li>" +
                 "<li><strong>Две фигуры на доске $8 \\times 8$:</strong><br>• для <strong>ладей</strong>: белая — $64$ клетки, она бьёт строку (8) + столбец (8) − 1 = $15$ клеток, для чёрной остаётся $64 - 15 = 49$ клеток ($64 \\times 49 = 3\\,136$);<br>• для <strong>королей</strong>: дели белые клетки на 4 угловых ($60$ мест), 24 крайних ($58$ мест) и 36 центральных ($55$ мест)!</li>" +
+                "<li><strong>Турнир на выбывание (нокаут):</strong> в каждом матче выбывает ровно один игрок. Чтобы из $N$ игроков остался один чемпион, должно выбыть $N - 1$ — значит, сыграно ровно $N - 1$ матчей, и раунды считать не нужно. <em>Пример:</em> 64 теннисиста → $64 - 1 = 63$ матча.</li>" +
                 "</ol>",
             mix: "<ol>" +
                 "<li><strong>Метод склейки:</strong> $(n-1)! \\cdot 2!$ способов.</li>" +
                 "<li><strong>«Хотя бы k»:</strong> $\\binom{n}{k} = \\frac{n!}{k!(n-k)!}$ — сумма нужных случаев или $\\text{Всего} - \\text{Запрещённые}$.</li>" +
                 "<li><strong>Чётные числа:</strong> сначала ставь последнюю цифру, и <strong>отдельно</strong> считай $0$ в конце!</li>" +
                 "<li><strong>Шахматы:</strong> ладьи $64 \\times 49 = 3\\,136$; короли $4\\cdot 60 + 24\\cdot 58 + 36\\cdot 55 = 3\\,612$.</li>" +
+                "<li><strong>Нокаут-турнир (knockout):</strong> каждый матч выбывает ровно $1$ игрок → чемпион определяется среди $N$ игроков за $N - 1$ матчей. <em>Пример:</em> 64 игрока → $63$ матча.</li>" +
                 "</ol>",
             en: "<ol>" +
                 "<li><strong>Adjacent seating (Glue method):</strong> $(n-1)! \\cdot 2!$ arrangements.</li>" +
                 "<li><strong>'At least k' committees:</strong> sum valid cases using $\\binom{n}{k}$ or subtract unwanted cases from total.</li>" +
                 "<li><strong>Even digits without repetition:</strong> fill the units digit first, splitting '$0$ at the end' from '$2, 4, \\dots$ at the end'.</li>" +
                 "<li><strong>Chessboard placements:</strong> non-attacking rooks $= 64 \\times 49 = 3,136$; non-attacking kings $= 4(60) + 24(58) + 36(55) = 3,612$.</li>" +
+                "<li><strong>Knockout tournaments:</strong> every match eliminates exactly one player, so a champion is decided among $N$ players after exactly $N - 1$ matches — no need to count rounds. <em>Example:</em> 64 tennis players $\\to 64 - 1 = 63$ matches.</li>" +
                 "</ol>"
           }
         },
@@ -308,7 +311,8 @@
                 "<p><strong>Пример 2 (Турнир с выбывшим игроком):</strong> Один игрок выбыл после 2 партий, всего сыграно 47 партий. Оставшиеся $(n-1)$ сыграли $\\frac{(n-1)(n-2)}{2} = 47 - 2 = 45$ партий $\\implies (n-1)(n-2) = 90 = 10 \\cdot 9 \\implies n - 1 = 10 \\implies n = 11$.</p>",
             mix: "<p><strong>Пример 1 (Отель):</strong> $(16 + x)(25 - x) \\implies x_{\\max} = \\frac{-16 + 25}{2} = 4.5 \\implies 22\\,500$ тг.</p>" +
                 "<p><strong>Пример 2 (Турнир):</strong> $\\frac{(n-1)(n-2)}{2} + 2 = 47 \\implies (n-1)(n-2) = 90 \\implies n - 1 = 10 \\implies n = 11$.</p>",
-            en: "<p><strong>Example 1 (Hotel):</strong> $(16 + x)(25 - x) \\implies x_{\\max} = \\frac{-16 + 25}{2} = 4.5 \\implies 22,500$ tenge.</p>" +
+            en: "<p><strong>Example 1 (Hotel with a cleaning cost):</strong> 50 rooms; at 18,000 tenge per night all are occupied; every +1,000 tenge in price loses 2 clients; servicing an occupied room costs 2,000 tenge.</p>" +
+                "<p>Profit per room: $(18000 + 1000x) - 2000 = 16000 + 1000x = 1000(16 + x)$. Rooms occupied: $50 - 2x = 2(25 - x)$. Roots: $x_1 = -16$ and $x_2 = 25$. Midpoint: $x_{\\max} = \\frac{-16 + 25}{2} = 4.5$. Price: $18000 + 4.5 \\cdot 1000 = 22,500$ tenge.</p>" +
                 "<p><strong>Example 2 (Tournament):</strong> $\\frac{(n-1)(n-2)}{2} + 2 = 47 \\implies (n-1)(n-2) = 90 \\implies n - 1 = 10 \\implies n = 11$.</p>"
           }
         },
@@ -450,8 +454,8 @@
       correctIndex: 2,
       explanation: {
         correct: {
-          ru: "C — пара (чай + кофе) стоит 800 тг (по 400 тг за напиток — дешевле шоколада!). Ищем максимум пар $k \\ge 1$, при котором $6400 - 800k$ делится на 600 и $\\ge 600$. При $k = 5$: остаток $2400$ (4 шоколада). Итого $5 + 5 + 4 = 14$ напитков.",
-          en: "C — each (tea + coffee) pair costs 800 tenge (400/drink, cheaper than 600). Maximise pairs $k$ so $6400 - 800k \\ge 600$ is divisible by 600: $k = 5$ leaves $2400 = 4$ chocolates, total $5 + 5 + 4 = 14$."
+          ru: "C — пара (чай 300 + кофе 500) стоит 800 тг, то есть в среднем по 400 тг за напиток — дешевле шоколада (600 тг)! Ищем максимум пар $k \\ge 1$, при котором остаток $6400 - 800k$ делится на 600 и $\\ge 600$. При $k = 5$: остаток $2400$ (4 шоколада). Итого $5 + 5 + 4 = 14$ напитков.",
+          en: "C — each (tea 300 + coffee 500) pair costs 800 tenge, i.e. 400 per drink on average — cheaper than chocolate (600). Maximise pairs $k \\ge 1$ so the remainder $6400 - 800k$ is divisible by 600 and $\\ge 600$: $k = 5$ leaves $2400 = 4$ chocolates, total $5 + 5 + 4 = 14$."
         },
         distractors: {
           ru: ["E — при $k=8$ получается 0 шоколада, что нарушает условие «хотя бы по одному»."],
@@ -506,7 +510,7 @@
       }
     },
 
-    // --- MATH: Combinatorics (6) ---
+    // --- MATH: Combinatorics (5; дубль королей 8x8 = w5m-q-18 удалён) ---
     {
       id: "w4-q-m-1",
       subject: "Math",
@@ -600,29 +604,6 @@
       }
     },
     {
-      id: "w4-q-m-5",
-      subject: "Math",
-      topic: "Combinatorics",
-      difficulty: "hard",
-      isMock: true,
-      question: {
-        ru: "На доске $8 \\times 8$ ставят белого и чёрного королей. Короли бьют друг друга, если их клетки имеют общую сторону или угол. Сколькими способами их можно поставить так, чтобы они НЕ били друг друга?",
-        en: "A white king and a black king are placed on different squares of a standard $8 \\times 8$ chessboard. Two kings attack each other if their squares share an edge or a corner. In how many ways can they be placed so that they do NOT attack each other?"
-      },
-      options: ["A) 3,520", "B) 3,612", "C) 3,822", "D) 3,900", "E) 4,032"],
-      correctIndex: 1,
-      explanation: {
-        correct: {
-          ru: "B — 4 угловых клетки ($4 \\times 60 = 240$), 24 крайних не угловых ($24 \\times 58 = 1\\,392$), 36 центральных ($36 \\times 55 = 1\\,980$). Сумма: $240 + 1392 + 1980 = 3\\,612$.",
-          en: "B — $4(60) + 24(58) + 36(55) = 240 + 1,392 + 1,980 = 3,612$."
-        },
-        distractors: {
-          ru: ["E — все пары разных клеток без ограничений."],
-          en: ["E — unrestricted pairs."]
-        }
-      }
-    },
-    {
       id: "w4-q-m-6",
       subject: "Math",
       topic: "Combinatorics",
@@ -710,12 +691,20 @@
       correctIndex: 2,
       explanation: {
         correct: {
-          ru: "C — сумма $40$, упорядочиваем $a \\le b \\le 9 \\le 10 \\le 10 \\implies a + b = 11$. Для уникальности моды 10 должно быть $a < b$, максимум для $a$ при $a = 5, b = 6$.",
-          en: "C — sum $= 40$, ordered $a \\le b \\le 9 \\le 10 \\le 10 \\implies a + b = 11$. Uniqueness of mode 10 requires $a < b$, so max $a = 5$ (with $b = 6$)."
+          ru: "C — сумма $5 \\cdot 8 = 40$; медиана $9$ — это третье число, а уникальная мода $10$ встречается минимум дважды → последние два числа равны $10, 10$, значит $a + b = 40 - 9 - 20 = 11$. Почему $a < b$: если $a = b$, то это число повторится дважды — наравне с $10$, и мода перестанет быть единственной. Почему $b \\ne 9$: тогда $9$ тоже повторилось бы дважды. Итого $a < b \\le 8$ и $a + b = 11$ → максимум $a = 5$ (при $b = 6$): числа $5, 6, 9, 10, 10$ подходят.",
+          en: "C — sum $= 5 \\times 8 = 40$; the median $9$ is the third number and the unique mode $10$ appears at least twice, so the last two numbers are $10, 10$ and $a + b = 40 - 9 - 20 = 11$. Why $a < b$: if $a = b$, that value would repeat twice — tying with $10$ — and the mode would stop being unique; why $b \\ne 9$: then $9$ would repeat twice as well. With $a + b = 11$ and $a < b \\le 8$, the largest possible $a$ is $5$ (with $b = 6$): the numbers $5, 6, 9, 10, 10$ work."
         },
         distractors: {
-          ru: ["D — при $a = 6$ было бы $b = 5 < a$."],
-          en: ["D — $a = 6$ forces $b = 5 < a$."]
+          ru: [
+            "A — при $a = 1$ получилось бы $b = 10 > 9$ — нарушается порядок $a \\le b \\le 9$.",
+            "B — $a = 4, b = 7$ подходит, но это не максимум: при $a = 5, b = 6$ наименьшее число больше.",
+            "D — при $a = 6$ было бы $b = 5 < a$."
+          ],
+          en: [
+            "A — $a = 1$ forces $b = 10 > 9$, breaking the order $a \\le b \\le 9$.",
+            "B — $a = 4, b = 7$ works but is not the maximum: $a = 5, b = 6$ beats it.",
+            "D — $a = 6$ forces $b = 5 < a$."
+          ]
         }
       }
     },
@@ -765,12 +754,22 @@
       correctIndex: 2,
       explanation: {
         correct: {
-          ru: "C — $\\Pi(x) = 2000(16+x)(25-x)$. Вершина посередине между корнями $-16$ и $25$: $x = 4.5$. Цена $18000 + 4.5 \\cdot 1000 = 22\\,500$ тг.",
-          en: "C — $\\Pi(x) = 2000(16+x)(25-x) \\implies x_{\\max} = 4.5 \\implies 22,500$ tenge."
+          ru: "C — $\\Pi(x) = 2000(16+x)(25-x)$. Вершина посередине между корнями $-16$ и $25$: $x = 4.5$. Дробный шаг допустим: цена вырастет на $4\\,500$ тг, а число занятых номеров $50 - 2 \\cdot 4.5 = 41$ — целое. Цена $18000 + 4.5 \\cdot 1000 = 22\\,500$ тг.",
+          en: "C — $\\Pi(x) = 2000(16+x)(25-x)$; the vertex lies midway between the roots $-16$ and $25$, so $x_{\\max} = 4.5$. A fractional step is fine: the price rises by $4{,}500$ tenge and the occupied-room count $50 - 2(4.5) = 41$ is a whole number. Price $= 18{,}000 + 4.5 \\times 1{,}000 = 22{,}500$ tenge."
         },
         distractors: {
-          ru: ["A, B, D, E — забыли вычесть себестоимость 2 000 тг или округлили $x$."],
-          en: ["A, B, D, E — omitted the 2,000 tenge cost or rounded $x$."]
+          ru: [
+            "B — округлили шаг вниз до $x = 4$: прибыль $840\\,000$ тг вместо $840\\,500$ тг.",
+            "D — округлили шаг вверх до $x = 5$: та же потеря прибыли.",
+            "A — забыли вычесть себестоимость $2\\,000$ тг: вершина сместилась бы к $x = 3.5$, а ответ ещё и округлили вниз до $21\\,000$.",
+            "E — приняли ноль параболы $x = 25$ (все номера пусты, прибыль ноль) за цену."
+          ],
+          en: [
+            "B — rounded the step down to $x = 4$: profit $840{,}000$ instead of $840{,}500$ tenge.",
+            "D — rounded the step up to $x = 5$: the same loss.",
+            "A — forgot the $2{,}000$-tenge cost (the vertex would shift to $x = 3.5$) and rounded down to $21{,}000$.",
+            "E — took the parabola's zero $x = 25$ (all rooms empty, zero profit) as the price."
+          ]
         }
       }
     },

@@ -73,7 +73,7 @@
       "topic": "Evaluating Evidence",
       "title": {
         "ru": "Практикум: Оценка источников (RAVEN), Corroboration и Two-Paths Test",
-        "mix": "Практикум: Evaluating Evidence (RAVEN, Plausibility, Corroboration, Two-Paths)",
+        "mix": "Практикум: Evaluating Evidence (RAVEN, Corroboration, Two-Paths Test)",
         "en": "Workshop: Source Credibility (RAVEN), Corroboration & Two-Paths Test"
       },
       "readTime": "7 мин",
@@ -121,6 +121,19 @@
             "mix": "<p>В вопросах типа <em>«In order to evaluate the argument, it would be most useful to know whether...»</em> примени <strong>Two-Paths Test</strong>:</p><ol><li>Ответ «Да» (или высокое значение) → заметно <strong>усиливает</strong> вывод.</li><li>Ответ «Нет» (или низкое значение) → заметно <strong>ослабляет</strong> вывод.</li></ol><p>Вариант, который при любом исходе не влияет на вывод, сразу отбрасываем.</p>",
             "en": "<p>For <em>Evaluate</em> questions (<em>\"Which of the following would be most useful to know?\"</em>), apply the <strong>Two-Paths Test</strong>:</p><ol><li>One possible answer (e.g. Yes / high) clearly <strong>strengthens</strong> the conclusion.</li><li>The opposite answer (e.g. No / low) clearly <strong>weakens</strong> the conclusion.</li></ol><p>Any option whose answer makes no difference either way is wrong.</p>"
           }
+        },
+        {
+          "type": "algorithm",
+          "title": {
+            "ru": "4. Мини-практикум: Two-Paths Test в действии",
+            "mix": "4. Мини-практикум: Two-Paths Test на конкретном кейсе",
+            "en": "4. Mini-Workshop: The Two-Paths Test in Action"
+          },
+          "content": {
+            "ru": "<p><strong>Кейс:</strong> в школе внедрили планшеты на уроках истории; через семестр средний балл по истории вырос на 12%. Методолог заключает: «Рост дали планшеты».</p><p><strong>Вопрос Evaluate:</strong> «Что полезнее всего выяснить, чтобы оценить вывод?» Прогоним вопрос «Поменялись ли оценки по другим предметам за тот же период?» через две ветки Two-Paths Test: <strong>«Да»</strong> — все предметы выросли одинаково → работает общий фактор (например, более сильная подготовка к экзаменам или изменились критерии оценки), и заслуга планшетов уменьшается; <strong>«Нет»</strong> — выросла только история → версия про планшеты усиливается. Ветки толкают вывод в противоположные стороны — вопрос верный.</p><p>А вот «Понравилась ли учителю новая программа?» при любом ответе даёт одно и то же «и что дальше?» — вывод не меняется, такой вариант отбрасываем.</p><p><strong>RAVEN одной строкой:</strong> если методолог сам автор программы планшетов и получает премию за результат — это Vested interest, и его «доказательству» нужен независимый источник (Corroboration).</p>",
+            "mix": "<p><strong>Кейс:</strong> планшеты на уроках истории → средний балл по истории +12% за семестр. Методолог: «Рост дали планшеты».</p><p><strong>Two-Paths Test в действии:</strong> вопрос «Поменялись ли оценки по другим предметам за тот же период?» — <em>«Да»</em>: общий фактор (сильнее готовятся к экзаменам) объясняет рост всех предметов → заслуга планшетов уменьшается; <em>«Нет»</em>: выросла только история → версия про планшеты усиливается. Противоположные ветки — вопрос проходит тест. «Учителю понравилась программа?» — один и тот же «so what?» при любом ответе, Out of Scope.</p><p><strong>RAVEN одной строкой:</strong> методолог — автор программы и получает премию за результат → Vested interest, нужен независимый источник.</p>",
+            "en": "<p><strong>Case:</strong> a school introduced tablets in history lessons; a term later, average history scores rose by 12%. The methodologist concludes: 'The tablets caused the rise.'</p><p><strong>Two-Paths Test in action:</strong> test the question 'Did scores in other subjects change over the same period?' — <em>'Yes'</em>: a common factor (stronger exam preparation) lifts every subject, so the tablets lose credit; <em>'No'</em>: only history improved, which strengthens the tablet claim. The branches push the conclusion in opposite directions — the question passes. 'Did the teacher like the programme?' yields the same 'so what?' either way — out of scope.</p><p><strong>RAVEN in one line:</strong> the methodologist wrote the programme and earns a bonus on the results — a Vested interest, so his 'proof' needs an independent source.</p>"
+          }
         }
       ]
     },
@@ -163,7 +176,7 @@
           "content": {
             "ru": "<p><strong>Пример А (модуль в показателе):</strong> Решить $25^{|x-2|} = 5^{3x-1}$.</p><p>Приводим к основанию $5$: $2|x - 2| = 3x - 1$. Справа стоит $3x - 1$, а слева $\\ge 0$, значит <strong>сразу условие $3x - 1 \\ge 0 \\implies x \\ge \\frac{1}{3}$</strong>.</p><p>Раскрываем модуль:</p><ol><li>При $x \\ge 2$: $2(x - 2) = 3x - 1 \\implies 2x - 4 = 3x - 1 \\implies x = -3$ (не подходит под $x \\ge 2$, отбрасываем!).</li><li>При $x < 2$: $2(2 - x) = 3x - 1 \\implies 4 - 2x = 3x - 1 \\implies 5x = 5 \\implies x = 1$ (проверка: $1 < 2$ и $3(1)-1 = 2 \\ge 0$ ✓).</li></ol><p><strong>Пример Б (смена основания):</strong> $\\log_3 x + \\log_9 x = 6$. Заменяем $\\log_9 x = \\log_{3^2} x = \\frac{1}{2}\\log_3 x$. Тогда $\\frac{3}{2}\\log_3 x = 6 \\implies \\log_3 x = 4 \\implies x = 81$.</p><p><strong>Пример В (квадратное уравнение с логарифмом):</strong> $\\log_5(5x + 10) - \\log_5 x = 2 \\implies \\log_5\\!\\left(\\frac{5x+10}{x}\\right) = 2 \\implies \\frac{5x+10}{x} = 25 \\implies 5x+10 = 25x \\implies x = \\frac{1}{2}$ (проверка: $x > 0$ ✓).</p>",
             "mix": "<p><strong>Пример А:</strong> $25^{|x-2|} = 5^{3x-1} \\implies 2|x-2| = 3x-1$.</p><p>1) $x \\ge 2 \\implies 2x - 4 = 3x - 1 \\implies x = -3$ (отбросили, так как $-3 < 2$).<br>2) $x < 2 \\implies 4 - 2x = 3x - 1 \\implies 5x = 5 \\implies x = 1$ ✓.</p><p><strong>Пример Б:</strong> $\\log_3 x + \\log_9 x = 6 \\implies \\log_3 x + \\frac{1}{2}\\log_3 x = 6 \\implies \\log_3 x = 4 \\implies x = 81$.</p><p><strong>Пример В:</strong> $\\log_5(5x+10) - \\log_5 x = 2 \\implies \\frac{5x+10}{x} = 5^2 = 25 \\implies x = \\frac{1}{2}$ (ОДЗ $x>0$ ✓).</p>",
-            "en": "<p><strong>Example A (Modulus in exponent):</strong> Solve $25^{|x-2|} = 5^{3x-1}$.</p><p>Match base $5$: $2|x - 2| = 3x - 1$. Case 1 ($x \\ge 2$): $2x - 4 = 3x - 1 \\implies x = -3$ (invalid, since $-3 < 2$). Case 2 ($x < 2$): $4 - 2x = 3x - 1 \\implies 5x = 5 \\implies x = 1$ (valid ✓).</p><p><strong>Example B (Change of base):</strong> $\\log_3 x + \\log_9 x = 6 \\implies \\log_3 x + \\frac{1}{2}\\log_3 x = 6 \\implies \\frac{3}{2}\\log_3 x = 6 \\implies x = 3^4 = 81$.</p><p><strong>Example C (Quotient rule):</strong> $\\log_5(5x+10) - \\log_5 x = 2 \\implies \\frac{5x+10}{x} = 25 \\implies 20x = 10 \\implies x = \\frac{1}{2}$ (domain $x>0$ ✓).</p>"
+            "en": "<p><strong>Example A (Modulus in exponent):</strong> Solve $25^{|x-2|} = 5^{3x-1}$.</p><p>Match base $5$: $2|x - 2| = 3x - 1$. The left side is $\\ge 0$, so the right side must satisfy <strong>$3x - 1 \\ge 0 \\implies x \\ge \\frac{1}{3}$</strong>. Case 1 ($x \\ge 2$): $2x - 4 = 3x - 1 \\implies x = -3$ (invalid, since $-3 < 2$). Case 2 ($x < 2$): $4 - 2x = 3x - 1 \\implies 5x = 5 \\implies x = 1$ (valid ✓).</p><p><strong>Example B (Change of base):</strong> $\\log_3 x + \\log_9 x = 6 \\implies \\log_3 x + \\frac{1}{2}\\log_3 x = 6 \\implies \\frac{3}{2}\\log_3 x = 6 \\implies x = 3^4 = 81$.</p><p><strong>Example C (Quotient rule):</strong> $\\log_5(5x+10) - \\log_5 x = 2 \\implies \\frac{5x+10}{x} = 25 \\implies 20x = 10 \\implies x = \\frac{1}{2}$ (domain $x>0$ ✓).</p>"
           }
         },
         {
@@ -218,7 +231,7 @@
             "en": "2. Worked Examples"
           },
           "content": {
-            "ru": "<p><strong>Пример 1 (отношение членов AP из пробника):</strong> В AP $a_1 = 4$, а отношение $a_3 : a_2 = 5 : 4$. Найти сумму первых 6 членов.</p><p>Записываем: $\\dfrac{4 + 2d}{4 + d} = \\dfrac{5}{4} \\implies 16 + 8d = 20 + 5d \\implies 3d = 4 \\implies d = \\frac{4}{3}$ (если же в условии $a_3 : a_2 = 3:2$, то $8+4d = 12+3d \\implies d=4$). Тогда $S_6 = \\frac{6}{2}(2a_1 + 5d)$.</p><p><strong>Пример 2 (телескопическая разность из пробника №25):</strong> Для $a_n = \\dfrac{1}{n(n+1)}$ найти $a_n - a_{n+1}$.</p><p>$a_n - a_{n+1} = \\dfrac{1}{n(n+1)} - \\dfrac{1}{(n+1)(n+2)} = \\dfrac{(n+2) - n}{n(n+1)(n+2)} = \\dfrac{2}{n(n+1)(n+2)}$.</p>",
+            "ru": "<p><strong>Пример 1 (отношение членов AP из пробника):</strong> В AP $a_1 = 4$, а отношение $a_3 : a_2 = 5 : 4$. Найти сумму первых 6 членов.</p><p>Записываем: $\\dfrac{4 + 2d}{4 + d} = \\dfrac{5}{4} \\implies 16 + 8d = 20 + 5d \\implies 3d = 4 \\implies d = \\frac{4}{3}$ (если же в условии $a_3 : a_2 = 3:2$, то $8+4d = 12+3d \\implies d=4$). Тогда $S_6 = \\frac{6}{2}(2a_1 + 5d) = 3\\left(2 \\cdot 4 + 5 \\cdot \\frac{4}{3}\\right) = 3 \\cdot \\left(8 + \\frac{20}{3}\\right) = 24 + 20 = 44$.</p><p><strong>Пример 2 (телескопическая разность из пробника №25):</strong> Для $a_n = \\dfrac{1}{n(n+1)}$ найти $a_n - a_{n+1}$.</p><p>$a_n - a_{n+1} = \\dfrac{1}{n(n+1)} - \\dfrac{1}{(n+1)(n+2)} = \\dfrac{(n+2) - n}{n(n+1)(n+2)} = \\dfrac{2}{n(n+1)(n+2)}$.</p>",
             "mix": "<p><strong>Пример 1:</strong> В AP $a_1 = 3$, а $a_4 : a_2 = 2 : 1$. Найти $S_5$.</p><p>$\\dfrac{3 + 3d}{3 + d} = 2 \\implies 3 + 3d = 6 + 2d \\implies d = 3$. Тогда $S_5 = \\frac{5}{2}(2\\cdot 3 + 4\\cdot 3) = \\frac{5}{2} \\cdot 18 = 45$.</p><p><strong>Пример 2 (Mock #25):</strong> $a_n = \\dfrac{1}{n(n+1)}$. Найти $a_n - a_{n+1}$.</p><p>$\\dfrac{1}{n(n+1)} - \\dfrac{1}{(n+1)(n+2)} = \\dfrac{(n+2) - n}{n(n+1)(n+2)} = \\dfrac{2}{n(n+1)(n+2)}$.</p>",
             "en": "<p><strong>Example 1:</strong> In an AP, $a_1 = 3$ and $a_4 : a_2 = 2 : 1$. Find $S_5$.</p><p>$\\dfrac{3 + 3d}{3 + d} = 2 \\implies 3 + 3d = 6 + 2d \\implies d = 3$. Then $S_5 = \\frac{5}{2}(2(3) + 4(3)) = 45$.</p><p><strong>Example 2 (Mock #25):</strong> If $a_n = \\dfrac{1}{n(n+1)}$, find $a_n - a_{n+1}$.</p><p>$\\dfrac{1}{n(n+1)} - \\dfrac{1}{(n+1)(n+2)} = \\dfrac{(n+2) - n}{n(n+1)(n+2)} = \\dfrac{2}{n(n+1)(n+2)}$.</p>"
           }
@@ -718,19 +731,25 @@
       "correctIndex": 3,
       "explanation": {
         "correct": {
-          "ru": "D — $7^{2|x-1|} = 7^{3x-2} \\implies 2|x-1| = 3x-2$. При $x \\ge 1$: $2x-2 = 3x-2 \\implies x = 0$ (не подходит под $x \\ge 1$!). При $x < 1$: $2 - 2x = 3x - 2 \\implies 5x = 4 \\implies x = 0.8$ (подходит: $0.8 < 1$ ✓). Итого единственный корень $0.8$.",
-          "mix": "D — $2|x-1| = 3x-2$. При $x \\ge 1 \\implies x = 0$ (отбросили!). При $x < 1 \\implies 2 - 2x = 3x - 2 \\implies x = 0.8$ ✓.",
-          "en": "D — $2|x-1| = 3x-2$. For $x \\ge 1$: $2x-2 = 3x-2 \\implies x = 0$ (invalid). For $x < 1$: $2 - 2x = 3x - 2 \\implies 5x = 4 \\implies x = 0.8$ (valid). Only root is $0.8$."
+          "ru": "D — $7^{2|x-1|} = 7^{3x-2} \\implies 2|x-1| = 3x-2$. Слева стоит $2|x-1| \\ge 0$, значит первое условие: $3x - 2 \\ge 0 \\implies x \\ge \\frac{2}{3}$. При $x \\ge 1$: $2x-2 = 3x-2 \\implies x = 0$ (не подходит под $x \\ge 1$!). При $x < 1$: $2 - 2x = 3x - 2 \\implies 5x = 4 \\implies x = 0.8$ (подходит: $\\frac{2}{3} \\le 0.8 < 1$ ✓). Итого единственный корень $0.8$.",
+          "mix": "D — $2|x-1| = 3x-2$; слева $\\ge 0$, поэтому условие $3x-2 \\ge 0$ ($x \\ge \\frac{2}{3}$). При $x \\ge 1 \\implies x = 0$ (отбросили!). При $x < 1 \\implies 2 - 2x = 3x - 2 \\implies x = 0.8$ ✓ (единственный корень).",
+          "en": "D — $2|x-1| = 3x-2$. The left side is $\\ge 0$, so we require $3x - 2 \\ge 0$ ($x \\ge \\frac{2}{3}$). For $x \\ge 1$: $2x-2 = 3x-2 \\implies x = 0$ (invalid). For $x < 1$: $2 - 2x = 3x - 2 \\implies 5x = 4 \\implies x = 0.8$ (valid, and $0.8 \\ge \\frac{2}{3}$). Only root is $0.8$."
         },
         "distractors": {
           "ru": [
-            "B, A — возникают, если забыть проверить условие раскрытия модуля и ошибочно оставить $x = 0$ или $x = 1$."
+            "A — посторонний корень $x = 0$ (случай $x \\ge 1$) взяли за ответ: он не удовлетворяет $x \\ge 1$ и условию $3x-2 \\ge 0$.",
+            "B — $1.8 = 0.8 + 1$: к корню прибавили лишнюю единицу (границу $x = 1$); единственный корень — $0.8$.",
+            "C, E — проверьте подстановкой: ни $-1$, ни $2$ не обращают $2|x-1| = 3x-2$ в верное равенство ($4 \\ne -5$; $2 \\ne 4$)."
           ],
           "mix": [
-            "B, A — если не проверить условие интервала и оставить лишний корень."
+            "A — посторонний корень $x = 0$ (случай $x \\ge 1$) взяли за ответ.",
+            "B — $1.8 = 0.8 + 1$: единственный корень $0.8$, лишней единицы брать неоткуда.",
+            "C, E — подстановка не сходится: $x = -1$ и $x = 2$ не удовлетворяют $2|x-1| = 3x-2$."
           ],
           "en": [
-            "B, A — result from forgetting to check the modulus interval condition."
+            "A — the extraneous root $x = 0$ from the $x \\ge 1$ case was kept as the answer.",
+            "B — $1.8 = 0.8 + 1$: the only root is $0.8$; there is no extra unit to add.",
+            "C, E — substituting back: neither $-1$ nor $2$ satisfies $2|x-1| = 3x-2$."
           ]
         }
       }

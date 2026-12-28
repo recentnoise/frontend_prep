@@ -302,9 +302,9 @@
       },
       readTime: "8 мин",
       summary: {
-        ru: "Пять детально решённых примеров из самых опасных номеров пробника (№15, №22, №23): модуль в степени, модуль от квадратного трёхчлена и основание логарифма меньше 1.",
-        mix: "5 пошаговых примеров: $25^{|x-2|}=5^{3x-1}$, $|x^2-6x+5|=5$ и $\\log_{1/2}(x^2-3x)\\ge -2$ с обязательной проверкой ОДЗ.",
-        en: "Five fully solved exam-style problems: exponential equations with modulus, quadratic modulus equations, and log inequalities with base < 1."
+        ru: "Три детально решённых примера из самых опасных номеров пробника (№15, №22, №23): модуль в степени, модуль от квадратного трёхчлена и основание логарифма меньше 1.",
+        mix: "3 пошаговых примера: $25^{|x-2|}=5^{3x-1}$, $|x^2-6x+5|=5$ и $\\log_{1/2}(x^2-3x)\\ge -2$ с обязательной проверкой ОДЗ.",
+        en: "Three fully solved exam-style problems: exponential equations with modulus, quadratic modulus equations, and log inequalities with base < 1."
       },
       sections: [
         {
@@ -347,7 +347,7 @@
           }
         },
         {
-          type: "trap",
+          type: "algorithm",
           title: {
             ru: "Пример 3: Логарифмическое неравенство с основанием 1/2 и ОДЗ",
             mix: "Пример 3: $\\log_{1/2}(x^2 - 3x) \\ge -2$ — разворот знака + ОДЗ",

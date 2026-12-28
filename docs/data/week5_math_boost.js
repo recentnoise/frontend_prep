@@ -49,9 +49,9 @@
           en: "2. Mental arithmetic under a root: $\\sqrt{a^2 \\cdot b^2 - c^2}$"
         },
         content: {
-          ru: "Внутри корня всегда спрятана разность квадратов (difference of squares) $A^2 - B^2 = (A-B)(A+B)$! Например, $9^2 \\cdot 5.3^2 - 25.2^2 = (9 \\cdot 5.3)^2 - 25.2^2 = 47.7^2 - 25.2^2 = (47.7 - 25.2)(47.7 + 25.2) = 22.5 \\cdot 72.9$. А это $\\frac{45}{2} \\cdot \\frac{729}{10} = \\frac{9 \\cdot 729}{4} = \\left(\\frac{3 \\cdot 27}{2}\\right)^2 = 40.5^2$!",
-          mix: "Внутри корня всегда спрятана difference of squares $A^2 - B^2 = (A-B)(A+B)$! Например, $9^2 \\cdot 5.3^2 - 25.2^2 = (9 \\cdot 5.3)^2 - 25.2^2 = 47.7^2 - 25.2^2 = (47.7 - 25.2)(47.7 + 25.2) = 22.5 \\cdot 72.9$. А это $\\frac{45}{2} \\cdot \\frac{729}{10} = \\frac{9 \\cdot 729}{4} = \\left(\\frac{3 \\cdot 27}{2}\\right)^2 = 40.5^2$!",
-          en: "A difference of squares $A^2 - B^2 = (A-B)(A+B)$ is always hiding under the root. For example, $9^2 \\cdot 5.3^2 - 25.2^2 = (9 \\cdot 5.3)^2 - 25.2^2 = 47.7^2 - 25.2^2 = (47.7 - 25.2)(47.7 + 25.2) = 22.5 \\cdot 72.9$, and $\\frac{45}{2} \\cdot \\frac{729}{10} = \\frac{9 \\cdot 729}{4} = \\left(\\frac{3 \\cdot 27}{2}\\right)^2 = 40.5^2$."
+          ru: "Внутри корня всегда спрятана разность квадратов (difference of squares) $A^2 - B^2 = (A-B)(A+B)$! Например, $9^2 \\cdot 5.3^2 - 25.2^2 = (9 \\cdot 5.3)^2 - 25.2^2 = 47.7^2 - 25.2^2 = (47.7 - 25.2)(47.7 + 25.2) = 22.5 \\cdot 72.9$. А это $\\frac{45}{2} \\cdot \\frac{729}{10} = \\frac{9 \\cdot 729}{4} = \\left(\\frac{3 \\cdot 27}{2}\\right)^2 = 40.5^2$ — и последний шаг: $\\sqrt{9^2 \\cdot 5.3^2 - 25.2^2} = \\sqrt{40.5^2} = 40.5$. Тот же приём до конца, как в задаче пробника: $\\sqrt{5^2 \\cdot 6.5^2 - 19.5^2}$. Шаг 1: сворачиваем произведение квадратов в один квадрат: $5 \\cdot 6.5 = 32.5$, под корнем $32.5^2 - 19.5^2$. Шаг 2: разность квадратов: $(32.5 - 19.5)(32.5 + 19.5) = 13 \\cdot 52 = 676$. Шаг 3: извлекаем корень: $676 = 13^2 \\cdot 2^2 \\implies \\sqrt{676} = 13 \\cdot 2 = 26$.",
+          mix: "Внутри корня всегда спрятана difference of squares $A^2 - B^2 = (A-B)(A+B)$! Например, $9^2 \\cdot 5.3^2 - 25.2^2 = (9 \\cdot 5.3)^2 - 25.2^2 = 47.7^2 - 25.2^2 = (47.7 - 25.2)(47.7 + 25.2) = 22.5 \\cdot 72.9$. А это $\\frac{45}{2} \\cdot \\frac{729}{10} = \\frac{9 \\cdot 729}{4} = \\left(\\frac{3 \\cdot 27}{2}\\right)^2 = 40.5^2$ — и финальный шаг: $\\sqrt{9^2 \\cdot 5.3^2 - 25.2^2} = \\sqrt{40.5^2} = 40.5$. Тот же приём до конца, как в задаче пробника: $\\sqrt{5^2 \\cdot 6.5^2 - 19.5^2}$. Шаг 1: сворачиваем произведение квадратов: $5 \\cdot 6.5 = 32.5$, под корнем $32.5^2 - 19.5^2$. Шаг 2: difference of squares: $(32.5 - 19.5)(32.5 + 19.5) = 13 \\cdot 52 = 676$. Шаг 3: извлекаем root: $676 = 13^2 \\cdot 2^2 \\implies \\sqrt{676} = 13 \\cdot 2 = 26$.",
+          en: "A difference of squares $A^2 - B^2 = (A-B)(A+B)$ is always hiding under the root. For example, $9^2 \\cdot 5.3^2 - 25.2^2 = (9 \\cdot 5.3)^2 - 25.2^2 = 47.7^2 - 25.2^2 = (47.7 - 25.2)(47.7 + 25.2) = 22.5 \\cdot 72.9$, and $\\frac{45}{2} \\cdot \\frac{729}{10} = \\frac{9 \\cdot 729}{4} = \\left(\\frac{3 \\cdot 27}{2}\\right)^2 = 40.5^2$ — the final step being $\\sqrt{9^2 \\cdot 5.3^2 - 25.2^2} = \\sqrt{40.5^2} = 40.5$. The same trick carried all the way through, exactly like the mock-paper task: $\\sqrt{5^2 \\cdot 6.5^2 - 19.5^2}$. Step 1: fold the product of squares into one square: $5 \\cdot 6.5 = 32.5$, so the radicand is $32.5^2 - 19.5^2$. Step 2: difference of squares: $(32.5 - 19.5)(32.5 + 19.5) = 13 \\cdot 52 = 676$. Step 3: extract the root: $676 = 13^2 \\cdot 2^2$, hence $\\sqrt{676} = 13 \\cdot 2 = 26$."
         }
       },
       {
@@ -115,9 +115,24 @@
           en: "D — substitute $u = \\sqrt[4]{x}$ and $v = \\sqrt[4]{y}$: from $3u+v=8$ and $u+2v=11$ we get $u=1$, $v=5$; raising to the fourth power gives $x = 1^4 = 1$ and $y = 5^4 = 625$."
         },
         distractors: {
-          ru: ["A, B, C, E — ошибки при решении линейной системы (linear system) или возведении в 3-ю степень вместо 4-й."],
-          mix: ["A, B, C, E — ошибки при решении linear system или возведении в куб (cube) вместо 4-й степени."],
-          en: ["A, B, C, E — errors while solving the linear system, or cubing instead of raising to the fourth power."]
+          ru: [
+            "A — $u = 1$ найден верно, но $v = 4$ вместо $v = 5$: обратная подстановка в $3u + v = 8$ даёт $v = 5$; $y = 4^4 = 256$, а не $5^4 = 625$.",
+            "B — $u = 2$, $v = 3$: не обращает ни одного уравнения ($3 \\cdot 2 + 3 = 9 \\neq 8$; $2 + 2 \\cdot 3 = 8 \\neq 11$) — промах при исключении; $x = 2^4 = 16$, $y = 3^4 = 81$.",
+            "C — $u = 3$, $v = 2$: пара обращает $3u + v = 11$ — правую часть второго уравнения подставили в первое; но $u + 2v = 7 \\neq 8$; $x = 3^4 = 81$, $y = 2^4 = 16$.",
+            "E — $v = 5$ верно, но $u = 2$ вместо $u = 1$: подставили $v = 5$ в $3u + v = 11$ (снова правая часть второго уравнения) → $3u = 6$; $x = 2^4 = 16$, а не $1^4 = 1$."
+          ],
+          mix: [
+            "A — $u = 1$ верно, но $v = 4$ вместо $v = 5$: back-substitution в $3u + v = 8$ даёт $v = 5$; $y = 4^4 = 256$, а не $5^4 = 625$.",
+            "B — $u = 2$, $v = 3$: не обращает ни одного уравнения ($3 \\cdot 2 + 3 = 9 \\neq 8$; $2 + 2 \\cdot 3 = 8 \\neq 11$) — elimination slip; $x = 2^4 = 16$, $y = 3^4 = 81$.",
+            "C — $u = 3$, $v = 2$: пара обращает $3u + v = 11$ — RHS второго уравнения подставили в первое; но $u + 2v = 7 \\neq 8$; $x = 3^4 = 81$, $y = 2^4 = 16$.",
+            "E — $v = 5$ верно, но $u = 2$ вместо $u = 1$: подставили $v = 5$ в $3u + v = 11$ (снова RHS второго уравнения) → $3u = 6$; $x = 2^4 = 16$, а не $1^4 = 1$."
+          ],
+          en: [
+            "A — $u = 1$ is right, but $v = 4$ instead of $v = 5$: the back-substitution into $3u + v = 8$ gives $v = 5$; $y = 4^4 = 256$, not $5^4 = 625$.",
+            "B — $u = 2$, $v = 3$: neither equation holds ($3 \\cdot 2 + 3 = 9 \\neq 8$; $2 + 2 \\cdot 3 = 8 \\neq 11$) — an elimination slip; $x = 2^4 = 16$, $y = 3^4 = 81$.",
+            "C — $u = 3$, $v = 2$: the pair fits $3u + v = 11$ — the second equation's right-hand side was plugged into the first; but $u + 2v = 7 \\neq 8$; $x = 3^4 = 81$, $y = 2^4 = 16$.",
+            "E — $v = 5$ is right, but $u = 2$ instead of $u = 1$: $v = 5$ was plugged into $3u + v = 11$ (the second equation's right-hand side again) → $3u = 6$; $x = 2^4 = 16$, not $1^4 = 1$."
+          ]
         }
       }
     },

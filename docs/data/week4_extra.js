@@ -45,8 +45,8 @@
           "en": "2. 'At Least k' Committees and Chessboard Zones"
         },
         "content": {
-          "ru": "<p><strong>Тип 3 (Комитет):</strong> Из 5 мужчин и 4 женщин выбирают группу из 3 человек так, чтобы в ней было <em>минимум 2 женщины</em>. Порядок не важен — используем сочетания $C_n^k = \\frac{n!}{k!(n-k)!}$:</p><ul><li>2 женщины и 1 мужчина: $C_4^2 \\cdot C_5^1 = 6 \\cdot 5 = 30$.</li><li>3 женщины и 0 мужчин: $C_4^3 \\cdot C_5^0 = 4 \\cdot 1 = 4$.</li></ul><p><strong>Ответ:</strong> $30 + 4 = 34$ способа.</p><p><strong>Тип 4 (Два короля на доске $6\\times 6$, не бьющих друг друга):</strong> Белый король стоит на одной из $36$ клеток. Сколько клеток остаётся для чёрного короля? Зависит от <strong>зоны</strong> белого короля:</p><ul><li><strong>4 угловые клетки:</strong> король бьёт себя + 3 соседние клетки (4 клетки). Остаётся $36 - 4 = 32$ клетки. Вклад: $4 \\cdot 32 = 128$.</li><li><strong>16 крайних (не угловых) клеток:</strong> король бьёт себя + 5 соседей (6 клеток). Остаётся $36 - 6 = 30$. Вклад: $16 \\cdot 30 = 480$.</li><li><strong>16 внутренних клеток:</strong> король бьёт себя + 8 соседей (9 клеток). Остаётся $36 - 9 = 27$. Вклад: $16 \\cdot 27 = 432$.</li></ul><p><strong>Ответ (если короли разных цветов, порядок важен):</strong> $128 + 480 + 432 = 1040$.</p>",
-          "mix": "<p><strong>Pattern 3 (Committee 'at least 2 women' from 5M, 4W, size 3):</strong><br>$C_4^2 C_5^1 + C_4^3 C_5^0 = 6 \\cdot 5 + 4 \\cdot 1 = 34$.</p><p><strong>Pattern 4 (White & Black king on $6\\times 6$, non-attacking):</strong> Делим $36$ клеток белого короля на 3 зоны:</p><ul><li><strong>4 corners:</strong> бьёт 4 клетки (себя + 3) $\\implies 4 \\cdot 32 = 128$.</li><li><strong>16 edge non-corners:</strong> бьёт 6 клеток $\\implies 16 \\cdot 30 = 480$.</li><li><strong>16 interior:</strong> бьёт 9 клеток $\\implies 16 \\cdot 27 = 432$.</li></ul><p>Итого: $128 + 480 + 432 = 1040$ (если короли неразличимы — делим на $2$).</p>",
+          "ru": "<p><strong>Тип 3 (Комитет):</strong> Из 5 мужчин и 4 женщин выбирают группу из 3 человек так, чтобы в ней было <em>минимум 2 женщины</em>. Порядок не важен — используем сочетания $\\binom{n}{k} = \\frac{n!}{k!(n-k)!}$:</p><ul><li>2 женщины и 1 мужчина: $\\binom{4}{2} \\cdot \\binom{5}{1} = 6 \\cdot 5 = 30$.</li><li>3 женщины и 0 мужчин: $\\binom{4}{3} \\cdot \\binom{5}{0} = 4 \\cdot 1 = 4$.</li></ul><p><strong>Ответ:</strong> $30 + 4 = 34$ способа.</p><p><strong>Тип 4 (Два короля на доске $6\\times 6$, не бьющих друг друга):</strong> Белый король стоит на одной из $36$ клеток. Сколько клеток остаётся для чёрного короля? Зависит от <strong>зоны</strong> белого короля:</p><ul><li><strong>4 угловые клетки:</strong> король бьёт себя + 3 соседние клетки (4 клетки). Остаётся $36 - 4 = 32$ клетки. Вклад: $4 \\cdot 32 = 128$.</li><li><strong>16 крайних (не угловых) клеток:</strong> король бьёт себя + 5 соседей (6 клеток). Остаётся $36 - 6 = 30$. Вклад: $16 \\cdot 30 = 480$.</li><li><strong>16 внутренних клеток:</strong> король бьёт себя + 8 соседей (9 клеток). Остаётся $36 - 9 = 27$. Вклад: $16 \\cdot 27 = 432$.</li></ul><p><strong>Ответ (если короли разных цветов, порядок важен):</strong> $128 + 480 + 432 = 1040$.</p>",
+          "mix": "<p><strong>Pattern 3 (Committee 'at least 2 women' from 5M, 4W, size 3):</strong><br>$\\binom{4}{2}\\binom{5}{1} + \\binom{4}{3}\\binom{5}{0} = 6 \\cdot 5 + 4 \\cdot 1 = 34$.</p><p><strong>Pattern 4 (White & Black king on $6\\times 6$, non-attacking):</strong> Делим $36$ клеток белого короля на 3 зоны:</p><ul><li><strong>4 corners:</strong> бьёт 4 клетки (себя + 3) $\\implies 4 \\cdot 32 = 128$.</li><li><strong>16 edge non-corners:</strong> бьёт 6 клеток $\\implies 16 \\cdot 30 = 480$.</li><li><strong>16 interior:</strong> бьёт 9 клеток $\\implies 16 \\cdot 27 = 432$.</li></ul><p>Итого: $128 + 480 + 432 = 1040$ (если короли неразличимы — делим на $2$).</p>",
           "en": "<p><strong>Pattern 3 (Committee):</strong> Choose 3 people from 5 men and 4 women with <em>at least 2 women</em>:<br>$\\binom{4}{2}\\binom{5}{1} + \\binom{4}{3}\\binom{5}{0} = 6 \\cdot 5 + 4 \\cdot 1 = 34$.</p><p><strong>Pattern 4 (Non-attacking White & Black kings on a $6\\times 6$ board):</strong> Split the White king's 36 squares into 3 zones:</p><ul><li><strong>4 corners:</strong> attacks 4 squares (itself + 3 neighbours) $\\implies 4 \\cdot 32 = 128$.</li><li><strong>16 non-corner edges:</strong> attacks 6 squares $\\implies 16 \\cdot 30 = 480$.</li><li><strong>16 interior squares:</strong> attacks 9 squares $\\implies 16 \\cdot 27 = 432$.</li></ul><p>Total ordered placements: $128 + 480 + 432 = 1040$.</p>"
         }
       },
@@ -319,18 +319,18 @@
     "correctIndex": 0,
     "explanation": {
       "correct": {
-        "ru": "A — два случая: (2Ж + 1М) или (3Ж + 0М). $C_4^2 \\cdot C_5^1 + C_4^3 \\cdot C_5^0 = 6 \\cdot 5 + 4 \\cdot 1 = 30 + 4 = 34$.",
-        "mix": "A — $C_4^2 \\cdot C_5^1 + C_4^3 = 6 \\cdot 5 + 4 = 34$.",
+        "ru": "A — два случая: (2Ж + 1М) или (3Ж + 0М). $\\binom{4}{2} \\cdot \\binom{5}{1} + \\binom{4}{3} \\cdot \\binom{5}{0} = 6 \\cdot 5 + 4 \\cdot 1 = 30 + 4 = 34$.",
+        "mix": "A — $\\binom{4}{2} \\cdot \\binom{5}{1} + \\binom{4}{3} = 6 \\cdot 5 + 4 = 34$.",
         "en": "A — $\\binom{4}{2}\\binom{5}{1} + \\binom{4}{3}\\binom{5}{0} = 6 \\cdot 5 + 4 \\cdot 1 = 34$."
       },
       "distractors": {
         "ru": [
           "B — посчитали только «ровно 2 женщины», забыв вариант с 3 женщинами.",
-          "E — общее число всех комитетов из 9 человек ($C_9^3 = 84$) без ограничения."
+          "E — общее число всех комитетов из 9 человек ($\\binom{9}{3} = 84$) без ограничения."
         ],
         "mix": [
           "B — учли только ровно 2 женщин.",
-          "E — все $C_9^3 = 84$ комитеты без фильтра."
+          "E — все $\\binom{9}{3} = 84$ комитеты без фильтра."
         ],
         "en": [
           "B — counted exactly 2 women, missing the 3-women case.",
@@ -490,8 +490,8 @@
     "correctIndex": 1,
     "explanation": {
       "correct": {
-        "ru": "B — число благоприятных пар: $4 \\cdot 6 = 24$. Всего пар из 10 шаров: $C_{10}^2 = 45$. Вероятность: $\\frac{24}{45} = \\frac{8}{15}$.",
-        "mix": "B — $\\frac{4 \\cdot 6}{C_{10}^2} = \\frac{24}{45} = \\frac{8}{15}$.",
+        "ru": "B — число благоприятных пар: $4 \\cdot 6 = 24$. Всего пар из 10 шаров: $\\binom{10}{2} = 45$. Вероятность: $\\frac{24}{45} = \\frac{8}{15}$.",
+        "mix": "B — $\\frac{4 \\cdot 6}{\\binom{10}{2}} = \\frac{24}{45} = \\frac{8}{15}$.",
         "en": "B — $\\frac{4 \\times 6}{\\binom{10}{2}} = \\frac{24}{45} = \\frac{8}{15}$."
       },
       "distractors": {
@@ -667,7 +667,7 @@
       },
       "distractors": {
         "ru": [
-          "B — ловушка! $50$ км/ч было бы, если бы машина ехала по половине *времени*, а не пути."
+          "B — ловушка! $50$ км/ч было бы, если бы машина ехала по половине времени, а не пути."
         ],
         "mix": [
           "B — среднее арифметическое верно только для равного времени, а не расстояния."
@@ -935,7 +935,7 @@
       },
       "distractors": {
         "ru": [
-          "B — ошибка подтверждения следствия (All B are B; B → B).",
+          "B — ошибка подтверждения следствия (All A are B; B → A).",
           "C — ошибка перехода от 'Some' ко всем студентам.",
           "D — ошибка отрицания антецедента."
         ],

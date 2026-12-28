@@ -81,7 +81,10 @@ function boot() {
     'data/week3.js', 'data/week3_extra.js',
     'data/week4.js', 'data/week4_extra.js', 'data/week4_boost.js',
     'data/week5.js', 'data/week5_math_boost.js', 'data/week5_ct_boost.js',
-    'data/resources.js'
+    'data/resources.js', 'data/dec26_math_boost.js',
+    'data/dec26_ct_boost.js',
+    'data/grant_math_lifehacks.js',
+    'data/grant_ct_lifehacks.js'
   ];
   const APP_FILES = ['js/state.js', 'js/i18n.js', 'js/ui.js', 'js/trainer.js', 'js/app.js'];
 
@@ -496,7 +499,7 @@ test('«← Настройки» button returns to the filter screen', () => {
 
 test('Week 1 Day 3 keeps only the current lessons', () => {
   const d3 = D.roadmap.find(wk => wk.week === 1).days.find(d => d.id === 'w1-d3');
-  eq(d3.lessons.join(','), 'w1-m-1,w5m-lesson-1', 'day 3 lessons');
+  eq(d3.lessons.join(','), 'w1-m-1,w5m-lesson-1,d26m-lesson-1,gml-lesson-2', 'day 3 lessons');
   assert(d3.lessons.indexOf('math-1') === -1, 'stale math-1 still attached');
 });
 
@@ -777,6 +780,9 @@ function resYtIds(subject) {
 
 test('the Library tab renders in all three languages under the right heading', () => {
   const want = { ru: 'Библиотека и видео', mix: 'Библиотека и видео', en: 'Library & Videos' };
+  // The strips show the compact label (six full labels need ~930px in RU but
+  // the header leaves #tab-nav ~755px); the full label is the tooltip.
+  const wantShort = { ru: 'Библиотека', mix: 'Библиотека', en: 'Library' };
   const bad = [];
   LANGS.forEach(lang => {
     I.setLang(lang);
@@ -784,7 +790,9 @@ test('the Library tab renders in all three languages under the right heading', (
     if (root().innerHTML.length < 400) bad.push(lang + ': the tab came back empty');
     ['#tab-nav', '#tab-nav-mobile'].forEach(sel => {
       const btn = q(sel + ' [data-tab="resources"]');
-      if (!btn || btn.textContent.trim() !== want[lang]) bad.push(lang + ': tab label in ' + sel);
+      if (!btn) { bad.push(lang + ': no resources tab in ' + sel); return; }
+      if (btn.textContent.trim() !== wantShort[lang]) bad.push(lang + ': tab label in ' + sel);
+      if (btn.getAttribute('title') !== want[lang]) bad.push(lang + ': tab tooltip in ' + sel);
     });
     const h2 = q('#app-root h2');
     if (!h2 || h2.textContent !== I.t('res.title')) bad.push(lang + ': the page heading is not res.title');
@@ -1026,6 +1034,98 @@ test('interface strings follow the language (tabs, buttons, empty states)', () =
   eq(I.t('ap.lessons.title'), 'Конспекты и шпаргалки', 'RU lessons title');
   I.setLang('mix');
   eq(UI.tabLabel('errors'), 'Ошибки и отчёт', 'MIX = Russian, as before');
+});
+
+test('the modal × button is labelled in the interface language', () => {
+  const btn = byId('modal-close');
+  const want = { ru: 'Закрыть', mix: 'Закрыть', en: 'Close' };
+  LANGS.forEach(lang => {
+    I.setLang(lang);
+    UI.syncLangSwitch();          // the language-switch repaint path
+    eq(btn.getAttribute('aria-label'), want[lang], lang + ': × aria-label');
+  });
+  I.setLang('mix');
+});
+
+test('every lesson modal shows its title exactly once', () => {
+  const bad = [];
+  LANGS.forEach(lang => {
+    I.setLang(lang);
+    D.lessons.forEach(l => {
+      UI.openLesson(l.id);
+      const title = byId('modal-title').textContent.trim();
+      const dup = qa('#modal-body h1, #modal-body h2, #modal-body h3, #modal-body h4')
+        .some(h => h.textContent.trim() === title);
+      if (dup) bad.push(lang + '/' + l.id);
+      UI.closeModal();
+    });
+  });
+  I.setLang('mix');
+  eq(bad.join(', '), '', 'lessons whose title renders twice');
+  console.log('      (' + D.lessons.length * LANGS.length + ' lesson modals checked)');
+});
+
+test('counted labels inflect: 1 блок / 2 блока / 5 блоков, 1 block / 2 blocks', () => {
+  I.setLang('ru');
+  eq(I.t('ap.plan.blocks', { n: 1 }), '1 блок', 'ru 1');
+  eq(I.t('ap.plan.blocks', { n: 2 }), '2 блока', 'ru 2');
+  eq(I.t('ap.plan.blocks', { n: 4 }), '4 блока', 'ru 4');
+  eq(I.t('ap.plan.blocks', { n: 5 }), '5 блоков', 'ru 5');
+  eq(I.t('ap.plan.blocks', { n: 11 }), '11 блоков', 'ru 11');
+  eq(I.t('ap.plan.blocks', { n: 21 }), '21 блок', 'ru 21');
+  eq(I.t('ap.plan.traps', { n: 1 }), '1 ловушка', 'ru trap 1');
+  eq(I.t('ap.plan.traps', { n: 2 }), '2 ловушки', 'ru trap 2');
+  eq(I.t('res.itemsN', { n: 2 }), '2 позиции', 'ru items 2');
+  eq(I.t('tr.setup.queueN', { n: 1 }), 'В очереди: 1 вопрос', 'ru queue 1');
+  I.setLang('en');
+  eq(I.t('ap.plan.blocks', { n: 1 }), '1 block', 'en 1');
+  eq(I.t('ap.plan.blocks', { n: 3 }), '3 blocks', 'en 3');
+  I.setLang('mix');
+  eq(I.t('ap.plan.blocks', { n: 1 }), '1 блок', 'mix follows the Russian forms');
+});
+
+test('the gml-lesson-4 card reads «1 блок» in RU and «1 block» in EN', () => {
+  const cardText = id => {
+    App.go('lessons');
+    const card = qa('#app-root [data-act="open-lesson"]')
+      .find(c => c.getAttribute('data-id') === id);
+    return card ? card.textContent : '';
+  };
+  I.setLang('ru');
+  const ru = cardText('gml-lesson-4');
+  assert(ru.indexOf('1 блок') !== -1 && ru.indexOf('1 блоков') === -1, 'RU card: ' + ru.slice(0, 120));
+  I.setLang('en');
+  const en = cardText('gml-lesson-4');
+  assert(en.indexOf('1 block') !== -1 && en.indexOf('1 blocks') === -1, 'EN card: ' + en.slice(0, 120));
+  I.setLang('mix');
+});
+
+test('the error-bank button stays visible after a wrong answer; the toast clears on advance', () => {
+  App.go('roadmap'); A.openAllWeeks();
+  click(A.dayCard('w1-d1').querySelector('[data-act="day-practice"]'));
+
+  // Q1 — wrong: auto-added, so the button must stay visible and say so.
+  const q1 = T.practiceState().queue[0];
+  click(q('[data-opt="' + (q1.correctIndex === 0 ? 1 : 0) + '"]'));
+  click(byId('btn-check'));
+  let man = byId('btn-manual-error');
+  assert(man && !/\bhidden\b/.test(man.className), 'bank button hidden after a wrong answer');
+  eq(man.textContent.trim(), I.t('tr.q.inBank'), 'bank button label after a wrong answer');
+  assert(byId('toast-root').children.length > 0, 'no toast after the wrong answer');
+
+  // Advance: the previous question's toast must not stack onto Q2.
+  click(byId('btn-next'));
+  eq(byId('toast-root').children.length, 0, 'toast survived into the next question');
+
+  // Q2 — correct: the button is the manual add; clicking flips its label.
+  const q2 = T.practiceState().queue[1];
+  click(q('[data-opt="' + q2.correctIndex + '"]'));
+  click(byId('btn-check'));
+  man = byId('btn-manual-error');
+  eq(man.textContent.trim(), I.t('tr.q.toBank'), 'bank button label after a correct answer');
+  click(man);
+  eq(man.textContent.trim(), I.t('tr.q.inBank'), 'bank button label after the manual add');
+  assert(!/\bhidden\b/.test(man.className), 'bank button hidden after the manual add');
 });
 
 test('L() is backward compatible: strings and string arrays pass through', () => {

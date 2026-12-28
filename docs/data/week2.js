@@ -296,14 +296,18 @@
             ru:
               "<p><strong>Текст:</strong> <em>«В этом году доля футбольных фанатов среди пассажиров аэропорта резко выросла. Потребуется усилить охрану, так как футбольные фанаты часто устраивают беспорядки».</em></p>" +
               "<p><strong>Как ослабить этот вывод?</strong> Нужно проверить, действительно ли это «те самые» фанаты, о которых думает автор. Если выяснится, что нефтяники улетели, а аэропорт запустил <strong>дешёвые семейные билеты для фанатов с маленькими детьми</strong> — допущение о риске беспорядков рушится!</p>" +
+              "<p><strong>Разбор вариантов (та же задача, A–D):</strong> A) «рост обеспечен дешёвыми семейными билетами для родителей с маленькими детьми» — профиль группы сменился, допущение о беспорядках не работает → <strong>ослабляет</strong> ✓; B) «терминал отремонтировали и расширили» — не про риск, а деталь; C) «матчи чаще всего проходят по субботам днём» — расписание, а не профиль болельщиков; D) «два года назад болельщиков оштрафовали на вокзале в другом городе» — не про этот аэропорт (Out of Scope). Верный ход — только A.</p>" +
               "<p><strong>Правило честного эксперимента (Fair Test):</strong> если в школе поменяли сразу <em>две вещи</em> (дали новые учебники <strong>И</strong> наняли лучших репетиторов), то рост баллов нельзя приписать только учебникам!</p>",
             mix:
               "<p><strong>Кейс (Stella Cottrell):</strong> <em>«Доля футбольных фанатов в аэропорту выросла $\\to$ нужно срочно усилить охрану».</em></p>" +
-              "<p><strong>Weaken:</strong> аэропорт запустил семейные акции для болельщиков с детьми (<em>changed profile</em> — фанаты изменились!).<br>" +
-              "<strong>Fair Test (Правило одной переменной):</strong> нельзя менять два фактора сразу (и учебник, и учителя) и хвалить только один.</p>",
+              "<p><strong>Weaken:</strong> аэропорт запустил семейные акции для болельщиков с детьми (<em>changed profile</em> — фанаты изменились!).</p>" +
+              "<p><strong>Почему остальные — ловушки (задача, A–D):</strong> B) ремонт терминала и C) дни матчей — не про профиль группы; D) другой город и два года назад — Out of Scope. Только A меняет допущение о риске беспорядков.</p>" +
+              "<p><strong>Fair Test (Правило одной переменной):</strong> нельзя менять два фактора сразу (и учебник, и учителя) и хвалить только один.</p>",
             en:
               "<p><strong>Example (Stella Cottrell):</strong> <em>\"The share of football fans using the airport rose sharply. Therefore, security must be tightened.\"</em></p>" +
-              "<p><strong>How to weaken:</strong> Show that the group changed — e.g., the airport introduced cheap family packages for fans travelling with young children. Also apply the <strong>Fair Test</strong> rule: if two variables changed at once (new curriculum AND smaller classes), you cannot credit only one.</p>"
+              "<p><strong>How to weaken:</strong> Show that the group changed — e.g., the airport introduced cheap family packages for fans travelling with young children.</p>" +
+              "<p><strong>Why the rest fail (task options A–D):</strong> B) a renovated terminal and C) match days say nothing about the fans' profile; D) a fine issued in another city two years ago is out of scope. Only A changes the assumed risk profile.</p>" +
+              "<p>Also apply the <strong>Fair Test</strong> rule: if two variables changed at once (new curriculum AND smaller classes), you cannot credit only one.</p>"
           }
         },
         {
@@ -322,13 +326,13 @@
               "</ul>",
             mix:
               "<ul>" +
-              "<li><strong>Popularity $\\neq$ Effectiveness:</strong> «многие используют» не доказывает пользу.</li>" +
+              "<li><strong>Popularity ≠ Effectiveness:</strong> «многие используют» не доказывает пользу.</li>" +
               "<li><strong>No Baseline / Control:</strong> прогресс группы без сравнения с контрольной группой за то же время.</li>" +
               "<li><strong>Wrong Direction:</strong> в задаче на <em>Weaken</em> часто подсовывают вариант, который на самом деле <em>Strengthen</em>.</li>" +
               "</ul>",
             en:
               "<ul>" +
-              "<li><strong>Popularity $\\neq$ Effectiveness:</strong> widespread adoption never proves a method works.</li>" +
+              "<li><strong>Popularity ≠ Effectiveness:</strong> widespread adoption never proves a method works.</li>" +
               "<li><strong>Missing Baseline:</strong> improvement over time means nothing without comparing against a control group.</li>" +
               "<li><strong>Wrong Direction:</strong> Weaken questions always include a strong Strengthen distractor (and vice versa).</li>" +
               "</ul>"
@@ -347,9 +351,9 @@
       },
       readTime: "7 мин",
       summary: {
-        ru: "Все формулы AP и GP из A-Level и пробника Cardiff, трюк с прыжком между далёкими членами и 4 примера с полным решением.",
+        ru: "Все формулы AP и GP из A-Level и пробника Cardiff, трюк с прыжком между далёкими членами и 3 примера с полным решением.",
         mix: "Формулы AP/GP, $S_\\infty = \\frac{a}{1-r}$, правило $a_n = S_n - S_{n-1}$ и разбор типовых задач.",
-        en: "Core AP & GP formulas, sum to infinity, the $S_n - S_{n-1}$ shortcut, and four worked non-calculator examples."
+        en: "Core AP & GP formulas, sum to infinity, the $S_n - S_{n-1}$ shortcut, and three worked non-calculator examples."
       },
       sections: [
         {
@@ -371,13 +375,16 @@
               "<li>$n$-й член: $b_n = b_1 \\cdot r^{n - 1}$</li>" +
               "<li>Сумма $n$ членов: $S_n = b_1 \\cdot \\frac{r^n - 1}{r - 1}$</li>" +
               "<li><strong>Бесконечная убывающая сумма (при $|r| < 1$):</strong> $S_\\infty = \\frac{b_1}{1 - r}$</li>" +
-              "</ul>",
+              "</ul>" +
+              "<p><strong>Универсальный шаблон прогрессий (три приёма в одном месте):</strong> (1) член через сумму: $a_1 = S_1$, а при $n \\ge 2$ — $a_n = S_n - S_{n-1}$; (2) бесконечная сумма GP: $S_\\infty = \\frac{b_1}{1-r}$, только при $|r| < 1$; (3) телескопическая разность: $\\frac{1}{n(n+1)} = \\frac{1}{n} - \\frac{1}{n+1}$ — при суммировании соседние члены взаимно уничтожаются.</p>",
             mix:
               "<p><strong>AP (Arithmetic):</strong> $a_n = a_1 + (n - 1)d$; $\\quad S_n = \\frac{2a_1 + (n - 1)d}{2} \\cdot n = \\frac{a_1 + a_n}{2} \\cdot n$.</p>" +
-              "<p><strong>GP (Geometric):</strong> $b_n = b_1 r^{n-1}$; $\\quad S_n = \\frac{b_1(r^n - 1)}{r - 1}$; $\\quad S_\\infty = \\frac{b_1}{1 - r}$ при $|r| < 1$.</p>",
+              "<p><strong>GP (Geometric):</strong> $b_n = b_1 r^{n-1}$; $\\quad S_n = \\frac{b_1(r^n - 1)}{r - 1}$; $\\quad S_\\infty = \\frac{b_1}{1 - r}$ при $|r| < 1$.</p>" +
+              "<p><strong>Универсальный шаблон (три приёма):</strong> (1) $a_1 = S_1$, при $n \\ge 2$ — $a_n = S_n - S_{n-1}$; (2) $S_\\infty = \\frac{b_1}{1-r}$ только при $|r| < 1$; (3) телескопическая разность: $\\frac{1}{n(n+1)} = \\frac{1}{n} - \\frac{1}{n+1}$ — соседние члены сокращаются.</p>",
             en:
               "<p><strong>Arithmetic Progression (AP):</strong> $a_n = a_1 + (n - 1)d$; $\\quad S_n = \\frac{n}{2}[2a_1 + (n - 1)d] = \\frac{n}{2}(a_1 + l)$.</p>" +
-              "<p><strong>Geometric Progression (GP):</strong> $b_n = b_1 r^{n-1}$; $\\quad S_n = \\frac{b_1(r^n - 1)}{r - 1}$; $\\quad S_\\infty = \\frac{b_1}{1 - r}$ for $|r| < 1$.</p>"
+              "<p><strong>Geometric Progression (GP):</strong> $b_n = b_1 r^{n-1}$; $\\quad S_n = \\frac{b_1(r^n - 1)}{r - 1}$; $\\quad S_\\infty = \\frac{b_1}{1 - r}$ for $|r| < 1$.</p>" +
+              "<p><strong>Universal progressions template (the three techniques in one place):</strong> (1) term from a partial sum: $a_1 = S_1$ and, for $n \\ge 2$, $a_n = S_n - S_{n-1}$; (2) infinite GP sum: $S_\\infty = \\frac{b_1}{1-r}$, only for $|r| < 1$; (3) telescoping difference: $\\frac{1}{n(n+1)} = \\frac{1}{n} - \\frac{1}{n+1}$ — adjacent terms cancel when summed.</p>"
           }
         },
         {
@@ -404,7 +411,7 @@
             en:
               "<p><strong>1. Direct step in AP:</strong> $d = \\frac{a_m - a_k}{m - k}$ (e.g., $a_3=11, a_8=31 \\implies d = 4$).</p>" +
               "<p><strong>2. Term from sum:</strong> $a_n = S_n - S_{n-1}$. If $S_n = 3n^2 + 2n$, then $a_5 = S_5 - S_4 = 85 - 56 = 29$.</p>" +
-              "<p><strong>3. Ratio equations:</strong> if $U_6 : U_{16} = 4 : 9$, write $9(a+5d) = 4(a+15d) \\implies a = 3d$ and substitute into the second equation.</p>"
+              "<p><strong>3. Ratio equations:</strong> if $a_6 : a_{16} = 4 : 9$, write $9(a_1+5d) = 4(a_1+15d) \\implies a_1 = 3d$ and substitute into the second equation.</p>"
           }
         },
         {
@@ -434,7 +441,7 @@
               "<li>Always use $(n-1)$, never $n$, in $a_1 + (n-1)d$ and $b_1 r^{n-1}$.</li>" +
               "<li>$b_1 r^{n-1}$ is NOT $(b_1 r)^{n-1}$.</li>" +
               "<li>For decreasing APs, $d$ is negative.</li>" +
-              "<li>$S_\\infty = \\frac{b_1}{1-r}$ is valid ONLY when $|r| < 1$. Watch for $r = \\pm k$ when only positive-term restrictions are omitted or stated.</li>" +
+              "<li>$S_\\infty = \\frac{b_1}{1-r}$ is valid ONLY when $|r| < 1$. And watch for TWO signs: if a problem gives $r^2 = \\frac{1}{9}$, then $r = \\frac{1}{3}$ or $r = -\\frac{1}{3}$ — both fit $|r| < 1$, so check whether the problem says all terms are positive.</li>" +
               "</ul>"
           }
         }
@@ -492,9 +499,9 @@
         {
           type: "algorithm",
           title: {
-            ru: "2. Три типовых примера из пробника Cardiff",
+            ru: "2. Четыре типовых примера из пробника Cardiff",
             mix: "2. Три приёма с разобранными примерами",
-            en: "2. Three Worked Exam Templates"
+            en: "2. Four Worked Exam Templates"
           },
           content: {
             ru:
@@ -513,7 +520,8 @@
             en:
               "<p><strong>1. Power in base:</strong> $\\log_8(32) = \\log_{2^3}(2^5) = \\frac{5}{3}$.</p>" +
               "<p><strong>2. Nested logs (outside-in):</strong> $\\log_2(\\log_3(x-1)) = 1 \\implies \\log_3(x-1) = 2 \\implies x - 1 = 9 \\implies x = 10$.</p>" +
-              "<p><strong>3. Factor smallest power:</strong> $3^{x+2} - 3^x = 72 \\implies 3^x(3^2 - 1) = 72 \\implies 3^x = 9 \\implies x = 2$.</p>"
+              "<p><strong>3. Factor smallest power:</strong> $3^{x+2} - 3^x = 72 \\implies 3^x(3^2 - 1) = 72 \\implies 3^x = 9 \\implies x = 2$.</p>" +
+              "<p><strong>4. Quadratic substitution:</strong> solve $2^{2x} - 6 \\cdot 2^x + 8 = 0$.<br>Let $t = 2^x > 0$. Then $t^2 - 6t + 8 = 0 \\implies t = 2$ or $t = 4 \\implies x = 1$ or $x = 2$.</p>"
           }
         },
         {
@@ -731,7 +739,7 @@
       "difficulty": "medium",
       "isMock": true,
       "question": {
-        "ru": "Музей науки закроется в следующем месяце, если либо город не выделит экстренный грант, либо частный спонсор не покроет долги.\n\nЕсли известно, что музей НЕ закрылся в следующем месяце, что можно утверждать наверняка?",
+        "ru": "Музей науки закроется в следующем месяце, если ни город не выделит экстренный грант, ни частный спонсор не покроет долги.\n\nЕсли известно, что музей НЕ закрылся в следующем месяце, что можно утверждать наверняка?",
         "mix": "The Science Museum will close next month unless either the city approves an emergency grant or a private donor pays off its debts.\n\nIf the museum does NOT close next month, which statement MUST be true?",
         "en": "The Science Museum will close next month unless either the city approves an emergency grant or a private donor pays off its debts.\n\nIf the museum does NOT close next month, which statement MUST be true?"
       },
@@ -758,21 +766,21 @@
       "correctIndex": 2,
       "explanation": {
         "ru": {
-          "correct": "C — правило 'закроется, если не A и не B' означает: раз не закрылся, то хотя бы одно из спасительных условий (A или B, или оба) выполнилось.",
+          "correct": "C — условие «закроется, если не выполнится ни одно» = ¬(A ∨ B) (закон де Моргана: «ни то, ни другое» = «не A и не B»). Раз музей не закрылся — сработало хотя бы одно из спасительных условий: грант города ИЛИ помощь спонсора (возможно, оба). Это и утверждает C; вариант A («сработали оба сразу») из условия не следует.",
           "distractors": [
             "A, B — требуют слишком многого (мы не знаем, сработало одно условие или сразу оба).",
             "D — выходит далеко за рамки условия."
           ]
         },
         "mix": {
-          "correct": "C — конструкция 'unless A or B': если музей выжил, сработало хотя бы одно из условий (A, B или оба).",
+          "correct": "C — конструкция 'unless A or B' (= закроется, если ¬(A∨B)): если музей выжил, сработало хотя бы одно из условий (A, B или оба), но не обязательно оба.",
           "distractors": [
             "A, B — необоснованно сужают варианты.",
             "D — преувеличение ('never')."
           ]
         },
         "en": {
-          "correct": "C — 'Close unless A or B' means surviving requires at least one of A or B (or both) to happen.",
+          "correct": "C — 'Close unless A or B' means surviving requires at least one of A or B (or both) to happen; both happening (option A) is not guaranteed.",
           "distractors": [
             "A, B — we cannot know which specific option occurred or whether both did.",
             "D — unsupported future claim."
@@ -816,20 +824,21 @@
         "ru": {
           "correct": "C — Карлос прямо соглашается с её фактом ('действительно отлично владеют'), но указывает на скрытое допущение: скорость в инструменте — не главный критерий эффективности.",
           "distractors": [
-            "A — Карлос не спорит про ИИ-редактор.",
-            "C, D — искажают позицию Карлоса."
+            "A — Карлос не спорит про ИИ-редактор: он соглашается («действительно отлично владеют»).",
+            "B — Карлос не называет редактор бесполезным.",
+            "D — про будущее (превзойти опытных сотрудников) Карлос ничего не утверждает."
           ]
         },
         "mix": {
           "correct": "C — Карлос не отрицает посылку Сании, а бьёт по её допущению о главном критерии оценки (Manhattan CR two-speaker pattern).",
           "distractors": [
-            "A, C, D — не отражают ответ Карлоса."
+            "A, B, D — не отражают ответ Карлоса."
           ]
         },
         "en": {
           "correct": "C — Carlos concedes Sania's factual premise ('certainly use that tool well') and instead attacks her underlying criterion for effectiveness.",
           "distractors": [
-            "A, C, D — misstate Carlos's position."
+            "A, B, D — misstate Carlos's position."
           ]
         }
       }
@@ -928,21 +937,21 @@
           "correct": "D — разрыв между 'много людей рядом' и 'много велосипедистов'. Тест отрицания: если работники НЕ захотят или не смогут (нет велосипедов, далеко живут) пересесть, роста не будет!",
           "distractors": [
             "A, C — не влияют на сам факт пересадки на велосипед.",
-            "D — слишком сильное слово 'Все' (extreme trap)."
+            "B — слишком сильное слово «Все» (extreme trap): для вывода достаточно значительной части работников."
           ]
         },
         "mix": {
           "correct": "D — по Negation Test: если работники не захотят/не смогут пересесть, вывод рушится.",
           "distractors": [
             "A, C — Out of Scope.",
-            "D — крайность ('All')."
+            "B — крайность («All»): достаточно «значительной доли»."
           ]
         },
         "en": {
           "correct": "D — Negation Test: if office workers are unwilling or unable to switch to bikes, cycling trips will not rise sharply.",
           "distractors": [
             "A, C — out of scope.",
-            "D — overly extreme ('All')."
+            "B — overly extreme ('All'): a substantial share would suffice."
           ]
         }
       }
@@ -1149,21 +1158,21 @@
           "correct": "C — автор приравнивает «покупают меньше бумажных словарей» к «меньше учат языки». Это верно только если ученики не заменили бумагу электронными словарями.",
           "distractors": [
             "A — это дало бы альтернативное объяснение, т.е. ОСЛАБИЛО бы вывод (Reverse Logic trap!).",
-            "C, D — не относятся к изучению иностранных языков."
+            "B, D — не относятся к изучению иностранных языков (родной язык и часы работы магазина)."
           ]
         },
         "mix": {
           "correct": "C — классическое исключение очевидной замены (онлайн-словари). Вариант A — Reverse Logic (ослабляет аргумент).",
           "distractors": [
             "A — Reverse Logic.",
-            "C, D — Out of Scope."
+            "B, D — Out of Scope (родной язык и часы магазина — не про иностранные языки)."
           ]
         },
         "en": {
           "correct": "C — if students simply moved from print to digital dictionaries, falling print sales do not show less language study.",
           "distractors": [
             "A — Reverse Logic trap (it weakens rather than supports the conclusion).",
-            "C, D — out of scope."
+            "B, D — out of scope (native-language lessons and shop hours are not about foreign languages)."
           ]
         }
       }
@@ -1261,21 +1270,21 @@
           "correct": "A — пример из учебника Stella Cottrell: меняет профиль группы («семейные пары с детьми» вряд ли устроят погром), подрывая необходимость усиленной охраны.",
           "distractors": [
             "B, C — не влияют на уровень риска безопасности.",
-            "D — скорее усиливает, чем ослабляет (Wrong Direction)."
+            "D — не относится к делу: другой город и два года назад (Irrelevant)."
           ]
         },
         "mix": {
           "correct": "A — разрушает допущение, что новые болельщики в этом аэропорту склонны к беспорядкам.",
           "distractors": [
             "B, C — нейтральны.",
-            "D — работает в обратную сторону (Strengthen)."
+            "D — Out of Scope: другой город и два года назад."
           ]
         },
         "en": {
           "correct": "A — breaks the assumption that the incoming fans match the high-risk profile.",
           "distractors": [
             "B, C — neutral details.",
-            "D — strengthens rather than weakens."
+            "D — irrelevant: a different city, two years ago."
           ]
         }
       }
@@ -1316,20 +1325,21 @@
         "ru": {
           "correct": "D — нарушение правила одной переменной (Fair Test): изменились два фактора сразу, поэтому нельзя приписать весь результат только планшетам.",
           "distractors": [
-            "A, D — скорее усилили бы вывод (если бы несмотря на игры баллы выросли).",
+            "A — игры на планшетах не снимают вторую изменённую переменную (размер групп).",
+            "B — прежний опыт студентов не объясняет рост баллов.",
             "C — вопрос бюджета не отменяет эффективности для оценок."
           ]
         },
         "mix": {
           "correct": "D — нарушен Fair Test: две переменные изменились одновременно (планшеты + малые группы).",
           "distractors": [
-            "A, C, D — не объясняют ошибку причинности в эксперименте."
+            "A, B, C — не объясняют ошибку причинности в эксперименте."
           ]
         },
         "en": {
           "correct": "D — violates the Fair Test principle: two interventions happened simultaneously, so we cannot isolate the effect of the tablets.",
           "distractors": [
-            "A, C, D — do not address the confounding variable."
+            "A, B, C — do not address the confounding variable."
           ]
         }
       }
@@ -1370,19 +1380,19 @@
         "ru": {
           "correct": "C — Тест двух путей (Evaluate): если ДА (были скидки/реклама) — вывод про дизайн рушится; если НЕТ (условия были равны) — вывод усиливается!",
           "distractors": [
-            "A, C, D — не влияют на причину роста заказов."
+            "A, B, D — не влияют на причину роста заказов."
           ]
         },
         "mix": {
           "correct": "C — проходит Two-Paths Test: 'Да' (была реклама) ослабляет вывод, 'Нет' (ничего больше не менялось) усиливает.",
           "distractors": [
-            "A, C, D — не дают противоположного влияния на вывод."
+            "A, B, D — не дают противоположного влияния на вывод."
           ]
         },
         "en": {
           "correct": "C — passes the Two-Paths Test: 'Yes' (discounts/ads ran too) weakens the design claim; 'No' strengthens it.",
           "distractors": [
-            "A, C, D — do not test alternative causes."
+            "A, B, D — do not test alternative causes."
           ]
         }
       }
@@ -1424,21 +1434,21 @@
           "correct": "D — контрольная группа показывает, что эффект проявился строго там, где была зарядка (исключает погоду, транспорт и т.д.).",
           "distractors": [
             "A, C — ослабляют вывод (показывают внешнюю причину).",
-            "D — не относится к пунктуальности."
+            "B — музыка на зарядке не про пунктуальность (Out of Scope)."
           ]
         },
         "mix": {
           "correct": "D — контрольные классы (control group) подтверждают, что причина именно в зарядке, а не в автобусах/погоде.",
           "distractors": [
-            "A, C — Weaken.",
-            "D — Out of Scope."
+            "A, C — Weaken (внешняя причина).",
+            "B — Out of Scope (музыка не про пунктуальность)."
           ]
         },
         "en": {
           "correct": "D — a control group showing no change rules out external factors (like buses or weather) and strengthens the causal link.",
           "distractors": [
-            "A, C — weaken the conclusion.",
-            "D — irrelevant."
+            "A, C — weaken the conclusion (an external cause).",
+            "B — irrelevant to punctuality."
           ]
         }
       }
@@ -1588,20 +1598,22 @@
         "ru": {
           "correct": "B — прыжок: $d = \\frac{31 - 11}{8 - 3} = 4$. Тогда $a_1 = 11 - 2 \\cdot 4 = 3$. Сумма: $S_{10} = \\frac{2(3) + 9(4)}{2} \\cdot 10 = 21 \\cdot 10 = 210$.",
           "distractors": [
-            "A — ошибка в нахождении $a_1$ (взяли $11 - 3 \\cdot 4 = -1$).",
+            "A — ошибка в $a_1$: вычли $2 \\cdot 5 = 10$ (число шагов $8 - 3$) вместо $2d = 8$, получили $a_1 = 1$ и $S_{10} = 5(2 + 36) = 190$.",
             "C, D, E — ошибки с числом шагов $(n - 1)$."
           ]
         },
         "mix": {
           "correct": "B — $d = \\frac{31-11}{5} = 4$, $a_1 = 11 - 8 = 3$, $S_{10} = \\frac{6 + 36}{2} \\cdot 10 = 210$.",
           "distractors": [
-            "A, C, D, E — ошибки индексации $(n-1)$."
+            "A — ошибки индексации: $a_1 = 11 - 2 \\cdot 5 = 1$ (перепутали $d$ с числом шагов), сумма $190$ вместо $210$.",
+            "C, D, E — ошибки индексации $(n-1)$."
           ]
         },
         "en": {
           "correct": "B — $d = \\frac{31-11}{8-3} = 4$, so $a_1 = 11 - 2(4) = 3$. Thus $S_{10} = \\frac{10}{2}[2(3) + 9(4)] = 5 \\times 42 = 210$.",
           "distractors": [
-            "A, C, D, E — off-by-one errors in $a_1$ or $(n-1)$."
+            "A — indexing slip: $a_1 = 11 - 2(5) = 1$ (mixing up $d$ with the number of steps), giving $190$ instead of $210$.",
+            "C, D, E — off-by-one errors in $a_1$ or $(n-1)$."
           ]
         }
       }
@@ -1760,19 +1772,25 @@
         "ru": {
           "correct": "D — из $\\frac{a_1 + 5d}{a_1 + 15d} = \\frac{4}{9}$ следует $9a_1 + 45d = 4a_1 + 60d \\implies 5a_1 = 15d \\implies a_1 = 3d$. Тогда $a_1(a_1 + 2d) = 3d \\cdot 5d = 15d^2 = 135 \\implies d^2 = 9 \\implies d = 3$.",
           "distractors": [
-            "D — это $d^2 = 9$ (или $a_1 = 3d = 9$)."
+            "B — это $d^2 = 9$ (или $a_1 = 3d = 9$), а спрашивали $d = 3$.",
+            "E — это $a_3 = 15$ (третий член), а не разность.",
+            "A, C — не проходят проверку $15d^2 = 135$: при $d = 2$ это $60$, при $d = 5$ это $375$."
           ]
         },
         "mix": {
           "correct": "D — $9(a_1+5d) = 4(a_1+15d) \\implies a_1 = 3d$. Тогда $3d(5d) = 135 \\implies d^2 = 9 \\implies d = 3$.",
           "distractors": [
-            "D — это $a_1 = 9$, а спрашивали $d$."
+            "B — это $a_1 = 9$ (и $d^2 = 9$), а спрашивали $d = 3$.",
+            "E — это $a_3 = 15$, а не разность.",
+            "A, C — проверка $15d^2 = 135$ не проходит ($60$ и $375$)."
           ]
         },
         "en": {
           "correct": "D — $9(a_1+5d) = 4(a_1+15d) \\implies a_1 = 3d$. Substituting into $a_1(a_1+2d) = 135$ gives $15d^2 = 135 \\implies d = 3$.",
           "distractors": [
-            "D — that is $a_1 = 9$ (or $d^2$)."
+            "B — that is $a_1 = 9$ (or $d^2 = 9$), not the difference $d$.",
+            "E — that is $a_3 = 15$, not the difference.",
+            "A, C — fail the check $15d^2 = 135$ (they give $60$ and $375$)."
           ]
         }
       }
@@ -2155,19 +2173,19 @@
         "ru": {
           "correct": "D — замена $t = 2^x > 0$: $t^2 - 6t + 8 = 0 \\implies t_1 = 2, t_2 = 4$. Тогда $2^x = 2 \\implies x_1 = 1$ и $2^x = 4 \\implies x_2 = 2$. Сумма корней: $1 + 2 = 3$.",
           "distractors": [
-            "D — это сумма $t_1 + t_2 = 6$, а не $x_1 + x_2$!"
+            "B — это сумма $t_1 + t_2 = 6$ (по теореме Виета для $t$), а не $x_1 + x_2 = 3$!"
           ]
         },
         "mix": {
           "correct": "D — $t^2 - 6t + 8 = 0 \\implies t = 2, 4 \\implies x = 1, 2$. Сумма $1 + 2 = 3$.",
           "distractors": [
-            "D — сумма $t$ по Виету вместо суммы $x$."
+            "B — сумма $t$ по Виету ($6$) вместо суммы $x$ ($3$)."
           ]
         },
         "en": {
           "correct": "D — let $t = 2^x > 0$: $t^2 - 6t + 8 = 0 \\implies t = 2$ or $4$, giving $x = 1$ or $2$. Sum: $1 + 2 = 3$.",
           "distractors": [
-            "D — that is the sum of $t$, not $x$."
+            "B — that is the sum of $t$ ($6$), not of $x$ ($3$)."
           ]
         }
       }

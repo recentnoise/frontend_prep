@@ -28,7 +28,7 @@ python3 -m http.server 8181
 node tests/audit.test.js
 ```
 
-73 теста на Node + jsdom, без сборщика и без пакета тестов.
+75 тестов на Node + jsdom, без сборщика и без пакета тестов.
 
 ---
 
