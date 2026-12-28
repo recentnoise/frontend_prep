@@ -316,7 +316,7 @@ test('the correct letter is never listed among the wrong options', () => {
   const bad = [];
   D.questions.forEach(x => {
     const correct = LETTERS[x.correctIndex];
-    deepStrings(x.explanation.distractors || []).forEach(d => {
+    allExplanations(x).distractors.forEach(d => {
       const s = String(d);
       const m = s.match(/^\s*([A-E]\b(?:\s*(?:,|;|\+|and|и)\s*[A-E]\b)*)/);
       const lead = m ? (m[1].match(/[A-E]/g) || []) : [];
@@ -347,8 +347,10 @@ test('no raw markdown in rendered strings', () => {
       bad.push('LaTeX outside $…$ in «' + clip(s) + '»');
     }
   });
-  D.questions.forEach(x => scan([x.question, x.options,
-    x.explanation && x.explanation.correct, x.explanation && x.explanation.distractors]));
+  D.questions.forEach(x => {
+    const ex = allExplanations(x);
+    scan([x.question, x.options].concat(ex.correct, ex.distractors));
+  });
   D.lessons.forEach(l => scan([l.title, l.summary,
     (l.sections || []).map(sec => [sec.title, sec.content])]));
   D.openQuestions.forEach(o => scan([o.prompt, o.modelAnswer]));

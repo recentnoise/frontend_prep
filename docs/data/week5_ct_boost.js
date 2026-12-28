@@ -1248,7 +1248,7 @@
       difficulty: "medium",
       isMock: true,
       question: {
-        ru: "Luiz и Bianca — брат и сестра, ходят в одну школу. Luiz проходит 900 м по тропинке со скоростью 1.5 м/с. Bianca едет на велосипеде 1.5 км по дорогам со скоростью 5 м/с. Оба собираются быть в школе к 8:55 утра. Кто должен выйти из дома раньше и на сколько?",
+        ru: "Luiz и Bianca — брат и сестра, ходят в одну школу. Luiz проходит 900 м по тропинке со скоростью 1,5 м/с. Bianca едет на велосипеде 1,5 км по дорогам со скоростью 5 м/с. Оба собираются быть в школе к 8:55 утра. Кто должен выйти из дома раньше и на сколько?",
         mix: "Luiz and Bianca are brother and sister going to the same school. Luiz walks 900 m along a footpath at 1.5 m/s. Bianca cycles 1.5 km along the roads at 5 m/s. They both plan to arrive at school at 8:55 a.m.\nWho must leave home first, and by how much?",
         en: "Luiz and Bianca are brother and sister going to the same school. Luiz walks 900 m along a footpath at 1.5 m/s. Bianca cycles 1.5 km along the roads at 5 m/s. They both plan to arrive at school at 8:55 a.m.\nWho must leave home first, and by how much?"
       },

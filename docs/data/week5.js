@@ -221,14 +221,14 @@
       difficulty: "medium",
       isMock: true,
       question: {
-        ru: "Ученик хочет выбрать ноутбук с весом НЕ БОЛЕЕ 1.5 кг, экраном ОТ 14 дюймов и по минимальной цене:<br>• Model A: 1.2 кг | 13.3\" | 310 000 тг<br>• Model B: 1.6 кг | 14.0\" | 290 000 тг<br>• Model C: 1.4 кг | 14.0\" | 360 000 тг<br>• Model D: 1.3 кг | 15.6\" | 390 000 тг<br>Какую модель выбрать?",
+        ru: "Ученик хочет выбрать ноутбук с весом НЕ БОЛЕЕ 1,5 кг, экраном ОТ 14 дюймов и по минимальной цене:<br>• Model A: 1,2 кг | 13.3\" | 310 000 тг<br>• Model B: 1,6 кг | 14.0\" | 290 000 тг<br>• Model C: 1,4 кг | 14.0\" | 360 000 тг<br>• Model D: 1,3 кг | 15.6\" | 390 000 тг<br>Какую модель выбрать?",
         en: "A student needs a laptop weighing AT MOST 1.5 kg, with a screen AT LEAST 14 inches, at the lowest price:<br>• Model A: 1.2 kg | 13.3\" | 310,000 tenge<br>• Model B: 1.6 kg | 14.0\" | 290,000 tenge<br>• Model C: 1.4 kg | 14.0\" | 360,000 tenge<br>• Model D: 1.3 kg | 15.6\" | 390,000 tenge<br>Which model should be chosen?"
       },
       options: ["A) Model A", "B) Model B", "C) Model C", "D) Model D"],
       correctIndex: 2,
       explanation: {
         correct: {
-          ru: "C — Model A отпадает по экрану (13.3\" < 14\"), Model B отпадает по весу (1.6 > 1.5 кг). Из подходящих C и D дешевле Model C.",
+          ru: "C — Model A отпадает по экрану (13.3\" < 14\"), Model B отпадает по весу (1.6 > 1,5 кг). Из подходящих C и D дешевле Model C.",
           en: "C — A fails screen size, B fails weight limit; between C and D, C is cheaper."
         },
         distractors: {
@@ -501,7 +501,7 @@
         ru: "Функция задана как $f(x) = \\frac{5x + 1}{x - 2}$ при $x \\neq 2$. Найдите $f^{-1}(7)$.",
         en: "The function is defined by $f(x) = \\frac{5x + 1}{x - 2}$ for $x \\neq 2$. Find $f^{-1}(7)$."
       },
-      options: ["A) 7.2", "B) 7.5", "C) 6", "D) 8.5", "E) 5"],
+      options: ["A) 7,2", "B) 7,5", "C) 6", "D) 8,5", "E) 5"],
       correctIndex: 1,
       explanation: {
         correct: {

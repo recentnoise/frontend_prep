@@ -55,7 +55,7 @@
         "content": {
           "ru": "<p>Вопрос «о предвзятости» может быть про два разных места. Сначала определи, что спрашивает задание, — и только потом запускай чек-лист:</p><ul><li><strong>«Как сказано?» — тон формулировки (Wording / Tone).</strong> Активен, когда вопрос про <em>wording</em> варианта ответа, заголовок, резюме или «most neutral / least biased option». Здесь работает <strong>словарь красных флагов</strong> (оценочные слова, cherry-picking, should/must): предвзятость живёт <em>внутри самого предложения</em>.</li><li><strong>«Кому веришь?» — надёжность источника (Source Credibility).</strong> Активен, когда вопрос про <em>свидетеля, исследование, рекламодателя или силу доказательства</em>. Здесь работает <strong>RAVEN</strong>: предвзятость живёт в <em>источнике</em> информации, а само предложение может быть идеально нейтральным.</li></ul><p>Оба навыка в тесте называются «bias», но чип активен только один. Правило: <strong>сначала читай вопрос</strong>. «Which option is most neutral?» — тон. «Which source is the most reliable / what weakens the claim?» — RAVEN. Главная интуитивная ошибка — проверять тон там, где просят оценить источник, и наоборот.</p>",
           "mix": "<p>Один и тот же вопрос «о предвзятости» может быть про два разных места. Сначала определи, что спрашивает задание, — и только потом запускай чек-лист:</p><ul><li><strong>«Как сказано?» — тон формулировки (Wording / Tone).</strong> Активен, когда вопрос про <em>wording</em> варианта ответа, заголовок (headline), резюме (summary) или «most neutral / least biased option». Здесь работает <strong>словарь красных флагов</strong> (Loaded words, Cherry-picking, should/must): предвзятость живёт <em>внутри самого предложения</em>.</li><li><strong>«Кому веришь?» — надёжность источника (Source Credibility).</strong> Активен, когда вопрос про <em>свидетеля, исследование, рекламодателя или силу доказательства</em>. Здесь работает <strong>RAVEN</strong>: предвзятость живёт в <em>источнике</em> информации, а само предложение может быть идеально нейтральным.</li></ul><p>Оба навыка называются «bias», но чип активен только один. Правило: <strong>сначала читай вопрос</strong>. «Which option is most neutral?» — тон. «Which source is the most reliable / what weakens the claim?» — RAVEN. Интуитивная ошибка — проверять тон там, где просят оценить источник, и наоборот.</p>",
-          "en": "<p>A question about 'bias' can be about two different places. Decide what the task asks first — and only then run the right checklist:</p><ul><li><strong>'How is it said?' — the tone of the wording.</strong> Active when the question is about an option's <em>wording</em>, a headline, a summary, or the most neutral / least biased choice. Run the <strong>red-flag word bank</strong> (loaded words, cherry-picking, should/must): the bias lives <em>inside the sentence itself</em>.</li><li><strong>'Whom do you believe?' — source credibility.</strong> Active when the question is about a <em>witness, a study, an advertiser, or the strength of the evidence</em>. Run <strong>RAVEN</strong>: the bias lives in the <em>source</em> of the information, while the sentence itself may be perfectly neutral.</li></ul><p>Both skills are called 'bias' in the test, but only one chip is active at a time. The rule: <strong>read the question first</strong>. 'Which option is most neutral?' — tone. 'Which source is the most reliable, or what weakens the claim?' — RAVEN. The intuition trap is checking tone where a source must be judged, or the reverse.</p>"
+          "en": "<p>A question about “bias” can be about two different places. Decide what the task asks first — and only then run the right checklist:</p><ul><li><strong>'How is it said?' — the tone of the wording.</strong> Active when the question is about an option's <em>wording</em>, a headline, a summary, or the most neutral / least biased choice. Run the <strong>red-flag word bank</strong> (loaded words, cherry-picking, should/must): the bias lives <em>inside the sentence itself</em>.</li><li><strong>'Whom do you believe?' — source credibility.</strong> Active when the question is about a <em>witness, a study, an advertiser, or the strength of the evidence</em>. Run <strong>RAVEN</strong>: the bias lives in the <em>source</em> of the information, while the sentence itself may be perfectly neutral.</li></ul><p>Both skills are called “bias” in the test, but only one chip is active at a time. The rule: <strong>read the question first</strong>. “Which option is most neutral?” — tone. “Which source is the most reliable, or what weakens the claim?” — RAVEN. The intuition trap is checking tone where a source must be judged, or the reverse.</p>"
         }
       },
       {
@@ -67,7 +67,7 @@
         "content": {
           "ru": "<p><strong>Кейс:</strong> журнал «Здоровье» печатает рекламу витаминного напитка. Знаменитая певица, получившая гонорар от бренда, заявляет: «Напиток даёт 100% защиту от простуды». Пройдём пять букв подряд:</p><ul><li><strong>R — Reputation:</strong> журнал зарабатывает на рекламе, а не на медицинской редакции — репутация точности слабая.</li><li><strong>A — Ability to observe:</strong> певица пила напиток сама, но один человек — не исследование, и «эффект» она наблюдает только на себе — слабо.</li><li><strong>V — Vested interest:</strong> гонорар от производителя — прямая выгода рекламировать, правда ли это.</li><li><strong>E — Expertise:</strong> сценические успехи не делают её иммунологом — экспертности в этой области нет.</li><li><strong>N — Neutrality:</strong> восторженный отзыв без единого «но» — позиция продаётся, а не обсуждается.</li></ul><p><strong>Вердикт:</strong> ноль из пяти букв в плюс — источник ненадёжен, заявлению нужно независимое подтверждение. Тонкость: сама фраза может звучать даже «фактово» (целых 100%!), но RAVEN судит не о словах, а о том, <em>кто</em> их говорит. В терминах мостика выше — это чип «кому веришь».</p>",
           "mix": "<p><strong>Кейс:</strong> журнал «Здоровье» печатает рекламу витаминного напитка. Знаменитая певица, получившая гонорар (paid fee) от бренда, заявляет: «Напиток даёт 100% защиту от простуды». Пройдём пять букв RAVEN подряд:</p><ul><li><strong>R — Reputation:</strong> журнал зарабатывает на рекламе, а не на medical editorial board — reputation точности слабая.</li><li><strong>A — Ability to observe:</strong> певица пила напиток сама, но один человек — не study, и «эффект» она наблюдает только на себе — слабо.</li><li><strong>V — Vested interest:</strong> гонорар от производителя — прямая выгода рекламировать, правда ли это.</li><li><strong>E — Expertise:</strong> сценические успехи не делают её иммунологом — expertize в этой области нет.</li><li><strong>N — Neutrality:</strong> восторженный review без единого «но» — позиция продаётся, а не обсуждается.</li></ul><p><strong>Вердикт (verdict):</strong> ноль из пяти букв в плюс — источник unreliable, заявлению нужно независимое подтверждение. Тонкость: сама фраза может звучать «фактово» (целых 100%!), но RAVEN судит не о словах, а о том, <em>кто</em> их говорит — это чип «кому веришь» (source credibility).</p>",
-          "en": "<p><strong>The case:</strong> a health magazine prints an advert for a vitamin drink. A famous singer, paid a fee by the brand, claims: 'The drink gives 100% protection against winter colds.' Run the five letters in order:</p><ul><li><strong>R — Reputation:</strong> the magazine earns from adverts, not from a medical editorial board — a weak track record for accuracy.</li><li><strong>A — Ability to observe:</strong> the singer tried the drink herself, but one person is not a study, and she observed the effect only in herself — weak.</li><li><strong>V — Vested interest:</strong> a fee from the manufacturer — a direct incentive to advertise whether or not it is true.</li><li><strong>E — Expertise:</strong> stage success does not make her an immunologist — no expertise in this field.</li><li><strong>N — Neutrality:</strong> a glowing review without a single 'but' — a position is being sold, not examined.</li></ul><p><strong>Verdict:</strong> zero of the five letters score positive — the source is unreliable, and the claim needs independent confirmation. The subtlety: the sentence may even sound factual ('a whole 100%!'), but RAVEN judges not the words but <em>who</em> speaks them. In the bridge's terms, this is the 'whom do you believe' chip.</p>"
+          "en": "<p><strong>The case:</strong> a health magazine prints an advert for a vitamin drink. A famous singer, paid a fee by the brand, claims: “The drink gives 100% protection against winter colds.” Run the five letters in order:</p><ul><li><strong>R — Reputation:</strong> the magazine earns from adverts, not from a medical editorial board — a weak track record for accuracy.</li><li><strong>A — Ability to observe:</strong> the singer tried the drink herself, but one person is not a study, and she observed the effect only in herself — weak.</li><li><strong>V — Vested interest:</strong> a fee from the manufacturer — a direct incentive to advertise whether or not it is true.</li><li><strong>E — Expertise:</strong> stage success does not make her an immunologist — no expertise in this field.</li><li><strong>N — Neutrality:</strong> a glowing review without a single “but” — a position is being sold, not examined.</li></ul><p><strong>Verdict:</strong> zero of the five letters score positive — the source is unreliable, and the claim needs independent confirmation. The subtlety: the sentence may even sound factual (“a whole 100%!”), but RAVEN judges not the words but <em>who</em> speaks them. In the bridge's terms, this is the “whom do you believe” chip.</p>"
         }
       },
       {
@@ -79,19 +79,19 @@
         "content": {
           "ru": "<p><strong>Кейс:</strong> отчёт завода гласит: «Выбросы сокращены на 15% за год — мы лидер экологической ответственности». Ни слова о том, что выпуск продукции за тот же год упал на 30%. Проверим арифметикой: возьми прошлый год за 100 — так проще всего.</p><ul><li>Выбросы: было $100$, стало меньше на 15%: $100 \\times 0.85 = 85$.</li><li>Выпуск: было $100$ единиц, упал на 30%: $100 \\times 0.70 = 70$ единиц.</li><li>Выбросы на единицу продукции: $\\frac{85}{70} \\approx 1.21$ — на $\\approx 21\\%$ больше, чем годом раньше.</li></ul><p><strong>Вердикт:</strong> $\\frac{0.85}{0.70} > 1$ — удельные выбросы выросли, хотя заголовок говорит «сократили». Отчёт показал числитель и спрятал знаменатель: это и есть <strong>cherry-picking</strong> в чистом виде. Правило: услышал процент по одному числу — найди второе число и посчитай отношение, а не верь слову «сократили».</p>",
           "mix": "<p><strong>Кейс:</strong> отчёт завода гласит: «Выбросы сокращены на 15% за год — мы лидер экологической ответственности». Ни слова о том, что output (выпуск продукции) за тот же год упал на 30%. Проверим арифметикой: возьми прошлый год за 100.</p><ul><li>Emissions (выбросы): было $100$, стало меньше на 15%: $100 \\times 0.85 = 85$.</li><li>Output (выпуск): было $100$ единиц, упал на 30%: $100 \\times 0.70 = 70$ единиц.</li><li>Выбросы на единицу продукции: $\\frac{85}{70} \\approx 1.21$ — на $\\approx 21\\%$ больше, чем годом раньше.</li></ul><p><strong>Вердикт:</strong> $\\frac{0.85}{0.70} > 1$ — удельные выбросы выросли, хотя headline говорит «сократили». Отчёт показал numerator (числитель) и спрятал denominator (знаменатель): это и есть <strong>cherry-picking</strong> в чистом виде. Правило: услышал процент по одному числу — найди второе число и посчитай отношение, а не верь слову «сократили».</p>",
-          "en": "<p><strong>The case:</strong> a factory report states: 'Emissions were cut by 15% over the year — we are an environmental leader.' Not a word about total output falling by 30% in the same year. Check it arithmetically: set last year to 100, the easiest base.</p><ul><li>Emissions: $100$ before, down 15%: $100 \\times 0.85 = 85$.</li><li>Output: $100$ units before, down 30%: $100 \\times 0.70 = 70$ units.</li><li>Emissions per unit of output: $\\frac{85}{70} \\approx 1.21$ — about $21\\%$ <strong>higher</strong> than a year ago.</li></ul><p><strong>Verdict:</strong> $\\frac{0.85}{0.70} > 1$ — per-unit emissions rose even though the headline says 'cut'. The report showed the numerator and hid the denominator: that is <strong>cherry-picking</strong> in pure form. The rule: on hearing a percentage about one number, find the second number and compute the ratio — do not trust the word 'cut'.</p>"
+          "en": "<p><strong>The case:</strong> a factory report states: “Emissions were cut by 15% over the year — we are an environmental leader.” Not a word about total output falling by 30% in the same year. Check it arithmetically: set last year to 100, the easiest base.</p><ul><li>Emissions: $100$ before, down 15%: $100 \\times 0.85 = 85$.</li><li>Output: $100$ units before, down 30%: $100 \\times 0.70 = 70$ units.</li><li>Emissions per unit of output: $\\frac{85}{70} \\approx 1.21$ — about $21\\%$ <strong>higher</strong> than a year ago.</li></ul><p><strong>Verdict:</strong> $\\frac{0.85}{0.70} > 1$ — per-unit emissions rose even though the headline says “cut”. The report showed the numerator and hid the denominator: that is <strong>cherry-picking</strong> in pure form. The rule: on hearing a percentage about one number, find the second number and compute the ratio — do not trust the word “cut”.</p>"
         }
       },
       {
         "title": {
           "ru": "Правило масштаба: сверяй масштаб утверждения с текстом (ловушка «везде»)",
           "mix": "Правило масштаба: сверяй масштаб утверждения с текстом (ловушка «везде»)",
-          "en": "The scale rule: match the claim's scope to the text (the 'everywhere' trap)"
+          "en": "The scale rule: match the claim's scope to the text (the “everywhere” trap)"
         },
         "content": {
           "ru": "<p><strong>Правило:</strong> у каждого утверждения есть масштаб — слова «некоторые», «большинство», «все». Перед выбором варианта сверяй квантор варианта с тем, что реально сказано в тексте:</p><ul><li>«некоторые / ряд / иногда» — только часть;</li><li>«большинство / как правило» — больше половины;</li><li>«все / везде / всегда / никогда» — весь текст без единого исключения.</li></ul><p><strong>Мини-пример (ловушка «запрещена везде»):</strong> текст: «В большинстве музеев города смартфоны можно включать; лишь в одном музее они запрещены».</p><ul><li>❌ «В музеях города смартфоны запрещены везде» — масштаб шире данных: один музей превратился во «везде» (over-generalisation).</li><li>✅ «В большинстве музеев города смартфоны разрешены» — масштаб совпал.</li></ul><p>Утверждение <strong>переобобщено (over-generalised)</strong>, если его слово масштаба шире данных. Это отдельный чип от тона: текст может быть написан идеально нейтрально, а вариант ответа — всё равно слишком широким.</p>",
           "mix": "<p><strong>Правило:</strong> у каждого утверждения есть масштаб — слова «некоторые», «большинство», «все». Перед выбором варианта сверяй квантор (quantifier) варианта с тем, что реально сказано в тексте:</p><ul><li>«some / a number of / occasionally» — только часть;</li><li>«most / as a rule» — больше половины;</li><li>«all / everywhere / always / never» — весь текст без единого исключения.</li></ul><p><strong>Мини-пример (ловушка «запрещена везде»):</strong> текст: «В большинстве музеев города смартфоны можно включать; лишь в одном музее они запрещены».</p><ul><li>❌ «В музеях города смартфоны запрещены везде» — масштаб шире данных: один музей превратился во «везде» (over-generalisation).</li><li>✅ «В большинстве музеев города смартфоны разрешены» — масштаб совпал.</li></ul><p>Утверждение <strong>over-generalised</strong> (переобобщено), если его слово масштаба шире данных. Это отдельный чип от тона: текст может быть нейтральным, а вариант ответа — всё равно слишком широким.</p>",
-          "en": "<p><strong>The rule:</strong> every claim has a scope — the words 'some', 'most', 'all'. Before choosing an option, match its quantifier against what the text actually says:</p><ul><li>'some / a number of / occasionally' — only part of it;</li><li>'most / as a rule' — more than half;</li><li>'all / everywhere / always / never' — the whole text, without a single exception.</li></ul><p><strong>Mini example (the 'banned everywhere' trap):</strong> the text says: 'In most of the city's museums phones may be switched on; in only one museum are they banned.'</p><ul><li>❌ 'In the city's museums phones are banned everywhere' — the scope is wider than the data: one museum has become 'everywhere' (over-generalisation).</li><li>✅ 'In most of the city's museums phones are allowed' — the scope matches.</li></ul><p>A claim is <strong>over-generalised</strong> when its quantifier is wider than the evidence. This is a separate chip from tone: a text can be written perfectly neutrally while an option is still too broad.</p>"
+          "en": "<p><strong>The rule:</strong> every claim has a scope — the words “some”, “most”, “all”. Before choosing an option, match its quantifier against what the text actually says:</p><ul><li>'some / a number of / occasionally' — only part of it;</li><li>'most / as a rule' — more than half;</li><li>'all / everywhere / always / never' — the whole text, without a single exception.</li></ul><p><strong>Mini example (the “banned everywhere” trap):</strong> the text says: 'In most of the city's museums phones may be switched on; in only one museum are they banned.'</p><ul><li>❌ 'In the city's museums phones are banned everywhere' — the scope is wider than the data: one museum has become “everywhere” (over-generalisation).</li><li>✅ 'In most of the city's museums phones are allowed' — the scope matches.</li></ul><p>A claim is <strong>over-generalised</strong> when its quantifier is wider than the evidence. This is a separate chip from tone: a text can be written perfectly neutrally while an option is still too broad.</p>"
         }
       },
       {
@@ -103,7 +103,7 @@
         "content": {
           "ru": "<p><strong>Правило:</strong> перекос прячется не только в оценочных словах, но и в самих числах. Примерная шкала слов-усилителей:</p><ul><li>«практически никто» — примерно $0{-}10\\%$;</li><li>«меньшинство» — примерно $10{-}40\\%$;</li><li>«простое большинство» — примерно $50{-}65\\%$;</li><li>«подавляющее большинство» — примерно $70{-}90\\%$ и выше.</li></ul><p><strong>Разбор опроса 54/31/15</strong> («за» / «против» / «не определились»):</p><ul><li>❌ «54% проголосовавших — подавляющее большинство» — 54% это лишь <em>простое</em> большинство: у оппонентов вместе $46\\%$.</li><li>❌ «Практически никто не против» — 31% против далеко от «никого».</li><li>✅ «54% поддержали, 31% возразили, 15% не определились» — числа названы как есть, без слов-усилителей.</li></ul><p><strong>Приём:</strong> переводи заголовок обратно в числа. Если слова обещают больше, чем показывают цифры, формулировка перекосжена — даже без единого эмоционального прилагательного.</p>",
           "mix": "<p><strong>Правило:</strong> перекос прячется не только в оценочных словах, но и в самих числах. Примерная шкала слов-усилителей:</p><ul><li>«hardly anyone» (практически никто) — примерно $0{-}10\\%$;</li><li>«a minority» (меньшинство) — примерно $10{-}40\\%$;</li><li>«a simple majority» (простое большинство) — примерно $50{-}65\\%$;</li><li>«an overwhelming majority» (подавляющее большинство) — примерно $70{-}90\\%$ и выше.</li></ul><p><strong>Разбор опроса 54/31/15</strong> («за» / «против» / «не определились»):</p><ul><li>❌ «54% проголосовавших — подавляющее большинство» — 54% это лишь <em>простое</em> большинство: у оппонентов вместе $46\\%$.</li><li>❌ «Практически никто не против» — 31% против далеко от «никого».</li><li>✅ «54% поддержали, 31% возразили, 15% не определились» — числа названы как есть, без слов-усилителей.</li></ul><p><strong>Приём:</strong> переводи headline обратно в числа. Если слова обещают больше, чем показывают цифры, формулировка перекосжена — даже без единого эмоционального прилагательного.</p>",
-          "en": "<p><strong>The rule:</strong> skew hides not only in evaluative words but in the numbers themselves. A rough scale of amplifier phrases:</p><ul><li>'hardly anyone' — roughly $0{-}10\\%$;</li><li>'a minority' — roughly $10{-}40\\%$;</li><li>'a simple majority' — roughly $50{-}65\\%$;</li><li>'an overwhelming majority' — roughly $70{-}90\\%$ and above.</li></ul><p><strong>Working the 54/31/15 poll</strong> ('yes' / 'no' / 'undecided'):</p><ul><li>❌ 'The 54% who said yes are an overwhelming majority' — 54% is only a <em>simple</em> majority: the other side together holds $46\\%$.</li><li>❌ 'Hardly anyone disagrees' — 31% against is far from 'hardly anyone'.</li><li>✅ '54% supported it, 31% disagreed, and 15% were undecided' — the numbers are named exactly as they are, with no amplifiers.</li></ul><p><strong>The trick:</strong> translate the headline back into numbers. If the words promise more than the figures show, the wording is skewed — even without a single emotional adjective.</p>"
+          "en": "<p><strong>The rule:</strong> skew hides not only in evaluative words but in the numbers themselves. A rough scale of amplifier phrases:</p><ul><li>'hardly anyone' — roughly $0{-}10\\%$;</li><li>'a minority' — roughly $10{-}40\\%$;</li><li>'a simple majority' — roughly $50{-}65\\%$;</li><li>'an overwhelming majority' — roughly $70{-}90\\%$ and above.</li></ul><p><strong>Working the 54/31/15 poll</strong> (“yes” / “no” / “undecided”):</p><ul><li>❌ “The 54% who said yes are an overwhelming majority” — 54% is only a <em>simple</em> majority: the other side together holds $46\\%$.</li><li>❌ “Hardly anyone disagrees” — 31% against is far from “hardly anyone”.</li><li>✅ “54% supported it, 31% disagreed, and 15% were undecided” — the numbers are named exactly as they are, with no amplifiers.</li></ul><p><strong>The trick:</strong> translate the headline back into numbers. If the words promise more than the figures show, the wording is skewed — even without a single emotional adjective.</p>"
         }
       }
     ]
@@ -114,13 +114,13 @@
     "topic": "Formal Logic",
     "title": {
       "ru": "Переводчик формальной логики: стрелка, unless, only if и круги Эйлера",
-      "mix": "Formal Logic Translator: Arrows, 'Unless', 'Only If' & Venn Diagrams",
-      "en": "Formal Logic Translator: Arrows, 'Unless', 'Only If' & Venn Diagrams"
+      "mix": "Formal Logic Translator: Arrows, «Unless», «Only If» & Venn Diagrams",
+      "en": "Formal Logic Translator: Arrows, “Unless”, “Only If” & Venn Diagrams"
     },
     "summary": {
       "ru": "Безошибочная таблица перевода английских логических связок в стрелку A -> B плюс быстрая формула пересечения множеств.",
-      "mix": "Foolproof translation table for English conditionals ('if', 'only if', 'unless') plus the minimum-overlap Venn formula.",
-      "en": "Foolproof translation table for English conditionals ('if', 'only if', 'unless') plus the minimum-overlap Venn formula."
+      "mix": "Foolproof translation table for English conditionals («if», «only if», «unless») plus the minimum-overlap Venn formula.",
+      "en": "Foolproof translation table for English conditionals (“if”, “only if”, “unless”) plus the minimum-overlap Venn formula."
     },
     "readTime": "7 мин",
     "sections": [
@@ -132,8 +132,8 @@
         },
         "content": {
           "ru": "<ul><li><strong>«If A, then B» / «All A are B»:</strong> $A \\to B$.</li><li><strong>«A only if B»:</strong> $A \\to B$ (НЕ $B \\to A$! «Только если B» означает, что без B не бывает A).</li><li><strong>«A unless B»:</strong> $\\neg B \\to A$ (если НЕ B, то точно A; эквивалентно $\\neg A \\to B$).</li><li><strong>Единственный 100% верный перевёртыш (Contrapositive):</strong> из $A \\to B$ ВСЕГДА следует $\\neg B \\to \\neg A$ (разверни стрелку и поставь «НЕ» с обеих сторон).</li><li><strong>Запрещено!</strong> Из $A \\to B$ НЕ следует $B \\to A$ и НЕ следует $\\neg A \\to \\neg B$.</li></ul>",
-          "mix": "<ul><li><strong>'If A, then B' / 'All A are B':</strong> $A \\to B$.</li><li><strong>'A only if B':</strong> $A \\to B$ (NOT $B \\to A$!).</li><li><strong>'A unless B':</strong> $\\neg B \\to A$ (equivalent to $\\neg A \\to B$).</li><li><strong>Contrapositive (always valid):</strong> $A \\to B \\iff \\neg B \\to \\neg A$.</li><li><strong>Invalid traps:</strong> $A \\to B$ NEVER implies $B \\to A$ or $\\neg A \\to \\neg B$.</li></ul>",
-          "en": "<ul><li><strong>'If A, then B' / 'All A are B':</strong> $A \\to B$.</li><li><strong>'A only if B':</strong> $A \\to B$ (NOT $B \\to A$!).</li><li><strong>'A unless B':</strong> $\\neg B \\to A$ (equivalent to $\\neg A \\to B$).</li><li><strong>Contrapositive (always valid):</strong> $A \\to B \\iff \\neg B \\to \\neg A$.</li><li><strong>Invalid traps:</strong> $A \\to B$ NEVER implies $B \\to A$ or $\\neg A \\to \\neg B$.</li></ul>"
+          "mix": "<ul><li><strong>'If A, then B' / «All A are B»:</strong> $A \\to B$.</li><li><strong>'A only if B':</strong> $A \\to B$ (NOT $B \\to A$!).</li><li><strong>'A unless B':</strong> $\\neg B \\to A$ (equivalent to $\\neg A \\to B$).</li><li><strong>Contrapositive (always valid):</strong> $A \\to B \\iff \\neg B \\to \\neg A$.</li><li><strong>Invalid traps:</strong> $A \\to B$ NEVER implies $B \\to A$ or $\\neg A \\to \\neg B$.</li></ul>",
+          "en": "<ul><li><strong>'If A, then B' / “All A are B”:</strong> $A \\to B$.</li><li><strong>'A only if B':</strong> $A \\to B$ (NOT $B \\to A$!).</li><li><strong>'A unless B':</strong> $\\neg B \\to A$ (equivalent to $\\neg A \\to B$).</li><li><strong>Contrapositive (always valid):</strong> $A \\to B \\iff \\neg B \\to \\neg A$.</li><li><strong>Invalid traps:</strong> $A \\to B$ NEVER implies $B \\to A$ or $\\neg A \\to \\neg B$.</li></ul>"
         }
       },
       {
@@ -174,8 +174,8 @@
         },
         "content": {
           "ru": "<p>Допущение (Assumption) — это невысказанный мостик, без которого вывод рушится. Чтобы проверить вариант ответа, <strong>добавь к нему «НЕ»</strong>:</p><ul><li>Если после отрицания главный вывод автора <strong>разваливается</strong> — это правильное допущение!</li><li>Если выводу от этого «ни холодно ни жарко» — вариант неверный (ловушка).</li></ul><p><strong>Мини-пример:</strong> «Тысячи офисных работников ежедневно ездят вдоль нового веломаршрута → число велосипедных поездок резко вырастет». Скрытое звено: «значительная часть работников захочет <em>и сможет</em> пересесть на велосипед». Отрицание: «ни один не захочет или не сможет» → вывод о поездках мёртв ✓ — допущение найдено.</p>",
-          "mix": "<p>An assumption is an unstated bridge required for the conclusion to hold. To test an option, <strong>negate it ('NOT')</strong>:</p><ul><li>If negating it <strong>destroys</strong> the author's conclusion $\\implies$ it is the required assumption!</li><li>If the conclusion survives untouched $\\implies$ eliminate that option.</li></ul><p><strong>Мини-пример:</strong> «Thousands of commuters pass the new bike route → bike trips will surge». Hidden link: «a significant share will want to AND be able to switch». Negate: «not one of them will want or manage to» → the conclusion dies ✓.</p>",
-          "en": "<p>An assumption is an unstated bridge the conclusion depends on. To test an option, <strong>negate it</strong>:</p><ul><li>If negating it <strong>collapses</strong> the conclusion $\\implies$ correct assumption!</li><li>If the conclusion still stands $\\implies$ wrong option.</li></ul><p><strong>Mini example:</strong> 'Thousands of commuters pass the new bike route, so bike trips will surge.' Hidden link: 'a significant share will want to AND be able to switch.' Negate it: 'not one of them will want or manage to' → the conclusion dies ✓.</p>"
+          "mix": "<p>An assumption is an unstated bridge required for the conclusion to hold. To test an option, <strong>negate it («NOT»)</strong>:</p><ul><li>If negating it <strong>destroys</strong> the author's conclusion $\\implies$ it is the required assumption!</li><li>If the conclusion survives untouched $\\implies$ eliminate that option.</li></ul><p><strong>Мини-пример:</strong> «Thousands of commuters pass the new bike route → bike trips will surge». Hidden link: «a significant share will want to AND be able to switch». Negate: «not one of them will want or manage to» → the conclusion dies ✓.</p>",
+          "en": "<p>An assumption is an unstated bridge the conclusion depends on. To test an option, <strong>negate it</strong>:</p><ul><li>If negating it <strong>collapses</strong> the conclusion $\\implies$ correct assumption!</li><li>If the conclusion still stands $\\implies$ wrong option.</li></ul><p><strong>Mini example:</strong> “Thousands of commuters pass the new bike route, so bike trips will surge.” Hidden link: “a significant share will want to AND be able to switch.” Negate it: “not one of them will want or manage to” → the conclusion dies ✓.</p>"
         }
       },
       {
@@ -186,8 +186,8 @@
         },
         "content": {
           "ru": "<ol><li><strong>Нет контрольной группы (Baseline):</strong> «35 из 40 выпили чай и выздоровели» — а сколько бы выздоровели сами без чая?</li><li><strong>Смешение факторов (Confounding / Self-selection):</strong> в городской больнице выше смертность, потому что туда везут самых тяжёлых больных.</li><li><strong>Обратная причинность (Reverse causation):</strong> не шахматы развили усидчивость, а усидчивые дети сами записались в шахматы.</li><li><strong>Post hoc (после ≠ вследствие):</strong> в ноябре и экзамены, и тёмные утра — нужно проверить на тех, у кого нет экзаменов.</li></ol><p><strong>Каркас №34 (20 баллов, тай-брейкер):</strong> (1) Чёткий выбор в 1-м предложении [2 б.] → (2) Первая цифра из таблицы [4 б.] → (3) Вторая цифра + критика качества данных (опрос ≠ реальность / малая выборка) [4 б.] → (4) Реальный минус твоего выбора [4 б.] → (5) Как этот минус смягчить [3 б.] → (6) Взвешенный итог [3 б.]. <em>Важно:</em> в вопросах 1–22 с 4 вариантами (A–D) <strong>никогда не закрашивай кружок E</strong> на бланке!</p>",
-          "mix": "<ol><li><strong>No baseline/control:</strong> '35/40 drank tea and recovered' — how many recover without tea?</li><li><strong>Confounding / self-selection:</strong> city hospital has higher mortality because it receives sicker patients.</li><li><strong>Reverse causation:</strong> focused students join chess club, not chess making them focused.</li><li><strong>Post hoc:</strong> test competing causes by checking a group without one factor.</li></ol><p><strong>Q34 Blueprint (20 marks):</strong> Clear choice [2] + Data point 1 [4] + Data point 2 with data critique [4] + Weakness of YOUR choice [4] + Mitigation [3] + Balanced conclusion [3]. <em>Bubble rule:</em> for 4-option Qs (A–D), NEVER fill bubble E!</p>",
-          "en": "<ol><li><strong>No baseline/control:</strong> '35/40 drank tea and recovered' — how many recover without tea?</li><li><strong>Confounding / self-selection:</strong> city hospital has higher mortality because it treats more severe cases.</li><li><strong>Reverse causation:</strong> focused students choose chess, rather than chess causing focus.</li><li><strong>Post hoc:</strong> separate competing causes by testing a group exposed to only one factor.</li></ol><p><strong>Q34 Blueprint (20 marks):</strong> Clear choice [2] + Table figure 1 [4] + Table figure 2 + data-quality critique [4] + Real drawback of YOUR choice [4] + How to mitigate it [3] + Balanced conclusion [3]. <em>Bubble rule:</em> on 4-option Qs (A–D), NEVER shade E!</p>"
+          "mix": "<ol><li><strong>No baseline/control:</strong> «35/40 drank tea and recovered» — how many recover without tea?</li><li><strong>Confounding / self-selection:</strong> city hospital has higher mortality because it receives sicker patients.</li><li><strong>Reverse causation:</strong> focused students join chess club, not chess making them focused.</li><li><strong>Post hoc:</strong> test competing causes by checking a group without one factor.</li></ol><p><strong>Q34 Blueprint (20 marks):</strong> Clear choice [2] + Data point 1 [4] + Data point 2 with data critique [4] + Weakness of YOUR choice [4] + Mitigation [3] + Balanced conclusion [3]. <em>Bubble rule:</em> for 4-option Qs (A–D), NEVER fill bubble E!</p>",
+          "en": "<ol><li><strong>No baseline/control:</strong> “35/40 drank tea and recovered” — how many recover without tea?</li><li><strong>Confounding / self-selection:</strong> city hospital has higher mortality because it treats more severe cases.</li><li><strong>Reverse causation:</strong> focused students choose chess, rather than chess causing focus.</li><li><strong>Post hoc:</strong> separate competing causes by testing a group exposed to only one factor.</li></ol><p><strong>Q34 Blueprint (20 marks):</strong> Clear choice [2] + Table figure 1 [4] + Table figure 2 + data-quality critique [4] + Real drawback of YOUR choice [4] + How to mitigate it [3] + Balanced conclusion [3]. <em>Bubble rule:</em> on 4-option Qs (A–D), NEVER shade E!</p>"
         }
       }
     ]
@@ -230,18 +230,18 @@
     "explanation": {
       "correct": {
         "ru": "A — слова «безрассудно потратил» (recklessly wasted) и «наконец» (finally) выражают эмоциональную оценку автора, а не проверяемый факт.",
-        "mix": "A — 'recklessly wasted' and 'finally' are evaluative, emotionally loaded words showing bias.",
-        "en": "A — 'recklessly wasted' and 'finally' are loaded, evaluative words expressing the author's disapproval rather than neutral facts."
+        "mix": "A — «recklessly wasted» and «finally» are evaluative, emotionally loaded words showing bias.",
+        "en": "A — “recklessly wasted” and “finally” are loaded, evaluative words expressing the author's disapproval rather than neutral facts."
       },
       "distractors": {
         "ru": [
-          "C, B, D — нейтральные описания субъекта, объекта и места."
+          "B, C, D — нейтральные описания субъекта, объекта и места."
         ],
         "mix": [
-          "C, B, D — neutral factual descriptors."
+          "B, C, D — neutral factual descriptors."
         ],
         "en": [
-          "C, B, D — neutral descriptors."
+          "B, C, D — neutral descriptors."
         ]
       }
     }
@@ -308,8 +308,8 @@
     "isMock": false,
     "question": {
       "ru": "Известный олимпийский пловец в телерекламе заявляет: «Этот новый витаминный напиток на 100% защищает от простуды зимой». Какой критерий чек-листа RAVEN нарушен сильнее всего?",
-      "mix": "An Olympic swimmer says in a TV commercial: 'This new vitamin drink gives 100% protection against winter colds.' Which RAVEN criteria are most seriously compromised?",
-      "en": "An Olympic swimmer says in a TV commercial: 'This new vitamin drink gives 100% protection against winter colds.' Which RAVEN criteria are most seriously compromised?"
+      "mix": "An Olympic swimmer says in a TV commercial: «This new vitamin drink gives 100% protection against winter colds.» Which RAVEN criteria are most seriously compromised?",
+      "en": "An Olympic swimmer says in a TV commercial: “This new vitamin drink gives 100% protection against winter colds.” Which RAVEN criteria are most seriously compromised?"
     },
     "options": {
       "ru": [
@@ -392,8 +392,8 @@
     "explanation": {
       "correct": {
         "ru": "D — это объективное измерение, которое можно проверить по архивам метеостанции; остальные варианты содержат оценки («следует», «скучнее», «несправедлив»).",
-        "mix": "D — objectively measurable from weather records; A, C, B contain value words ('should', 'boring', 'unfair').",
-        "en": "D — objectively verifiable from weather records; A, C, and B use normative or subjective terms ('should', 'boring', 'unfair')."
+        "mix": "D — objectively measurable from weather records; A, B, C contain value words («should», «boring», «unfair»).",
+        "en": "D — objectively verifiable from weather records; A, C, and B use normative or subjective terms (“should”, “boring”, “unfair”)."
       },
       "distractors": {
         "ru": [
@@ -416,8 +416,8 @@
     "isMock": false,
     "question": {
       "ru": "Отчёт компании гласит: «Наш завод сократил выбросы на 15% за последний год, что делает нас лидером экологической ответственности». При этом не указано, что объём производства за этот же год упал на 30%. Какая ошибка подачи информации здесь допущена?",
-      "mix": "A company report states: 'Our plant cut emissions by 15% last year, making us an environmental leader.' It omits that total output fell by 30% over the same year. What presentation flaw is this?",
-      "en": "A company report states: 'Our plant cut emissions by 15% last year, making us an environmental leader.' It omits that total output fell by 30% over the same year. What presentation flaw is this?"
+      "mix": "A company report states: «Our plant cut emissions by 15% last year, making us an environmental leader.» It omits that total output fell by 30% over the same year. What presentation flaw is this?",
+      "en": "A company report states: “Our plant cut emissions by 15% last year, making us an environmental leader.” It omits that total output fell by 30% over the same year. What presentation flaw is this?"
     },
     "options": {
       "ru": [
@@ -467,8 +467,8 @@
     "isMock": false,
     "question": {
       "ru": "Верно утверждение: «Студент получает стипендию ТОЛЬКО ЕСЛИ (only if) его средний балл не ниже 3.8». Что из этого следует с логической необходимостью?",
-      "mix": "True statement: 'A student receives a scholarship ONLY IF their GPA is at least 3.8.' Which conclusion follows with logical certainty?",
-      "en": "True statement: 'A student receives a scholarship ONLY IF their GPA is at least 3.8.' Which conclusion follows with logical certainty?"
+      "mix": "True statement: «A student receives a scholarship ONLY IF their GPA is at least 3.8.» Which conclusion follows with logical certainty?",
+      "en": "True statement: “A student receives a scholarship ONLY IF their GPA is at least 3.8.” Which conclusion follows with logical certainty?"
     },
     "options": {
       "ru": [
@@ -494,8 +494,8 @@
     "explanation": {
       "correct": {
         "ru": "B — «A only if B» переводится как $A \\to B$ (Стипендия $\\to$ GPA $\\ge 3.8$). Контрапозитив: если GPA $< 3.8$ (например, 3.5), то стипендии точно нет ($\\neg B \\to \\neg A$).",
-        "mix": "B — 'A only if B' means $A \\to B$ (Scholarship $\\to$ GPA $\\ge 3.8$). Contrapositive: GPA $< 3.8 \\implies$ no scholarship.",
-        "en": "B — 'A only if B' translates to $A \\to B$. Its contrapositive is $\\neg B \\to \\neg A$: GPA $3.5 < 3.8$ guarantees no scholarship."
+        "mix": "B — «A only if B» means $A \\to B$ (Scholarship $\\to$ GPA $\\ge 3.8$). Contrapositive: GPA $< 3.8 \\implies$ no scholarship.",
+        "en": "B — “A only if B” translates to $A \\to B$. Its contrapositive is $\\neg B \\to \\neg A$: GPA $3.5 < 3.8$ guarantees no scholarship."
       },
       "distractors": {
         "ru": [
@@ -548,8 +548,8 @@
     "explanation": {
       "correct": {
         "ru": "C — правило «unless»: если НЕ (ремонт или туман), поезд идёт вовремя. Раз поезд опоздал ($\\neg$ вовремя), сработало хотя бы одно из исключений: ремонт, туман или оба.",
-        "mix": "C — 'On time unless (M or F)' means $\\neg\\text{On time} \\to (M \\text{ or } F)$.",
-        "en": "C — 'A unless (M or F)' means $\\neg A \\to (M \\text{ or } F)$. Since the train was delayed, at least one of maintenance or fog occurred."
+        "mix": "C — «On time unless (M or F)» means $\\neg\\text{On time} \\to (M \\text{ or } F)$.",
+        "en": "C — “A unless (M or F)” means $\\neg A \\to (M \\text{ or } F)$. Since the train was delayed, at least one of maintenance or fog occurred."
       },
       "distractors": {
         "ru": [
@@ -686,8 +686,8 @@
     "isMock": false,
     "question": {
       "ru": "Какое утверждение логически ЭКВИВАЛЕНТНО фразе: «Если лаборатория не пройдёт аудит, грант не будет продлён»?",
-      "mix": "Which statement is logically EQUIVALENT to: 'If the lab does not pass the audit, the grant will not be renewed'?",
-      "en": "Which statement is logically EQUIVALENT to: 'If the lab does not pass the audit, the grant will not be renewed'?"
+      "mix": "Which statement is logically EQUIVALENT to: «If the lab does not pass the audit, the grant will not be renewed»?",
+      "en": "Which statement is logically EQUIVALENT to: “If the lab does not pass the audit, the grant will not be renewed”?"
     },
     "options": {
       "ru": [
@@ -842,8 +842,8 @@
     "isMock": false,
     "question": {
       "ru": "Газета провела опрос на своём сайте о том, стоит ли сделать все музеи платными, и 82% проголосовавших ответили «Да». Почему этот результат не отражает мнение всех жителей города?",
-      "mix": "A newspaper ran an online poll asking whether all museums should charge entry fees, and 82% of voters said 'Yes'. Why does this not represent all city residents?",
-      "en": "A newspaper ran an online poll asking whether all museums should charge entry fees, and 82% of voters said 'Yes'. Why does this not represent all city residents?"
+      "mix": "A newspaper ran an online poll asking whether all museums should charge entry fees, and 82% of voters said «Yes». Why does this not represent all city residents?",
+      "en": "A newspaper ran an online poll asking whether all museums should charge entry fees, and 82% of voters said “Yes”. Why does this not represent all city residents?"
     },
     "options": {
       "ru": [
@@ -893,8 +893,8 @@
     "isMock": false,
     "question": {
       "ru": "Клиника заявляет: «90% пациентов, прошедших наш двухнедельный курс от бессонницы, начали спать лучше». Какой информации больше всего не хватает для оценки этого заявления?",
-      "mix": "A clinic claims: '90% of patients who completed our two-week insomnia course slept better.' What information is most needed to evaluate this claim?",
-      "en": "A clinic claims: '90% of patients who completed our two-week insomnia course slept better.' What information is most needed to evaluate this claim?"
+      "mix": "A clinic claims: «90% of patients who completed our two-week insomnia course slept better.» What information is most needed to evaluate this claim?",
+      "en": "A clinic claims: “90% of patients who completed our two-week insomnia course slept better.” What information is most needed to evaluate this claim?"
     },
     "options": {
       "ru": [
@@ -995,8 +995,8 @@
     "isMock": false,
     "question": {
       "ru": "Наблюдение показало, что сотрудники, которые чаще носят с собой бутылку воды на работе, реже жалуются на головную боль. Вывод: «Ношение бутылки воды предотвращает головную боль». В чём главная ошибка рассуждения?",
-      "mix": "Employees who carry a water bottle at work report fewer headaches. Conclusion: 'Carrying a water bottle prevents headaches.' What is the main flaw?",
-      "en": "Employees who carry a water bottle at work report fewer headaches. Conclusion: 'Carrying a water bottle prevents headaches.' What is the main flaw?"
+      "mix": "Employees who carry a water bottle at work report fewer headaches. Conclusion: «Carrying a water bottle prevents headaches.» What is the main flaw?",
+      "en": "Employees who carry a water bottle at work report fewer headaches. Conclusion: “Carrying a water bottle prevents headaches.” What is the main flaw?"
     },
     "options": {
       "ru": [
@@ -1027,13 +1027,13 @@
       },
       "distractors": {
         "ru": [
-          "A, C, B — уходят от причинно-следственной ошибки аргумента."
+          "A, B, C — уходят от причинно-следственной ошибки аргумента."
         ],
         "mix": [
-          "A, C, B — off-topic or overly absolute."
+          "A, B, C — off-topic or overly absolute."
         ],
         "en": [
-          "A, C, B — off-topic or overly absolute."
+          "A, B, C — off-topic or overly absolute."
         ]
       }
     }
@@ -1180,13 +1180,13 @@
       },
       "distractors": {
         "ru": [
-          "B, A, D — не соединяют рост продаж электронных книг с исчезновением библиотек."
+          "A, B, D — не соединяют рост продаж электронных книг с исчезновением библиотек."
         ],
         "mix": [
-          "B, A, D — do not bridge e-book sales to library disappearance."
+          "A, B, D — do not bridge e-book sales to library disappearance."
         ],
         "en": [
-          "B, A, D — do not bridge e-book sales to library closure."
+          "A, B, D — do not bridge e-book sales to library closure."
         ]
       }
     }
@@ -1231,13 +1231,13 @@
       },
       "distractors": {
         "ru": [
-          "A, C, B — не связывают конкретный случай с правилом трёх минут."
+          "A, B, C — не связывают конкретный случай с правилом трёх минут."
         ],
         "mix": [
-          "A, C, B — do not connect Dr. Asanov's case to the three-minute rule."
+          "A, B, C — do not connect Dr. Asanov's case to the three-minute rule."
         ],
         "en": [
-          "A, C, B — do not link Dr. Asanov to the three-minute rule."
+          "A, B, C — do not link Dr. Asanov to the three-minute rule."
         ]
       }
     }

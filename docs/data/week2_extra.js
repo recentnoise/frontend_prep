@@ -454,13 +454,13 @@
         },
         "distractors": {
           "ru": [
-            "B, A, D — лишние детали, не влияющие на логическую связку «состоит в клубе → не пропускает»."
+            "A, B, D — лишние детали, не влияющие на логическую связку «состоит в клубе → не пропускает»."
           ],
           "mix": [
-            "B, A, D — лишние детали вне логической связки."
+            "A, B, D — лишние детали вне логической связки."
           ],
           "en": [
-            "B, A, D — irrelevant details outside the conditional link."
+            "A, B, D — irrelevant details outside the conditional link."
           ]
         }
       }
@@ -607,13 +607,13 @@
         },
         "distractors": {
           "ru": [
-            "B, A, D — не влияют на масштаб эффекта запрета химиката X в этом городе."
+            "A, B, D — не влияют на масштаб эффекта запрета химиката X в этом городе."
           ],
           "mix": [
-            "B, A, D — не дают двух развилок для оценки прогноза."
+            "A, B, D — не дают двух развилок для оценки прогноза."
           ],
           "en": [
-            "B, A, D — neither outcome helps verify whether banning X will halve local asthma."
+            "A, B, D — neither outcome helps verify whether banning X will halve local asthma."
           ]
         }
       }
@@ -1196,7 +1196,7 @@
       "explanation": {
         "correct": {
           "ru": "D — у $L_1$ наклон $m_1 = \\frac{2}{3}$, значит у перпендикуляра $m_2 = -\\frac{3}{2}$. Подставляем $(4, 1)$: $y - 1 = -\\frac{3}{2}(x - 4) \\implies 2y - 2 = -3x + 12 \\implies 3x + 2y - 14 = 0$.",
-          "mix": "D — $m_1 = \\frac{2}{3} \\implies m_2 = -\\frac{3}{2}$. Через $(4, 1)$: $3x + 2y - 14 = 0$.",
+          "mix": "D — $m_1 = \\frac{2}{3} \\implies m_2 = -\\frac{3}{2}$. Через $(4, 1)$: $y - 1 = -\\frac{3}{2}(x - 4) \\implies 2y - 2 = -3x + 12 \\implies 3x + 2y - 14 = 0$.",
           "en": "D — $L_1$ has gradient $m_1 = \\frac{2}{3}$, so $m_2 = -\\frac{3}{2}$. Using $(4, 1)$: $y - 1 = -\\frac{3}{2}(x - 4) \\implies 3x + 2y - 14 = 0$."
         },
         "distractors": {
