@@ -474,7 +474,7 @@
               "<p><strong>Разбор (QR-коды):</strong> A) «некоторые потребители сканируют 2D камерой смартфона» и B) «печать 2D даже дешевле» — наоборот, делают 2D привлекательнее и только усиливают парадокс; D) «продажи смартфонов росли» — не про склады. Верный ход — C: 1D остаётся читаемым, когда поцарапан или испачкан, а повреждённый 2D часто не сканируется — скрытый фактор, совместимый с обоими фактами.</p>",
             mix:
               "<p><strong>Признак типа:</strong> два факта выглядят противоречием («2D-коды вместительнее и не дороже — и всё же warehouses используют 1D»), вопрос: «what BEST explains the discrepancy?»</p>" +
-              "<p><strong>Алгоритм:</strong> (1) найди hidden factor, совместимый с обаими фактами; (2) верный вариант объясняет ОБЕ стороны, ловушка усиливает только одну; (3) отбрасывай «усиливающих парадокс» и out of scope.</p>" +
+              "<p><strong>Алгоритм:</strong> (1) найди hidden factor, совместимый с обоими фактами; (2) верный вариант объясняет ОБЕ стороны, ловушка усиливает только одну; (3) отбрасывай «усиливающих парадокс» и out of scope.</p>" +
               "<p><strong>Разбор (QR):</strong> A, B делают 2D ещё привлекательнее — усиливают парадокс; D — не про склады. Верно C: 1D читается при повреждениях, повреждённый 2D — нет. Это explains both facts.</p>",
             en:
               "<p><strong>The sign:</strong> the passage gives two facts that look contradictory ('2D codes hold ten times more information and cost no more to print — yet most warehouses still use 1D'), and the question asks what BEST explains the discrepancy. This is a fourth type alongside Strengthen / Weaken / Evaluate.</p>" +
@@ -704,7 +704,7 @@
           type: "algorithm",
           title: {
             ru: "2. Четыре типовых примера из пробника Cardiff",
-            mix: "2. Три приёма с разобранными примерами",
+            mix: "2. Четыре типовых примера из пробника Cardiff",
             en: "2. Four Worked Exam Templates"
           },
           content: {
@@ -722,7 +722,8 @@
               "<p><strong>1. Вынос степени из основания:</strong> $\\log_8(32) = \\log_{2^3}(2^5) = \\frac{5}{3}$.</p>" +
               "<p><strong>2. Вложенные логарифмы (снаружи внутрь):</strong> $\\log_2(\\log_3(x-1)) = 1 \\implies \\log_3(x-1) = 2 \\implies x - 1 = 9 \\implies x = 10$.</p>" +
               "<p><em>Вычисление значения — изнутри наружу:</em> $\\log_2(\\log_3(\\log_4 64))$: $\\log_4 64 = 3 \\Rightarrow \\log_3 3 = 1 \\Rightarrow \\log_2 1 = 0$.</p>" +
-              "<p><strong>3. Вынос меньшей степени:</strong> $3^{x+2} - 3^x = 72 \\implies 3^x(9 - 1) = 72 \\implies 3^x = 9 \\implies x = 2$.</p>",
+              "<p><strong>3. Вынос меньшей степени:</strong> $3^{x+2} - 3^x = 72 \\implies 3^x(9 - 1) = 72 \\implies 3^x = 9 \\implies x = 2$.</p>" +
+              "<p><strong>4. Квадратная замена:</strong> решить $2^{2x} - 6 \\cdot 2^x + 8 = 0$. Пусть $t = 2^x > 0$: $t^2 - 6t + 8 = 0 \\implies t = 2$ или $t = 4 \\implies x = 1$ или $x = 2$.</p>",
             en:
               "<p><strong>1. Power in base:</strong> $\\log_8(32) = \\log_{2^3}(2^5) = \\frac{5}{3}$.</p>" +
               "<p><strong>2. Nested logs (outside-in):</strong> $\\log_2(\\log_3(x-1)) = 1 \\implies \\log_3(x-1) = 2 \\implies x - 1 = 9 \\implies x = 10$.</p>" +
