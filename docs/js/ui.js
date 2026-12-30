@@ -714,8 +714,8 @@
 
   /* ============================================================
      New Year greeting — seasonal dialog for the exam-prep student.
-     Shows once per calendar day while in season (Dec 25 – Jan 10);
-     the close button stamps the day so it does not nag on reloads.
+     Shows ONCE per season (Dec 25 – Jan 10), not every day: the close
+     button stamps the season, so reloads and later days stay quiet.
      ============================================================ */
   var NY_SEEN_KEY = 'cardiff_ny_greet_seen';
 
@@ -725,14 +725,19 @@
     return (m === 12 && day >= 25) || (m === 1 && day <= 10);
   }
 
-  function nyToday() { return new Date().toISOString().slice(0, 10); }
+  // Dec 25 – Jan 10 belongs to one season, labelled by the December year.
+  function nySeasonTag() {
+    var d = new Date();
+    var y = d.getFullYear(), m = d.getMonth() + 1;
+    return 'ny-greet-' + (m === 1 ? y - 1 : y);
+  }
 
-  function nySeenToday() {
-    try { return localStorage.getItem(NY_SEEN_KEY) === nyToday(); } catch (e) { return false; }
+  function nySeasonSeen() {
+    try { return localStorage.getItem(NY_SEEN_KEY) === nySeasonTag(); } catch (e) { return false; }
   }
 
   function showNewYearGreeting() {
-    if (!nyInSeason() || nySeenToday() || global.document.getElementById('ny-greet')) return;
+    if (!nyInSeason() || nySeasonSeen() || global.document.getElementById('ny-greet')) return;
     var afterNewYear = new Date().getMonth() === 0;
     var title = I ? I.t(afterNewYear ? 'ny.greet.titleNew' : 'ny.greet.title') : '';
     var body = I ? I.t('ny.greet.body') : '';
@@ -761,7 +766,7 @@
 
   on(document, 'click', function (ev) {
     if (ev.target && closest(ev.target, '.cdp-ny-close')) {
-      try { localStorage.setItem(NY_SEEN_KEY, nyToday()); } catch (e) { /* blocked storage */ }
+      try { localStorage.setItem(NY_SEEN_KEY, nySeasonTag()); } catch (e) { /* blocked storage */ }
       var n = global.document.getElementById('ny-greet');
       if (n && n.parentNode) n.parentNode.removeChild(n);
     }

@@ -1953,7 +1953,7 @@ setTimeout(() => {
     S.load().langMode = saved;
   });
 
-test('New Year greeting: season gate, close stamps the day, no re-show', () => {
+test('New Year greeting: season gate, close stamps the season, no re-show', () => {
   const d = new Date();
   const m = d.getMonth() + 1, day = d.getDate();
   const inSeason = (m === 12 && day >= 25) || (m === 1 && day <= 10);
@@ -1964,7 +1964,7 @@ test('New Year greeting: season gate, close stamps the day, no re-show', () => {
     click(node.querySelector('.cdp-ny-close'));
     assert(!doc.getElementById('ny-greet'), 'greeting still open after close');
     A.UI.showNewYearGreeting();
-    assert(!doc.getElementById('ny-greet'), 'greeting re-appeared after the day stamp');
+    assert(!doc.getElementById('ny-greet'), 'greeting re-appeared after the season stamp');
   } else {
     assert(!node, 'greeting shown out of season');
   }

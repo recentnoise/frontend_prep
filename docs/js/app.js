@@ -846,7 +846,7 @@
     var saved = S.load().ui && S.load().ui.tab;
     go(saved || 'roadmap');
 
-    // Seasonal New Year greeting for the exam-prep student (once per day).
+    // Seasonal New Year greeting for the exam-prep student (once per season).
     if (UI && UI.showNewYearGreeting) UI.showNewYearGreeting();
 
     // RU | MIX | EN — repaint the tab that is open, keeping all progress.
