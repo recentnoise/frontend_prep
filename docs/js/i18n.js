@@ -153,6 +153,12 @@
     /* The unit lives in the string, so it can never leak: ru/mix «мин», en «min». */
     'ui.readTime':          { ru: '≈ {n} мин', en: '≈ {n} min' },
 
+    /* ---- ui.js: New Year greeting (seasonal dialog) ---- */
+    'ny.greet.title':    { ru: 'С наступающим Новым годом!', en: 'Happy New Year!' },
+    'ny.greet.titleNew': { ru: 'С Новым годом!', en: 'Happy New Year!' },
+    'ny.greet.body':     { ru: 'Сестрёнка, поздравляю с праздником! 🎄 Пусть ЕНТ сдаётся легко и спокойно, а экзамен в Cardiff — на отличный балл. Учись в своём ритме, отдыхай без чувства вины — ты умница, всё получится!', en: 'Sister, congratulations — happy holidays! May the ENT go smoothly and the Cardiff exam bring a great score. Study at your own pace, rest without guilt — you will do great!' },
+    'ny.greet.close':    { ru: 'Понятно', en: 'Got it!' },
+
     /* ---- app.js: PLAN ---- */
     'ap.plan.title':     { ru: 'План подготовки · 5 недель', en: 'Preparation plan · 5 weeks' },
     'ap.plan.subtitle':  { ru: 'Critical Thinking ≈ 70% времени, Mathematics ≈ 30%. Дедлайн — 1 февраля 2027.',

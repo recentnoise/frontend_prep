@@ -712,7 +712,63 @@
 
   /* ================= exports ================= */
 
+  /* ============================================================
+     New Year greeting — seasonal dialog for the exam-prep student.
+     Shows once per calendar day while in season (Dec 25 – Jan 10);
+     the close button stamps the day so it does not nag on reloads.
+     ============================================================ */
+  var NY_SEEN_KEY = 'cardiff_ny_greet_seen';
+
+  function nyInSeason(d) {
+    d = d || new Date();
+    var m = d.getMonth() + 1, day = d.getDate();
+    return (m === 12 && day >= 25) || (m === 1 && day <= 10);
+  }
+
+  function nyToday() { return new Date().toISOString().slice(0, 10); }
+
+  function nySeenToday() {
+    try { return localStorage.getItem(NY_SEEN_KEY) === nyToday(); } catch (e) { return false; }
+  }
+
+  function showNewYearGreeting() {
+    if (!nyInSeason() || nySeenToday() || global.document.getElementById('ny-greet')) return;
+    var afterNewYear = new Date().getMonth() === 0;
+    var title = I ? I.t(afterNewYear ? 'ny.greet.titleNew' : 'ny.greet.title') : '';
+    var body = I ? I.t('ny.greet.body') : '';
+    var close = I ? I.t('ny.greet.close') : 'OK';
+    var snow = '';
+    for (var i = 0; i < 6; i++) {
+      snow += '<span class="cdp-ny-snow" aria-hidden="true" style="left:' + (8 + i * 16) +
+        '%;font-size:' + (10 + (i % 3) * 5) + 'px;animation-duration:' + (7 + i * 2) +
+        's;animation-delay:' + (i * 1.3) + 's">❄</span>';
+    }
+    var wrap = global.document.createElement('div');
+    wrap.id = 'ny-greet';
+    wrap.className = 'cdp-ny';
+    wrap.setAttribute('role', 'dialog');
+    wrap.setAttribute('aria-modal', 'true');
+    wrap.setAttribute('aria-labelledby', 'ny-greet-title');
+    wrap.innerHTML =
+      '<div class="cdp-ny-panel">' + snow +
+      '<div class="cdp-ny-emoji" aria-hidden="true">🎄✨🎇</div>' +
+      '<h2 id="ny-greet-title">' + esc(title) + '</h2>' +
+      '<p>' + esc(body) + '</p>' +
+      '<button type="button" class="cdp-ny-close">' + esc(close) + '</button>' +
+      '</div>';
+    global.document.body.appendChild(wrap);
+  }
+
+  on(document, 'click', function (ev) {
+    if (ev.target && closest(ev.target, '.cdp-ny-close')) {
+      try { localStorage.setItem(NY_SEEN_KEY, nyToday()); } catch (e) { /* blocked storage */ }
+      var n = global.document.getElementById('ny-greet');
+      if (n && n.parentNode) n.parentNode.removeChild(n);
+    }
+  });
+
   global.CDPUI = {
+    showNewYearGreeting: showNewYearGreeting,
     esc: esc,
     stripHtml: stripHtml,
     el: el,

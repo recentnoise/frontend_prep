@@ -1953,6 +1953,24 @@ setTimeout(() => {
     S.load().langMode = saved;
   });
 
+test('New Year greeting: season gate, close stamps the day, no re-show', () => {
+  const d = new Date();
+  const m = d.getMonth() + 1, day = d.getDate();
+  const inSeason = (m === 12 && day >= 25) || (m === 1 && day <= 10);
+  let node = doc.getElementById('ny-greet');
+  if (inSeason) {
+    assert(node, 'greeting dialog missing in season');
+    assert(node.getAttribute('role') === 'dialog', 'greeting not a dialog');
+    click(node.querySelector('.cdp-ny-close'));
+    assert(!doc.getElementById('ny-greet'), 'greeting still open after close');
+    A.UI.showNewYearGreeting();
+    assert(!doc.getElementById('ny-greet'), 'greeting re-appeared after the day stamp');
+  } else {
+    assert(!node, 'greeting shown out of season');
+  }
+  console.log('      (inSeason=' + inSeason + ')');
+});
+
   /* ---------- summary ---------- */
   const passed = results.filter(r => r.ok).length;
   const failed = results.length - passed;
