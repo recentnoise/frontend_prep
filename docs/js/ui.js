@@ -751,7 +751,7 @@
     wrap.setAttribute('aria-labelledby', 'ny-greet-title');
     wrap.innerHTML =
       '<div class="cdp-ny-panel">' + snow +
-      '<div class="cdp-ny-emoji" aria-hidden="true">🎄✨🎇</div>' +
+      '<div class="cdp-ny-emoji" aria-hidden="true">❄ ❅ ❄</div>' +
       '<h2 id="ny-greet-title">' + esc(title) + '</h2>' +
       '<p>' + esc(body) + '</p>' +
       '<button type="button" class="cdp-ny-close">' + esc(close) + '</button>' +
